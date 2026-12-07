@@ -14,3 +14,4 @@
 - Left-out plan topics are stored as plan_topics rows with excluded=true (fetchPlanTopics skips them) so they can be re-included later; sub-topics are stored as "Parent › Sub" topic text so they schedule like topics.
 - Keep subjects and topics in the same reusable library data, but present them on separate My Subjects and My Topics routes so students add subjects first without duplicating records.
 - Any npm package an Edge Function imports must also be installed in the project (devDependency is enough) with the same version, because the sandbox type-checks Edge Function sources against the project's node_modules and a missing package fails the build even though the hosted function would resolve it itself.
+- Knowledge Checker print styles must clear backgrounds on page ancestors as well as worksheet cells, and remove ancestor screen-height constraints; otherwise the screen canvas prints as a large dark block below short sheets.

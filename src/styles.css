@@ -334,7 +334,6 @@
     background: white;
     color: black;
     print-color-adjust: exact;
-    -webkit-print-color-adjust: exact;
   }
 
   .app-header,
@@ -351,8 +350,27 @@
     display: none;
   }
 
+  html:has(.knowledge-checker-print),
   body:has(.knowledge-checker-print) {
-    background: white;
+    color-scheme: light;
+    background: white !important;
+    color: black !important;
+    print-color-adjust: economy;
+  }
+
+  /* Clear the screen canvas too, not just the worksheet's table cells. */
+  body:has(.knowledge-checker-print) *,
+  body:has(.knowledge-checker-print) *::before,
+  body:has(.knowledge-checker-print) *::after {
+    background: transparent !important;
+    color: black !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  body:has(.knowledge-checker-print) *:has(.knowledge-checker-print) {
+    min-height: 0 !important;
+    height: auto;
   }
 
   .knowledge-checker-print {

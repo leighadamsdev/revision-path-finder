@@ -1,6 +1,7 @@
 // Part of RevPlan Premium (Stripe). Needs the STRIPE_SECRET_KEY secret in Lovable Cloud.
 import Stripe from "npm:stripe@17.7.0";
 import { createClient, type SupabaseClient, type User } from "npm:@supabase/supabase-js@2";
+import { statusWithoutPayments } from "./status.ts";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -53,8 +54,14 @@ Deno.serve(async (req) => {
     const db = adminClient();
     const user = await signedInUser(db, req);
     if (!user?.email) return json({ error: "Please sign in again." }, 401);
-    // Payments not set up yet: everyone is on the free plan, no error.
-    if (!Deno.env.get("STRIPE_SECRET_KEY")) return json({ subscribed: false, payments_enabled: false });
+    // Keep account entitlements even when paid checkout is not configured.
+    if (!Deno.env.get("STRIPE_SECRET_KEY")) {
+      const { data: row, error } = await db.from("subscribers")
+        .select("subscribed, complimentary, plan, current_period_end")
+        .eq("user_id", user.id).maybeSingle();
+      if (error) throw error;
+      return json(statusWithoutPayments(row));
+    }
     const stripe = stripeClient();
     const customer = await findCustomer(stripe, db, user);
     const now = new Date().toISOString();

@@ -826,6 +826,25 @@ export type Database = {
         }
         Relationships: []
       }
+      premium_signup_promotion: {
+        Row: {
+          enabled: boolean
+          id: boolean
+          starts_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          enabled?: boolean
+          id?: boolean
+          starts_at?: string
+        }
+        Update: {
+          enabled?: boolean
+          id?: boolean
+          starts_at?: string
+        }
+        Relationships: []
+      }
       profiles: {
         Row: {
           created_at: string

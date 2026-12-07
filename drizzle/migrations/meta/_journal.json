@@ -92,6 +92,13 @@
       "when": 1792959602419,
       "tag": "0012_apply_practice_sets_and_complimentary_premium",
       "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1796664979499,
+      "tag": "0013_new_account_complimentary_premium",
+      "breakpoints": true
     }
   ]
 }

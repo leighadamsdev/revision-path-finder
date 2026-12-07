@@ -45,6 +45,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
+import { hasCheckerWork } from "@/lib/checker-work";
 
 export const Route = createFileRoute("/_authenticated/knowledge-checker")({
   head: () => ({
@@ -244,33 +245,13 @@ function KnowledgeCheckerPage() {
   const [mode, setMode] = useState<"recall" | "check">("recall");
   const [remaining, setRemaining] = useState(30 * 60);
   const [running, setRunning] = useState(false);
-  const [loaded, setLoaded] = useState(false);
   const [showFlashcards, setShowFlashcards] = useState(false);
   const [printDrafts, setPrintDrafts] = useState<CheckerDraft[] | null>(null);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   useEffect(() => {
-    const saved = window.localStorage.getItem(STORAGE_KEY);
-    if (saved) {
-      try {
-        const parsed = JSON.parse(saved) as CheckerDraft;
-        if (Array.isArray(parsed.rows) && parsed.rows.length > 0) {
-          setDraft({
-            ...parsed,
-            rows: parsed.rows.map((row) => ({ ...row, recall: withBullet(row.recall), gaps: withBullet(row.gaps) })),
-          });
-        }
-      } catch {
-        window.localStorage.removeItem(STORAGE_KEY);
-      }
-    }
-    setLoaded(true);
+    window.localStorage.removeItem(STORAGE_KEY);
   }, []);
-
-  useEffect(() => {
-    if (!loaded) return;
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(draft));
-  }, [draft, loaded]);
 
   useEffect(() => {
     if (!running) return;
@@ -511,6 +492,13 @@ function KnowledgeCheckerPage() {
         </header>
 
         <SavedCheckers
+          subjectNames={subjectOptions.filter((subject) => subject.mine).map((subject) => subject.name)}
+          dirty={hasCheckerWork(draft)}
+          onCreate={(name) => {
+            const subject = subjectOptions.find((subject) => subject.name === name);
+            if (subject) chooseSubject(subject.id);
+            sheetRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+          }}
           subject={draft.subject}
           topic={draft.topic}
           components={draft.rows.map((r) => r.component)}
@@ -641,7 +629,7 @@ function KnowledgeCheckerPage() {
               <Button type="button" size="sm" variant="ghost" onClick={() => setMode("recall")} className={cn("rounded-[6px]", mode === "recall" && "bg-structure text-structure-foreground hover:bg-structure hover:text-structure-foreground")}><EyeOff /> 1. Closed book</Button>
               <Button type="button" size="sm" variant="ghost" onClick={() => setMode("check")} className={cn("rounded-[6px]", mode === "check" && "bg-primary text-primary-foreground hover:bg-primary hover:text-primary-foreground")}><BookOpen /> 2. Check gaps</Button>
             </div>
-            <p className="text-xs font-bold text-muted-foreground">Your work saves automatically on this device.</p>
+                <p className="text-xs font-bold text-muted-foreground">Save your checker to keep it for another visit.</p>
           </div>
 
           <div className="divide-y divide-border">

@@ -68,6 +68,7 @@
 - [x] Knowledge Checker: name saved entries by subject, date and RevPlan, keeping the topic visible
 - [x] My Subjects/My Topics: compact subject and topic dropdowns showing only the selected editor
 - [x] Knowledge Checker: saved library above the worksheet, with subject/checker dropdowns and only the selected checker's actions visible; desktop/mobile and print exclusion checked.
+- [x] Knowledge Checker: blank on each visit, subject boxes and empty-library creation prompt; save/keep/discard navigation choices and dirty-work tests checked.
 
 ## User management deployment
 - [x] Deploy the existing admin-users function; verify unsigned-in and non-admin requests are rejected.

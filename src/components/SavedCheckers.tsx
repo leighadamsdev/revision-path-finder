@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Eraser, FolderOpen, Printer, Save, Trash2 } from "lucide-react";
 import { toast } from "sonner";
+import { useBlocker } from "@tanstack/react-router";
 
 import {
   AlertDialog,
@@ -31,6 +32,9 @@ export function SavedCheckers({
   onLoad,
   onSaved,
   onPrint,
+  subjectNames,
+  onCreate,
+  dirty,
 }: {
   subject: string;
   topic: string;
@@ -40,11 +44,15 @@ export function SavedCheckers({
   onSaved: () => void;
   /** Prints blank saved checkers, with every topic area or paper on a fresh page. */
   onPrint: (checkers: CheckerToPrint[]) => void;
+  subjectNames: string[];
+  onCreate: (subject: string) => void;
+  dirty: boolean;
 }) {
   const [items, setItems] = useState<Saved[]>([]);
   const [busy, setBusy] = useState(false);
   const [selectedSubject, setSelectedSubject] = useState("");
   const [selectedCheckerId, setSelectedCheckerId] = useState("");
+  const blocker = useBlocker({ shouldBlockFn: () => dirty, enableBeforeUnload: dirty, withResolver: true });
 
   const refresh = useCallback(async () => {
     const { data } = await supabase.from("knowledge_checkers").select("id,subject,topic,rows,updated_at").order("subject").order("topic");
@@ -61,7 +69,8 @@ export function SavedCheckers({
     return [...m.entries()];
   }, [items]);
 
-  const activeGroup = groups.find(([name]) => name === selectedSubject) ?? groups[0];
+  const names = [...new Set([...subjectNames, ...groups.map(([name]) => name)])];
+  const activeGroup = groups.find(([name]) => name === selectedSubject);
   const subjectCheckers = activeGroup?.[1] ?? [];
   const activeChecker = subjectCheckers.find((checker) => checker.id === selectedCheckerId) ?? subjectCheckers[0];
 
@@ -70,18 +79,19 @@ export function SavedCheckers({
 
   async function save() {
     const rows = components.map((c) => c.trim()).filter(Boolean);
-    if (!subject.trim() || !topic.trim()) return void toast.error("Add a subject and topic title first.");
-    if (!rows.length) return void toast.error("Add at least one key component first.");
+    if (!subject.trim() || !topic.trim()) { toast.error("Add a subject and topic title first."); return false; }
+    if (!rows.length) { toast.error("Add at least one key component first."); return false; }
     setBusy(true);
     const existing = items.find((i) => i.subject.trim().toLowerCase() === subject.trim().toLowerCase() && i.topic.trim().toLowerCase() === topic.trim().toLowerCase());
     const { error } = existing
       ? await supabase.from("knowledge_checkers").update({ rows }).eq("id", existing.id)
       : await supabase.from("knowledge_checkers").insert({ subject: subject.trim(), topic: topic.trim(), rows });
     setBusy(false);
-    if (error) return void toast.error("Couldn't save — try again.");
+    if (error) { toast.error("Couldn't save — try again."); return false; }
     toast.success(existing ? "Saved checker updated. Blank sheet ready." : "Saved to your checker library. Blank sheet ready.");
     void refresh();
     onSaved();
+    return true;
   }
 
   /** Empties the whole library — the recovery option when a checker was saved or named wrong. */
@@ -129,17 +139,17 @@ export function SavedCheckers({
           ) : null}
         </div>
       </div>
-      {groups.length === 0 ? (
-        <p className="mt-4 text-sm font-semibold text-muted-foreground">Nothing saved yet.</p>
-      ) : (
+      <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
+        {names.map((name) => <Button key={name} type="button" variant="outline" aria-pressed={selectedSubject === name} onClick={() => { setSelectedSubject(name); setSelectedCheckerId(""); }} className={`h-auto min-h-12 whitespace-normal ${selectedSubject === name ? "border-selected bg-selected text-selected-foreground" : ""}`}>{name}</Button>)}
+      </div>
+      {(items.length === 0 || (selectedSubject && !subjectCheckers.length)) ? (
+        <div className="mt-4 space-y-2">
+          <p className="text-sm font-semibold text-muted-foreground">You don’t have any knowledge checkers saved{items.length ? ` for ${selectedSubject}` : ""}. Do you want to create one?</p>
+          <Button type="button" variant="outline" onClick={() => onCreate(selectedSubject)}>Create a knowledge checker</Button>
+        </div>
+      ) : !selectedSubject ? <p className="mt-4 text-sm text-muted-foreground">Click a subject to see your saved knowledge checkers.</p> : (
         <div className="mt-4 space-y-3">
           <div className="grid gap-3 sm:grid-cols-2">
-            <label className="min-w-0 text-sm font-bold">
-              Select a saved subject
-              <select className="mt-1 w-full min-w-0 rounded-[8px] border border-border bg-background px-3 py-2 text-sm text-foreground" value={activeGroup?.[0] ?? ""} onChange={(event) => { setSelectedSubject(event.target.value); setSelectedCheckerId(""); }}>
-                {groups.map(([name]) => <option key={name} value={name}>{name}</option>)}
-              </select>
-            </label>
             <label className="min-w-0 text-sm font-bold">
               Select a saved knowledge checker
               <select className="mt-1 w-full min-w-0 rounded-[8px] border border-border bg-background px-3 py-2 text-sm text-foreground" value={activeChecker?.id ?? ""} onChange={(event) => setSelectedCheckerId(event.target.value)}>
@@ -164,6 +174,19 @@ export function SavedCheckers({
           })() : null}
         </div>
       )}
+      <AlertDialog open={blocker.status === "blocked"} onOpenChange={(open) => { if (!open) blocker.reset?.(); }}>
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>Save your knowledge checker before leaving?</AlertDialogTitle>
+            <AlertDialogDescription>Save the subject, topic and key components to your library for reuse. Unsaved work will be cleared when you leave.</AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel disabled={busy}>Keep working</AlertDialogCancel>
+            <Button variant="outline" disabled={busy} onClick={() => blocker.proceed?.()}>Leave without saving</Button>
+            <Button disabled={busy} onClick={async () => { if (await save()) blocker.proceed?.(); }}>Save and leave</Button>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
     </section>
   );
 }

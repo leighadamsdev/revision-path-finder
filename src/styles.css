@@ -323,6 +323,12 @@
 }
 
 @media print {
+  /* Pop-up messages ("Saved to your checker library…") must never print on a sheet. */
+  [data-sonner-toaster],
+  [data-sonner-toast] {
+    display: none !important;
+  }
+
   @page {
     size: A4;
     margin: 1.5cm;

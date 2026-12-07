@@ -4,6 +4,7 @@ import { Printer } from "lucide-react";
 import { useEffect, useRef } from "react";
 
 import { Button } from "@/components/ui/button";
+import { printFileName, usePrintTitle } from "@/hooks/usePrintTitle";
 import { useActivePlan, usePlanSessions, usePlanSubjects } from "@/hooks/useActivePlan";
 import { detailedTopicText } from "@/lib/gcse-topics";
 import { planDayLabel, sortPlanDays } from "@/lib/plan-dates";
@@ -42,6 +43,10 @@ function PrintablePlanPage() {
   const subjectsQuery = usePlanSubjects(plan?.id);
   const sessionsQuery = usePlanSessions(plan?.id);
   const printed = useRef(false);
+  // Saving as PDF uses this as the file name, e.g. "My GCSE plan - Week 3 - Revision timetable".
+  usePrintTitle(
+    plan ? printFileName([plan.name, `Week ${Math.min(requestedWeek, plan.weeks)}`, "Revision timetable"]) : "",
+  );
   const ready = Boolean(plan) && !isLoading && !subjectsQuery.isLoading && !sessionsQuery.isLoading;
   // Go straight to the print dialog once the week is ready.
   useEffect(() => {

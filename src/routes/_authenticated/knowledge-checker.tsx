@@ -494,6 +494,10 @@ function KnowledgeCheckerPage() {
 
         <SavedCheckers
           subjectNames={subjectOptions.filter((subject) => subject.mine).map((subject) => subject.name)}
+          onSelectSubject={(name) => {
+            const subject = subjectOptions.find((subject) => subject.name === name);
+            if (subject) chooseSubject(subject.id);
+          }}
           dirty={hasCheckerWork(draft)}
           onCreate={(name) => {
             const subject = subjectOptions.find((subject) => subject.name === name);

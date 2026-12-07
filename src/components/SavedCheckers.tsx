@@ -34,6 +34,7 @@ export function SavedCheckers({
   onSaved,
   onPrint,
   subjectNames,
+  onSelectSubject,
   onCreate,
   dirty,
 }: {
@@ -46,6 +47,7 @@ export function SavedCheckers({
   /** Prints blank saved checkers, with every topic area or paper on a fresh page. */
   onPrint: (checkers: CheckerToPrint[]) => void;
   subjectNames: string[];
+  onSelectSubject: (subject: string) => void;
   onCreate: (subject: string) => void;
   dirty: boolean;
 }) {
@@ -143,7 +145,7 @@ export function SavedCheckers({
         </div>
       </div>
       <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
-        {names.map((name) => <Button key={name} type="button" variant="outline" aria-pressed={selectedSubject === name} onClick={() => { setSelectedSubject(name); setSelectedCheckerId(""); }} className={`h-auto min-h-12 whitespace-normal ${selectedSubject === name ? "border-selected bg-selected text-selected-foreground" : ""}`}>{name}</Button>)}
+        {names.map((name) => <Button key={name} type="button" variant="outline" aria-pressed={selectedSubject === name} onClick={() => { setSelectedSubject(name); setSelectedCheckerId(""); onSelectSubject(name); }} className={`h-auto min-h-12 whitespace-normal ${selectedSubject === name ? "border-selected bg-selected text-selected-foreground" : ""}`}>{name}</Button>)}
       </div>
       {(items.length === 0 || (selectedSubject && !subjectCheckers.length)) ? (
         <div className="mt-4 space-y-2">

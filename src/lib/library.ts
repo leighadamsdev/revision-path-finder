@@ -119,6 +119,23 @@ export async function deleteTopic(topicId: string) {
   if (error) throw error;
 }
 
+/** Deletes one topic from a topic area (a library item). */
+export async function deleteItem(itemId: string) {
+  const { error } = await supabase.from("library_items").delete().eq("id", itemId);
+  if (error) throw error;
+}
+
+/** Puts a deleted topic back where it was (for Undo). */
+export async function restoreItem(item: LibItem) {
+  const { error } = await supabase.from("library_items").insert({
+    topic_id: item.topic_id,
+    title: item.title,
+    position: item.position,
+    uncertain: item.uncertain,
+  });
+  if (error) throw error;
+}
+
 /** Files a topic away in the "Kept for later" folder (or brings it back). */
 export async function setTopicArchived(topicId: string, archived: boolean) {
   const { error } = await supabase.from("library_topics").update({ archived }).eq("id", topicId);

@@ -58,8 +58,9 @@ export type Database = {
           label: string
           official_exam_id: string | null
           paper_no: number
-          plan_id: string
+          plan_id: string | null
           subject_id: string
+          user_id: string
           verified: boolean
         }
         ComputedFields: never
@@ -72,8 +73,9 @@ export type Database = {
           label?: string
           official_exam_id?: string | null
           paper_no?: number
-          plan_id: string
+          plan_id?: string | null
           subject_id: string
+          user_id?: string
           verified?: boolean
         }
         Update: {
@@ -85,8 +87,9 @@ export type Database = {
           label?: string
           official_exam_id?: string | null
           paper_no?: number
-          plan_id?: string
+          plan_id?: string | null
           subject_id?: string
+          user_id?: string
           verified?: boolean
         }
         Relationships: [

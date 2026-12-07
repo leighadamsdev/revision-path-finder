@@ -120,6 +120,13 @@
       "when": 1796672585267,
       "tag": "0016_keep_exams_when_plan_deleted",
       "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1796673117100,
+      "tag": "0017_keep_exams_when_plan_deleted",
+      "breakpoints": true
     }
   ]
 }

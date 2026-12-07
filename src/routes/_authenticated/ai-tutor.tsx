@@ -9,7 +9,8 @@ import {
 import { PremiumPage } from "@/components/PremiumPage";
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import { Check, Copy, Download, ExternalLink } from "lucide-react";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { Bookmark, Check, Copy, Download, ExternalLink, FolderOpen, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 
 import { AppShell } from "@/components/AppShell";
@@ -37,6 +38,13 @@ import {
   type TutorTopic,
 } from "@/lib/tutor-prompt";
 import { takeTutorHandoff, tutorTier } from "@/lib/tutor-handoff";
+import {
+  deleteTutorPrompt,
+  fetchTutorPrompts,
+  saveTutorPrompt,
+  tutorPromptTitle,
+  type SavedTutorPrompt,
+} from "@/lib/tutor-prompts";
 
 export const Route = createFileRoute("/_authenticated/ai-tutor")({
   head: () => ({
@@ -111,6 +119,9 @@ function AiTutorPage() {
   const [style, setStyle] = useState<Style>(BLANK);
   const [assistant, setAssistant] = useState<AssistantValue>("chatgpt");
   const [copied, setCopied] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const queryClient = useQueryClient();
+  const saved = useQuery({ queryKey: ["tutor-prompts"], queryFn: fetchTutorPrompts });
 
   useEffect(() => {
     setStyle(loadStyle());
@@ -202,6 +213,68 @@ function AiTutorPage() {
     }
   }
 
+  async function save() {
+    if (!subject) return;
+    setSaving(true);
+    try {
+      const title = await saveTutorPrompt(prompt, {
+        subject,
+        board,
+        tier,
+        examDate,
+        chosen: [...chosen],
+        own,
+        rated,
+        style: style as unknown as Record<string, unknown>,
+        assistant,
+      });
+      const replaced = (saved.data ?? []).some((p) => p.title === title);
+      toast.success(replaced ? `Updated "${title}".` : `Saved as "${title}".`);
+      await queryClient.invalidateQueries({ queryKey: ["tutor-prompts"] });
+    } catch (e) {
+      toast.error((e as Error).message || "Couldn't save your prompt. Try again.");
+    } finally {
+      setSaving(false);
+    }
+  }
+
+  /** Puts a saved prompt's choices back into the form so it can be changed. */
+  function reopen(p: SavedTutorPrompt) {
+    const st = p.settings;
+    setSubject(st.subject);
+    setBoard(st.board ?? "");
+    setTier(st.tier ?? "");
+    setExamDate(st.examDate ?? "");
+    setChosen(new Set(st.chosen ?? []));
+    setOwn(st.own ?? []);
+    setRated(st.rated ?? []);
+    if (st.style) setStyle({ ...BLANK, ...(st.style as Partial<Style>) });
+    if (st.assistant && ASSISTANTS.some((a) => a.value === st.assistant))
+      setAssistant(st.assistant as AssistantValue);
+    toast.success(`Opened "${p.title}". Change anything, then save again to update it.`);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  async function copySaved(p: SavedTutorPrompt) {
+    try {
+      await navigator.clipboard.writeText(p.prompt);
+      toast.success(`Copied "${p.title}".`);
+    } catch {
+      toast.error("Couldn't copy automatically. Open it and copy from there instead.");
+    }
+  }
+
+  async function remove(p: SavedTutorPrompt) {
+    if (!window.confirm(`Delete "${p.title}"?`)) return;
+    try {
+      await deleteTutorPrompt(p.id);
+      toast.success(`Deleted "${p.title}".`);
+      await queryClient.invalidateQueries({ queryKey: ["tutor-prompts"] });
+    } catch {
+      toast.error("Couldn't delete it. Try again.");
+    }
+  }
+
   function download() {
     const blob = new Blob([prompt], { type: "text/plain" });
     const url = URL.createObjectURL(blob);
@@ -230,6 +303,54 @@ function AiTutorPage() {
             write a prompt you can paste into ChatGPT, Claude, Gemini or Copilot to turn it into
             your own GCSE tutor.
           </p>
+          {saved.data?.length ? (
+            <section
+              aria-labelledby="saved-tutors"
+              className="mt-5 rounded-[16px] bg-card p-4 ring-1 ring-border"
+            >
+              <h2 id="saved-tutors" className="text-[15px] font-bold">
+                My saved tutor prompts
+              </h2>
+              <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                {saved.data.map((p) => (
+                  <li
+                    key={p.id}
+                    className="flex flex-col gap-2 rounded-[12px] bg-background p-3 ring-1 ring-border"
+                  >
+                    <div className="min-w-0">
+                      <p className="truncate text-[14px] font-bold">{p.title}</p>
+                      <p className="text-[12px] font-medium text-muted-foreground">
+                        Saved{" "}
+                        {new Date(p.updated_at).toLocaleDateString("en-GB", {
+                          day: "numeric",
+                          month: "short",
+                          year: "numeric",
+                        })}
+                      </p>
+                    </div>
+                    <div className="flex flex-wrap gap-1.5">
+                      <Button type="button" size="sm" onClick={() => void copySaved(p)}>
+                        <Copy /> Copy
+                      </Button>
+                      <Button type="button" size="sm" variant="outline" onClick={() => reopen(p)}>
+                        <FolderOpen /> Open
+                      </Button>
+                      <Button
+                        type="button"
+                        size="sm"
+                        variant="ghost"
+                        className="text-muted-foreground"
+                        aria-label={`Delete ${p.title}`}
+                        onClick={() => void remove(p)}
+                      >
+                        <Trash2 />
+                      </Button>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
           <div className="mt-5 grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)]">
             <div className="min-w-0 space-y-4">
               <Section n={1} title="Subject and exam">
@@ -579,6 +700,14 @@ function AiTutorPage() {
                   <Button type="button" onClick={() => void copy()} disabled={!subject}>
                     {copied ? <Check /> : <Copy />} {copied ? "Copied" : "Copy prompt"}
                   </Button>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    onClick={() => void save()}
+                    disabled={!subject || saving}
+                  >
+                    <Bookmark /> {saving ? "Saving…" : "Save"}
+                  </Button>
                   <Button type="button" variant="outline" onClick={download} disabled={!subject}>
                     <Download /> Download
                   </Button>
@@ -590,6 +719,13 @@ function AiTutorPage() {
                     </Button>
                   ) : null}
                 </div>
+                {subject ? (
+                  <p className="mt-2 text-[12px] font-medium text-muted-foreground">
+                    Saves as{" "}
+                    <strong className="text-foreground">{tutorPromptTitle(subject)}</strong>. Saving
+                    again updates it.
+                  </p>
+                ) : null}
                 <ol className="mt-3 list-decimal space-y-1 pl-5 text-[12px] font-medium text-muted-foreground">
                   <li>Copy the prompt.</li>
                   <li>{assistantInfo.howTo}</li>

@@ -961,7 +961,10 @@ export async function savePlanSubjects(
   await syncExamsFromColumns(planId);
 }
 
-/** Permanently deletes a plan along with its sessions and subject links. */
+/**
+ * Permanently deletes a plan along with its sessions, topics and subject links. Its exams
+ * (official papers, mocks and other exams) are kept, unlinked, and join the next plan.
+ */
 export async function deletePlan(planId: string) {
   const { error: topicError } = await supabase.from("plan_topics").delete().eq("plan_id", planId);
   if (topicError) throw topicError;

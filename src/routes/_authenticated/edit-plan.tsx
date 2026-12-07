@@ -598,7 +598,8 @@ function EditPlanPage() {
         <div className="mt-6 rounded-[16px] bg-card p-5 ring-1 ring-border">
           <p className="text-sm font-extrabold tracking-tight">Delete this plan</p>
           <p className="mt-1 text-[13px] font-medium text-muted-foreground">
-            Removes the plan and every session in it. This can't be undone.
+            Removes the plan and every session in it. This can't be undone. Your exams and mocks
+            are kept for your next plan.
           </p>
           <Button variant="destructive" className="mt-3" onClick={() => { setDeleteText(""); setDeleteOpen(true); }}>
             <Trash2 aria-hidden="true" />

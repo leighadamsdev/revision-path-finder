@@ -16,8 +16,12 @@ import {
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 
-type Saved = { id: string; subject: string; topic: string; rows: string[] };
+type Saved = { id: string; subject: string; topic: string; rows: string[]; updated_at: string };
 export type CheckerToPrint = { subject: string; topic: string; components: string[] };
+
+function savedDate(value: string) {
+  return new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric" }).format(new Date(value));
+}
 
 /** Library of reusable Knowledge Checkers, grouped by subject. Loading gives a fresh, blank copy. */
 export function SavedCheckers({
@@ -41,7 +45,7 @@ export function SavedCheckers({
   const [busy, setBusy] = useState(false);
 
   const refresh = useCallback(async () => {
-    const { data } = await supabase.from("knowledge_checkers").select("id,subject,topic,rows").order("subject").order("topic");
+    const { data } = await supabase.from("knowledge_checkers").select("id,subject,topic,rows,updated_at").order("subject").order("topic");
     setItems((data ?? []).map((d) => ({ ...d, rows: Array.isArray(d.rows) ? (d.rows as string[]) : [] })));
   }, []);
   useEffect(() => void refresh(), [refresh]);
@@ -132,7 +136,10 @@ export function SavedCheckers({
               <ul className="mt-2 space-y-2">
                 {list.map((c) => (
                   <li key={c.id} className="flex flex-wrap items-center gap-2 rounded-[8px] bg-background px-3 py-2 ring-1 ring-border">
-                    <span className="min-w-0 flex-1 text-sm font-bold">{c.topic} <span className="font-semibold text-muted-foreground">· {c.rows.length} components</span></span>
+                    <span className="min-w-0 flex-1 text-sm font-bold">
+                      <span className="block">{c.subject.trim() || "No subject"} · {savedDate(c.updated_at)} · RevPlan</span>
+                      <span className="mt-0.5 block text-xs font-semibold text-muted-foreground">{c.topic} · {c.rows.length} components</span>
+                    </span>
                     <Button type="button" size="sm" variant="outline" onClick={() => { onLoad({ subject: c.subject, topic: c.topic, components: c.rows }); window.scrollTo({ top: 0, behavior: "smooth" }); toast.success("Fresh copy opened."); }}><FolderOpen /> Open</Button>
                     <Button type="button" size="sm" variant="outline" onClick={() => onPrint(printable([c]))}><Printer /> Print</Button>
                     <Button type="button" size="icon" variant="ghost" aria-label={`Delete ${c.topic}`} onClick={async () => { if (!window.confirm(`Delete saved checker “${c.topic}”?`)) return; await supabase.from("knowledge_checkers").delete().eq("id", c.id); void refresh(); }}><Trash2 /></Button>

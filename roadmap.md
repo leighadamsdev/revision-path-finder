@@ -64,6 +64,8 @@
 
 - [x] My Topics: archive folder (Kept for later) + red/amber/green filter
 - [x] My Topics: add topic directly under each DfE heading (store category on topic)
+- [x] Knowledge Checker: print saved topics/papers on separate pages with low-ink black-on-white output
+- [x] Knowledge Checker: name saved entries by subject, date and RevPlan, keeping the topic visible
 
 ## User management deployment
 - [x] Deploy the existing admin-users function; verify unsigned-in and non-admin requests are rejected.

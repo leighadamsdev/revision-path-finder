@@ -2,6 +2,7 @@ import { PremiumPage } from "@/components/PremiumPage";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { flushSync } from "react-dom";
+import { printFileName, usePrintTitle } from "@/hooks/usePrintTitle";
 import {
   BookOpen,
   Clock3,
@@ -269,6 +270,22 @@ function KnowledgeCheckerPage() {
       if (timerRef.current) clearInterval(timerRef.current);
     };
   }, [running]);
+
+  // Saving as PDF uses this as the file name, e.g. "History - Elizabethan government -
+  // Knowledge Checker - 7 Dec 2026".
+  const sheets = printDrafts ?? [draft];
+  const subjectsPrinted = [...new Set(sheets.map((d) => d.subject.trim()).filter(Boolean))];
+  const topicsPrinted = [...new Set(sheets.map((d) => d.topic.trim()).filter(Boolean))];
+  usePrintTitle(
+    printFileName([
+      subjectsPrinted.join(", ") || "GCSE",
+      topicsPrinted.length === 1 ? topicsPrinted[0] : topicsPrinted.length > 1 ? `${topicsPrinted.length} topics` : null,
+      sheets.length > 1 ? "Knowledge Checkers" : "Knowledge Checker",
+      sheets.length === 1 && sheets[0]!.date.trim()
+        ? sheets[0]!.date.trim()
+        : new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }),
+    ]),
+  );
 
   useEffect(() => {
     if (!printDrafts) return;

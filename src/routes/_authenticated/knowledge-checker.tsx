@@ -510,6 +510,21 @@ function KnowledgeCheckerPage() {
           </div>
         </header>
 
+        <SavedCheckers
+          subject={draft.subject}
+          topic={draft.topic}
+          components={draft.rows.map((r) => r.component)}
+          onSaved={() => {
+            resetChecker();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }}
+          onPrint={printSavedCheckers}
+          onLoad={({ subject, topic, components }) => {
+            setDraft((c) => ({ ...c, subject, topic, rows: components.map((component, i) => ({ id: `row-${Date.now()}-${i}`, component, recall: BULLET, gaps: BULLET })) }));
+            setMode("recall");
+          }}
+        />
+
         <section ref={sheetRef} className={`mt-7 rounded-[8px] border border-structure bg-card shadow-[0_20px_60px_-25px] shadow-structure/35 print:hidden ${fullScreen ? "fixed inset-0 z-50 mt-0 overflow-y-auto rounded-none" : "overflow-hidden"}`}>
           <div className="flex flex-col gap-4 bg-structure p-5 text-structure-foreground sm:flex-row sm:items-center sm:justify-between">
             <div>
@@ -729,20 +744,6 @@ function KnowledgeCheckerPage() {
         ) : null}
 
         {showFlashcards ? <FlashcardPanel flashcards={flashcards} /> : null}
-        <SavedCheckers
-          subject={draft.subject}
-          topic={draft.topic}
-          components={draft.rows.map((r) => r.component)}
-          onSaved={() => {
-            resetChecker();
-            window.scrollTo({ top: 0, behavior: "smooth" });
-          }}
-          onPrint={printSavedCheckers}
-          onLoad={({ subject, topic, components }) => {
-            setDraft((c) => ({ ...c, subject, topic, rows: components.map((component, i) => ({ id: `row-${Date.now()}-${i}`, component, recall: BULLET, gaps: BULLET })) }));
-            setMode("recall");
-          }}
-        />
         <section className="mt-8 rounded-[8px] bg-structure p-6 text-structure-foreground print:hidden sm:flex sm:items-center sm:justify-between sm:gap-6">
           <div><h2 className="text-xl font-extrabold">Use these gaps to build your plan</h2><p className="mt-1 text-sm font-semibold text-structure-foreground/70">When you reach the topic step, RevPlan will offer to mark these gaps red so they get more revision time.</p></div>
           <Button asChild className="mt-4 shrink-0 sm:mt-0">

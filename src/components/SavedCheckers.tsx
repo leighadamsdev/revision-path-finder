@@ -43,6 +43,8 @@ export function SavedCheckers({
 }) {
   const [items, setItems] = useState<Saved[]>([]);
   const [busy, setBusy] = useState(false);
+  const [selectedSubject, setSelectedSubject] = useState("");
+  const [selectedCheckerId, setSelectedCheckerId] = useState("");
 
   const refresh = useCallback(async () => {
     const { data } = await supabase.from("knowledge_checkers").select("id,subject,topic,rows,updated_at").order("subject").order("topic");
@@ -58,6 +60,10 @@ export function SavedCheckers({
     }
     return [...m.entries()];
   }, [items]);
+
+  const activeGroup = groups.find(([name]) => name === selectedSubject) ?? groups[0];
+  const subjectCheckers = activeGroup?.[1] ?? [];
+  const activeChecker = subjectCheckers.find((checker) => checker.id === selectedCheckerId) ?? subjectCheckers[0];
 
   const printable = (checkers: Saved[]): CheckerToPrint[] =>
     checkers.map((checker) => ({ subject: checker.subject, topic: checker.topic, components: checker.rows }));
@@ -126,16 +132,26 @@ export function SavedCheckers({
       {groups.length === 0 ? (
         <p className="mt-4 text-sm font-semibold text-muted-foreground">Nothing saved yet.</p>
       ) : (
-        <div className="mt-4 space-y-4">
-          {groups.map(([name, list]) => (
-            <div key={name}>
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <h3 className="text-sm font-extrabold uppercase text-muted-foreground">{name}</h3>
-                <Button type="button" size="sm" variant="ghost" onClick={() => onPrint(printable(list))}><Printer /> Print this subject</Button>
-              </div>
-              <ul className="mt-2 space-y-2">
-                {list.map((c) => (
-                  <li key={c.id} className="flex flex-wrap items-center gap-2 rounded-[8px] bg-background px-3 py-2 ring-1 ring-border">
+        <div className="mt-4 space-y-3">
+          <div className="grid gap-3 sm:grid-cols-2">
+            <label className="min-w-0 text-sm font-bold">
+              Select a saved subject
+              <select className="mt-1 w-full min-w-0 rounded-[8px] border border-border bg-background px-3 py-2 text-sm text-foreground" value={activeGroup?.[0] ?? ""} onChange={(event) => { setSelectedSubject(event.target.value); setSelectedCheckerId(""); }}>
+                {groups.map(([name]) => <option key={name} value={name}>{name}</option>)}
+              </select>
+            </label>
+            <label className="min-w-0 text-sm font-bold">
+              Select a saved knowledge checker
+              <select className="mt-1 w-full min-w-0 rounded-[8px] border border-border bg-background px-3 py-2 text-sm text-foreground" value={activeChecker?.id ?? ""} onChange={(event) => setSelectedCheckerId(event.target.value)}>
+                {subjectCheckers.map((checker) => <option key={checker.id} value={checker.id}>{checker.topic} · {savedDate(checker.updated_at)} · RevPlan</option>)}
+              </select>
+            </label>
+          </div>
+          <Button type="button" size="sm" variant="ghost" onClick={() => onPrint(printable(subjectCheckers))}><Printer /> Print this subject</Button>
+          {activeChecker ? (() => {
+            const c = activeChecker;
+            return (
+                  <div className="flex flex-wrap items-center gap-2 rounded-[8px] bg-background px-3 py-2 ring-1 ring-border">
                     <span className="min-w-0 flex-1 text-sm font-bold">
                       <span className="block">{c.subject.trim() || "No subject"} · {savedDate(c.updated_at)} · RevPlan</span>
                       <span className="mt-0.5 block text-xs font-semibold text-muted-foreground">{c.topic} · {c.rows.length} components</span>
@@ -143,11 +159,9 @@ export function SavedCheckers({
                     <Button type="button" size="sm" variant="outline" onClick={() => { onLoad({ subject: c.subject, topic: c.topic, components: c.rows }); window.scrollTo({ top: 0, behavior: "smooth" }); toast.success("Fresh copy opened."); }}><FolderOpen /> Open</Button>
                     <Button type="button" size="sm" variant="outline" onClick={() => onPrint(printable([c]))}><Printer /> Print</Button>
                     <Button type="button" size="icon" variant="ghost" aria-label={`Delete ${c.topic}`} onClick={async () => { if (!window.confirm(`Delete saved checker “${c.topic}”?`)) return; await supabase.from("knowledge_checkers").delete().eq("id", c.id); void refresh(); }}><Trash2 /></Button>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+                  </div>
+            );
+          })() : null}
         </div>
       )}
     </section>

@@ -106,6 +106,8 @@ export function LibraryManager({ subjects, refresh, showTopics = true, mode = "a
   const [readyFor, setReadyFor] = useState<LibSubject | null>(null);
   const [editSubject, setEditSubject] = useState<LibSubject | null>(null);
   const [editTopic, setEditTopic] = useState<LibTopic | null>(null);
+  const [selectedSubjectId, setSelectedSubjectId] = useState("");
+  const [selectedTopicId, setSelectedTopicId] = useState("");
   const [removeTopic, setRemoveTopic] = useState<{ topic: LibTopic; sessions: number } | null>(null);
   const [open, setOpen] = useState<Set<string>>(new Set());
   const [folderOpen, setFolderOpen] = useState<Set<string>>(new Set());
@@ -114,6 +116,14 @@ export function LibraryManager({ subjects, refresh, showTopics = true, mode = "a
   // On My Topics, every sub-topic can be rated red, amber or green right where it's listed.
   const canRate = mode === "topics";
   const topicRatings = useTopicRatings();
+  const activeSubject = subjects.find((s) => s.id === selectedSubjectId) ?? subjects[0] ?? null;
+  const activeRatings = activeSubject && canRate ? withWholeTopicRatings(topicRatings.ratings[activeSubject.name] ?? {}, activeSubject.topics) : {};
+  const topicChoices = activeSubject
+    ? canRate && rag.filtering
+      ? activeSubject.topics.filter((t) => topicLines(t).some((line) => rag.matches(activeRatings[line])))
+      : activeSubject.topics
+    : [];
+  const activeTopic = topicChoices.find((t) => t.id === selectedTopicId) ?? topicChoices[0] ?? null;
 
   async function reloadArchived() {
     if (mode === "subjects") return;
@@ -161,14 +171,53 @@ export function LibraryManager({ subjects, refresh, showTopics = true, mode = "a
           </div>
         </div>
       ) : null}
-      {subjects.map((s) => {
+
+      {mode !== "all" && activeSubject ? (
+        <div className="grid gap-3 rounded-[12px] bg-card p-4 ring-1 ring-border">
+          <label className="space-y-2 text-xs font-extrabold uppercase text-muted-foreground">
+            Select a subject to edit
+            <select
+              className={libField}
+              value={activeSubject.id}
+              onChange={(e) => {
+                setSelectedSubjectId(e.target.value);
+                setSelectedTopicId("");
+              }}
+            >
+              {subjects.map((subject) => <option key={subject.id} value={subject.id}>{subject.name}</option>)}
+            </select>
+          </label>
+          {mode === "topics" && activeSubject.topics.length > 0 ? (
+            <label className="space-y-2 text-xs font-extrabold uppercase text-muted-foreground">
+              Select a topic area or paper to edit
+              <select
+                className={libField}
+                value={activeTopic?.id ?? ""}
+                disabled={topicChoices.length === 0}
+                onChange={(e) => setSelectedTopicId(e.target.value)}
+              >
+                {topicChoices.length === 0 ? <option value="">No topics match the selected ratings</option> : null}
+                {groupByDfeCategory(activeSubject.name, topicChoices).map((group) => (
+                  <optgroup key={group.category} label={group.category}>
+                    {group.topics.map((topic) => <option key={topic.id} value={topic.id}>{topic.title}</option>)}
+                  </optgroup>
+                ))}
+              </select>
+            </label>
+          ) : null}
+          <p className="text-[12px] font-medium text-muted-foreground">Only your selection is shown, keeping this page short and easy to use.</p>
+        </div>
+      ) : null}
+
+      {(mode === "all" ? subjects : activeSubject ? [activeSubject] : []).map((s) => {
         const ratings = canRate ? withWholeTopicRatings(topicRatings.ratings[s.name] ?? {}, s.topics) : {};
         const items = s.topics.reduce((n, t) => n + t.items.length, 0);
         // Rating filter: a topic shows when any of its rateable lines has the chosen colour.
-        const visibleTopics =
+        const matchingTopics =
           canRate && rag.filtering
             ? s.topics.filter((t) => topicLines(t).some((line) => rag.matches(ratings[line])))
             : s.topics;
+        const visibleTopics = mode === "topics" ? (activeTopic ? [activeTopic] : []) : matchingTopics;
         const keptForLater = archivedFor(s.id);
         const isOpen = mode === "topics" || open.has(s.id);
         return (

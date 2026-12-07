@@ -1,6 +1,7 @@
 import { PremiumPage } from "@/components/PremiumPage";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
+import { flushSync } from "react-dom";
 import {
   BookOpen,
   Clock3,
@@ -743,44 +744,109 @@ function KnowledgeCheckerPage() {
   );
 }
 
+/** Splits row heights into pages: no row is split across two pages unless it's taller than a page. */
+function paginateRows(rowHeights: number[], headerHeight: number, pageHeight: number): number[][] {
+  const pages: number[][] = [];
+  let page: number[] = [];
+  let used = headerHeight;
+  rowHeights.forEach((height, index) => {
+    if (page.length && used + height > pageHeight) {
+      pages.push(page);
+      page = [];
+      used = headerHeight;
+    }
+    page.push(index);
+    used += height;
+  });
+  if (page.length) pages.push(page);
+  return pages.length ? pages : [[]];
+}
+
 function PrintableChecker({ draft }: { draft: CheckerDraft }) {
   const subject = draft.subject.trim() || "____________________________";
   const topic = draft.topic.trim() || "____________________________";
   const date = draft.date.trim() || "____________";
+  const measureRef = useRef<HTMLDivElement>(null);
+  const [pages, setPages] = useState<number[][]>(() => [draft.rows.map((_, i) => i)]);
+
+  // Measure a hidden copy of the table laid out at A4 width, then start any row that
+  // won't fit on the current page on a new page, with the headings repeated.
+  const paginate = useCallback(() => {
+    const el = measureRef.current;
+    if (!el) return;
+    const pageHeight = el.querySelector<HTMLElement>(".checker-print-page-height")?.getBoundingClientRect().height ?? 0;
+    const header = el.querySelector("thead")?.getBoundingClientRect().height ?? 0;
+    const rows = Array.from(el.querySelectorAll("tbody tr")).map((r) => r.getBoundingClientRect().height);
+    if (!pageHeight) return;
+    // Leave a little room for rounding and borders.
+    const next = paginateRows(rows, header, pageHeight * 0.98);
+    setPages((prev) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next));
+  }, []);
+
+  useLayoutEffect(() => {
+    paginate();
+  }, [draft, paginate]);
+
+  useEffect(() => {
+    void document.fonts?.ready.then(paginate);
+    const beforePrint = () => flushSync(paginate);
+    window.addEventListener("beforeprint", beforePrint);
+    return () => window.removeEventListener("beforeprint", beforePrint);
+  }, [paginate]);
+
+  const head = (
+    <thead>
+      <tr>
+        <th colSpan={3}>
+          <div className="checker-print-repeat-header">
+            <span>Subject: {subject}</span>
+            <span>Topic area / paper: {topic}</span>
+            <span>Date: {date}</span>
+          </div>
+        </th>
+      </tr>
+      <tr>
+        <th>Key component</th>
+        <th>What I already know</th>
+        <th>Gaps and corrections</th>
+      </tr>
+    </thead>
+  );
+  const row = (index: number) => {
+    const r = draft.rows[index];
+    if (!r) return null;
+    return (
+      <tr key={r.id}>
+        <td>
+          <strong>{index + 1}. </strong>
+          {r.component.trim() || ""}
+        </td>
+        <td>{hasPoints(r.recall) ? r.recall : ""}</td>
+        <td>{hasPoints(r.gaps) ? r.gaps : ""}</td>
+      </tr>
+    );
+  };
 
   return (
-    <section className="checker-print-sheet" aria-label="Printable Knowledge Checker sheet">
-      <table className="checker-print-table">
-        <thead>
-          <tr>
-            <th colSpan={3}>
-              <div className="checker-print-repeat-header">
-                <span>Subject: {subject}</span>
-                <span>Topic area / paper: {topic}</span>
-                <span>Date: {date}</span>
-              </div>
-            </th>
-          </tr>
-          <tr>
-            <th>Key component</th>
-            <th>What I already know</th>
-            <th>Gaps and corrections</th>
-          </tr>
-        </thead>
-        <tbody>
-          {draft.rows.map((row, index) => (
-            <tr key={row.id}>
-              <td>
-                <strong>{index + 1}. </strong>
-                {row.component.trim() || ""}
-              </td>
-              <td>{hasPoints(row.recall) ? row.recall : ""}</td>
-              <td>{hasPoints(row.gaps) ? row.gaps : ""}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </section>
+    <>
+      <section className="checker-print-sheet" aria-label="Printable Knowledge Checker sheet">
+        {pages.map((indexes, p) => (
+          <div key={p} className="checker-print-page">
+            <table className="checker-print-table">
+              {head}
+              <tbody>{indexes.map(row)}</tbody>
+            </table>
+          </div>
+        ))}
+      </section>
+      <div ref={measureRef} className="checker-print-measure" aria-hidden="true">
+        <div className="checker-print-page-height" />
+        <table className="checker-print-table">
+          {head}
+          <tbody>{draft.rows.map((_, i) => row(i))}</tbody>
+        </table>
+      </div>
+    </>
   );
 }
 

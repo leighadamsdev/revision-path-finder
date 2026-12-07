@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Eraser, FolderOpen, Save, Trash2 } from "lucide-react";
+import { Eraser, FolderOpen, Printer, Save, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 
 import {
@@ -17,6 +17,7 @@ import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 
 type Saved = { id: string; subject: string; topic: string; rows: string[] };
+export type CheckerToPrint = { subject: string; topic: string; components: string[] };
 
 /** Library of reusable Knowledge Checkers, grouped by subject. Loading gives a fresh, blank copy. */
 export function SavedCheckers({
@@ -25,13 +26,16 @@ export function SavedCheckers({
   components,
   onLoad,
   onSaved,
+  onPrint,
 }: {
   subject: string;
   topic: string;
   components: string[];
-  onLoad: (c: { subject: string; topic: string; components: string[] }) => void;
+  onLoad: (c: CheckerToPrint) => void;
   /** Runs once a save lands, so the page can be cleared ready for the next checker. */
   onSaved: () => void;
+  /** Prints blank saved checkers, with every topic area or paper on a fresh page. */
+  onPrint: (checkers: CheckerToPrint[]) => void;
 }) {
   const [items, setItems] = useState<Saved[]>([]);
   const [busy, setBusy] = useState(false);
@@ -50,6 +54,9 @@ export function SavedCheckers({
     }
     return [...m.entries()];
   }, [items]);
+
+  const printable = (checkers: Saved[]): CheckerToPrint[] =>
+    checkers.map((checker) => ({ subject: checker.subject, topic: checker.topic, components: checker.rows }));
 
   async function save() {
     const rows = components.map((c) => c.trim()).filter(Boolean);
@@ -84,10 +91,13 @@ export function SavedCheckers({
         <div>
           <p className="text-xs font-extrabold uppercase text-muted-foreground">My checker library</p>
           <h2 className="mt-1 text-2xl font-extrabold">Saved Knowledge Checkers</h2>
-          <p className="mt-1 text-sm font-semibold text-muted-foreground">Save the key components once, then open a fresh copy whenever you revise that topic again. Saving clears the sheet ready for your next one.</p>
+          <p className="mt-1 text-sm font-semibold text-muted-foreground">Save the key components once, then open or print a fresh copy whenever you revise that topic again. Each saved topic area or paper prints on a separate page.</p>
         </div>
         <div className="flex flex-wrap gap-2">
           <Button type="button" disabled={busy} onClick={() => void save()}><Save /> Save this checker</Button>
+          {items.length > 0 ? (
+            <Button type="button" variant="outline" onClick={() => onPrint(printable(items))}><Printer /> Print all saved</Button>
+          ) : null}
           {groups.length > 0 ? (
             <AlertDialog>
               <AlertDialogTrigger asChild>
@@ -115,12 +125,16 @@ export function SavedCheckers({
         <div className="mt-4 space-y-4">
           {groups.map(([name, list]) => (
             <div key={name}>
-              <h3 className="text-sm font-extrabold uppercase text-muted-foreground">{name}</h3>
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h3 className="text-sm font-extrabold uppercase text-muted-foreground">{name}</h3>
+                <Button type="button" size="sm" variant="ghost" onClick={() => onPrint(printable(list))}><Printer /> Print this subject</Button>
+              </div>
               <ul className="mt-2 space-y-2">
                 {list.map((c) => (
-                  <li key={c.id} className="flex items-center gap-2 rounded-[8px] bg-background px-3 py-2 ring-1 ring-border">
+                  <li key={c.id} className="flex flex-wrap items-center gap-2 rounded-[8px] bg-background px-3 py-2 ring-1 ring-border">
                     <span className="min-w-0 flex-1 text-sm font-bold">{c.topic} <span className="font-semibold text-muted-foreground">· {c.rows.length} components</span></span>
                     <Button type="button" size="sm" variant="outline" onClick={() => { onLoad({ subject: c.subject, topic: c.topic, components: c.rows }); window.scrollTo({ top: 0, behavior: "smooth" }); toast.success("Fresh copy opened."); }}><FolderOpen /> Open</Button>
+                    <Button type="button" size="sm" variant="outline" onClick={() => onPrint(printable([c]))}><Printer /> Print</Button>
                     <Button type="button" size="icon" variant="ghost" aria-label={`Delete ${c.topic}`} onClick={async () => { if (!window.confirm(`Delete saved checker “${c.topic}”?`)) return; await supabase.from("knowledge_checkers").delete().eq("id", c.id); void refresh(); }}><Trash2 /></Button>
                   </li>
                 ))}

@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 
 import { PublicHeader } from "@/components/PublicHeader";
-import { SavedCheckers } from "@/components/SavedCheckers";
+import { SavedCheckers, type CheckerToPrint } from "@/components/SavedCheckers";
 import { useAuth } from "@/hooks/useAuth";
 import { useActivePlan, usePlanSubjects } from "@/hooks/useActivePlan";
 import { FocusSound } from "@/components/FocusSound";
@@ -246,6 +246,7 @@ function KnowledgeCheckerPage() {
   const [running, setRunning] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const [showFlashcards, setShowFlashcards] = useState(false);
+  const [printDrafts, setPrintDrafts] = useState<CheckerDraft[] | null>(null);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   useEffect(() => {
@@ -286,6 +287,31 @@ function KnowledgeCheckerPage() {
       if (timerRef.current) clearInterval(timerRef.current);
     };
   }, [running]);
+
+  useEffect(() => {
+    if (!printDrafts) return;
+    const afterPrint = () => setPrintDrafts(null);
+    window.addEventListener("afterprint", afterPrint);
+    const timeout = window.setTimeout(() => window.print(), 0);
+    return () => {
+      window.clearTimeout(timeout);
+      window.removeEventListener("afterprint", afterPrint);
+    };
+  }, [printDrafts]);
+
+  function printSavedCheckers(checkers: CheckerToPrint[]) {
+    setPrintDrafts(checkers.map((checker, checkerIndex) => ({
+      subject: checker.subject,
+      topic: checker.topic,
+      date: "",
+      rows: checker.components.map((component, rowIndex) => ({
+        id: `saved-print-${checkerIndex}-${rowIndex}`,
+        component,
+        recall: BULLET,
+        gaps: BULLET,
+      })),
+    })));
+  }
 
   const totals = useMemo(
     () => ({
@@ -638,7 +664,12 @@ function KnowledgeCheckerPage() {
           </div>
         </section>
 
-        <PrintableChecker draft={draft} />
+        {(printDrafts ?? [draft]).map((printDraft, index) => (
+          <PrintableChecker
+            key={printDrafts ? `${printDraft.subject}-${printDraft.topic}-${index}` : "current-sheet"}
+            draft={printDraft}
+          />
+        ))}
 
         <div className="mt-5 flex flex-wrap items-center justify-between gap-3 print:hidden">
           <div className="flex flex-wrap gap-2">
@@ -706,6 +737,7 @@ function KnowledgeCheckerPage() {
             resetChecker();
             window.scrollTo({ top: 0, behavior: "smooth" });
           }}
+          onPrint={printSavedCheckers}
           onLoad={({ subject, topic, components }) => {
             setDraft((c) => ({ ...c, subject, topic, rows: components.map((component, i) => ({ id: `row-${Date.now()}-${i}`, component, recall: BULLET, gaps: BULLET })) }));
             setMode("recall");
@@ -735,7 +767,7 @@ function PrintableChecker({ draft }: { draft: CheckerDraft }) {
             <th colSpan={3}>
               <div className="checker-print-repeat-header">
                 <span>Subject: {subject}</span>
-                <span>Topic title: {topic}</span>
+                <span>Topic area / paper: {topic}</span>
                 <span>Date: {date}</span>
               </div>
             </th>

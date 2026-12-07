@@ -99,6 +99,13 @@
       "when": 1796664979499,
       "tag": "0013_new_account_complimentary_premium",
       "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1796669406483,
+      "tag": "0014_tutor_prompts",
+      "breakpoints": true
     }
   ]
 }

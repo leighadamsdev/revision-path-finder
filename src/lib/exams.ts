@@ -77,7 +77,7 @@ export type ExamInput = {
 };
 
 /** Writes the old per-subject date columns so print, share and countdown keep working. */
-async function syncColumns(planId: string, subjectId: string) {
+export async function syncColumns(planId: string, subjectId: string) {
   const { data } = await supabase
     .from("exams")
     .select("exam_date")
@@ -204,6 +204,51 @@ export async function applyTimetableExams(planId: string, subjectId: string, exa
     .sort((a, b) => a.exam_date.localeCompare(b.exam_date))
     .map((e, i) => ({ ...e, paper_no: i + 1 }));
   await saveSubjectExams(planId, subjectId, list);
+}
+
+/**
+ * Links the student's saved exams to a new plan. Exams are kept when a plan is deleted
+ * (they're the student's, not the plan's), so mocks and other exams carry on into the next
+ * plan. Subjects are matched by id, or by name if the subject was re-added. Finals are only
+ * linked where the plan has no official papers for that subject yet, so nothing doubles up.
+ * Returns how many exams were linked.
+ */
+export async function linkSavedExams(planId: string): Promise<number> {
+  // exams.plan_id is nullable since migration 0016; older generated types don't know that.
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const db = supabase as any;
+  const [{ data: planSubjects }, { data: saved }, { data: current }] = await Promise.all([
+    supabase.from("plan_subjects").select("subject_id, subjects(name)").eq("plan_id", planId),
+    db.from("exams").select("id, subject_id, kind, exam_date, subjects(name)").is("plan_id", null),
+    supabase.from("exams").select("subject_id, kind, exam_date").eq("plan_id", planId),
+  ]);
+  type Row = { id: string; subject_id: string; kind: string; exam_date: string; subjects: { name: string } | null };
+  const subjects = (planSubjects ?? []) as Array<{ subject_id: string; subjects: { name: string } | null }>;
+  if (!subjects.length || !saved?.length) return 0;
+  const byName = new Map(subjects.map((s) => [(s.subjects?.name ?? "").toLowerCase(), s.subject_id]));
+  const ids = new Set(subjects.map((s) => s.subject_id));
+  const existing = [...(current ?? [])] as Array<{ subject_id: string; kind: string; exam_date: string }>;
+  const touched = new Set<string>();
+  let linked = 0;
+  for (const exam of saved as Row[]) {
+    const target = ids.has(exam.subject_id)
+      ? exam.subject_id
+      : byName.get((exam.subjects?.name ?? "").toLowerCase());
+    if (!target) continue;
+    const mine = existing.filter((e) => e.subject_id === target);
+    if (mine.some((e) => e.exam_date === exam.exam_date)) continue;
+    if (exam.kind === "final" && mine.some((e) => e.kind === "final")) continue;
+    const { error } = await db
+      .from("exams")
+      .update({ plan_id: planId, subject_id: target, all_topics: true })
+      .eq("id", exam.id);
+    if (error) continue;
+    existing.push({ subject_id: target, kind: exam.kind, exam_date: exam.exam_date });
+    touched.add(target);
+    linked++;
+  }
+  for (const subjectId of touched) await syncColumns(planId, subjectId);
+  return linked;
 }
 
 export function examKindLabel(kind: ExamKind) {

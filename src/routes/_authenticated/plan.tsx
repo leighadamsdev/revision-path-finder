@@ -484,7 +484,8 @@ function TimetablePage() {
             <DialogTitle>Delete "{plan.name}"?</DialogTitle>
             <DialogDescription>
               This will permanently delete this plan and all its sessions, including your topics and
-              gap notes. This can't be undone.
+              gap notes. This can't be undone. Your exams and mocks are kept and will be added to
+              your next plan.
             </DialogDescription>
           </DialogHeader>
           <label className="block text-sm font-bold">

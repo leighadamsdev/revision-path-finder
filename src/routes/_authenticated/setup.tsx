@@ -31,7 +31,7 @@ import { ExamDatesField } from "@/components/ExamDatesField";
 import { ExamDateUpload } from "@/components/ExamDateUpload";
 import { ExamBoardTimetable } from "@/components/ExamBoardTimetable";
 import { planningDates, timetableBoard, timetableExams, timetableVariants, type TimetableBoard } from "@/lib/exam-timetable";
-import { applyTimetableExams } from "@/lib/exams";
+import { applyTimetableExams, linkSavedExams } from "@/lib/exams";
 import { HolidayPlanner } from "@/components/HolidayPlanner";
 import { IntensityField } from "@/components/IntensityField";
 import { TopicConfidenceList } from "@/components/TopicConfidenceList";
@@ -792,6 +792,9 @@ function SetupPage() {
       });
 
       for (const [i, pick] of planPicks.entries()) await applyTimetableExams(planId, subjectIds[i]!, officialExams(pick.name));
+      // Mocks and other exams kept from earlier plans join this one.
+      const carried = await linkSavedExams(planId).catch(() => 0);
+      if (carried) toast.success(`Added ${carried} saved exam${carried === 1 ? "" : "s"} (mocks and other exams) to your new plan.`);
       await saveExcludedTopics(planId, leftOut);
       await writeBackToLibrary(planPicks);
       await saveBoardsToLibrary(planPicks);

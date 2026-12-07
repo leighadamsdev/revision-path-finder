@@ -92,7 +92,8 @@ function MyPlansPage() {
         <DialogContent>
           <DialogHeader><DialogTitle>Delete “{toDelete?.name}”?</DialogTitle></DialogHeader>
           <p className="text-[13px] font-medium text-muted-foreground">
-            This removes the plan and all its sessions. Type the plan name to confirm.
+            This removes the plan and all its sessions. Your exams and mocks are kept and will be
+            added to your next plan. Type the plan name to confirm.
           </p>
           <Input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder={toDelete?.name} />
           <DialogFooter>

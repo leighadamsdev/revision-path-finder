@@ -16,6 +16,7 @@ import {
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
+import { checkerPrintSelection } from "@/lib/checker-print-selection";
 
 type Saved = { id: string; subject: string; topic: string; rows: string[]; updated_at: string };
 export type CheckerToPrint = { subject: string; topic: string; components: string[] };
@@ -83,13 +84,15 @@ export function SavedCheckers({
     if (!rows.length) { toast.error("Add at least one key component first."); return false; }
     setBusy(true);
     const existing = items.find((i) => i.subject.trim().toLowerCase() === subject.trim().toLowerCase() && i.topic.trim().toLowerCase() === topic.trim().toLowerCase());
-    const { error } = existing
-      ? await supabase.from("knowledge_checkers").update({ rows }).eq("id", existing.id)
-      : await supabase.from("knowledge_checkers").insert({ subject: subject.trim(), topic: topic.trim(), rows });
+    const { data: saved, error } = existing
+      ? await supabase.from("knowledge_checkers").update({ rows }).eq("id", existing.id).select("id").single()
+      : await supabase.from("knowledge_checkers").insert({ subject: subject.trim(), topic: topic.trim(), rows }).select("id").single();
     setBusy(false);
     if (error) { toast.error("Couldn't save — try again."); return false; }
     toast.success(existing ? "Saved checker updated. Blank sheet ready." : "Saved to your checker library. Blank sheet ready.");
-    void refresh();
+    setSelectedSubject(existing?.subject.trim() || subject.trim());
+    setSelectedCheckerId(saved.id);
+    await refresh();
     onSaved();
     return true;
   }
@@ -116,7 +119,7 @@ export function SavedCheckers({
         <div className="flex flex-wrap gap-2">
           <Button type="button" disabled={busy} onClick={() => void save()}><Save /> Save this checker</Button>
           {items.length > 0 ? (
-            <Button type="button" variant="outline" onClick={() => onPrint(printable(items))}><Printer /> Print all saved</Button>
+            <Button type="button" variant="outline" disabled={!activeChecker} onClick={() => onPrint(printable(checkerPrintSelection(activeChecker)))}><Printer /> Print this checker</Button>
           ) : null}
           {groups.length > 0 ? (
             <AlertDialog>

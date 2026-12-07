@@ -71,5 +71,6 @@
 - [x] Knowledge Checker: blank on each visit, subject boxes and empty-library creation prompt; save/keep/discard navigation choices and dirty-work tests checked.
 
 ## User management deployment
+- [x] Preserve complimentary Premium during subscription refresh when payments are unconfigured; deployed and verified on the affected account.
 - [x] Deploy the existing admin-users function; verify unsigned-in and non-admin requests are rejected.
 - [x] Apply and verify saved practice sets and complimentary Premium database changes (0010 timestamp was skipped; reapplied safely in 0012).

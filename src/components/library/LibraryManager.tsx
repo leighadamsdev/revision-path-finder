@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ArchiveRestore, ArrowDown, ArrowUp, ChevronDown, ChevronRight, FileImage, FolderInput, ListChecks, Pencil, Plus, Trash2, Upload } from "lucide-react";
+import { ArchiveRestore, ArrowDown, ArrowUp, ChevronDown, ChevronRight, FileImage, FolderInput, ListChecks, Pencil, Plus, Trash2, Upload, X } from "lucide-react";
 import { toast } from "sonner";
 
 import { Button } from "@/components/ui/button";
@@ -8,17 +8,20 @@ import { Dialog, DialogContent, DialogFooter, DialogHeader, DialogTitle } from "
 import { supabase } from "@/integrations/supabase/client";
 import {
   deleteSubject,
+  deleteItem,
   deleteTopic,
   fetchArchivedTopics,
   futureSessionsUsing,
   moveTopic,
   newKey,
   removeFromFutureSessions,
+  restoreItem,
   replaceTopic,
   saveTopics,
   setTopicArchived,
   updateSubject,
   type DraftTopic,
+  type LibItem,
   type LibSubject,
   type LibTopic,
 } from "@/lib/library";
@@ -155,6 +158,29 @@ export function LibraryManager({ subjects, refresh, showTopics = true, mode = "a
     else toast.error("That file isn't available any more.");
   }
 
+  /** Deletes one topic from a topic area straight away, with Undo in the message. */
+  async function removeItem(item: LibItem) {
+    try {
+      await deleteItem(item.id);
+      refresh();
+      toast.success(`Deleted “${item.title}”.`, {
+        action: {
+          label: "Undo",
+          onClick: () => {
+            void restoreItem(item)
+              .then(() => {
+                refresh();
+                toast.success(`“${item.title}” is back.`);
+              })
+              .catch(() => toast.error("Couldn't bring it back. Add it again with Edit."));
+          },
+        },
+      });
+    } catch {
+      toast.error("Couldn't delete that topic. Try again.");
+    }
+  }
+
   async function askRemoveTopic(topic: LibTopic) {
     const sessions = (await futureSessionsUsing(topic.title)).length;
     setRemoveTopic({ topic, sessions });
@@ -284,7 +310,7 @@ export function LibraryManager({ subjects, refresh, showTopics = true, mode = "a
                       {t.source_path ? <Button size="icon" variant="ghost" aria-label="View original file" onClick={() => void viewSource(t.source_path!)}><FileImage /></Button> : null}
                       <Button size="icon" variant="ghost" aria-label="Edit topic" onClick={() => setEditTopic(t)}><Pencil /></Button>
                       <Button size="icon" variant="ghost" aria-label="Keep for later" title="Move to Kept for later" onClick={() => void archiveTopic(t, true)}><FolderInput /></Button>
-                      <Button size="icon" variant="ghost" aria-label="Remove topic" onClick={() => void askRemoveTopic(t)}><Trash2 /></Button>
+                      <Button size="icon" variant="ghost" aria-label={`Delete ${t.title} and all its topics`} title="Delete this whole topic area" onClick={() => void askRemoveTopic(t)}><Trash2 /></Button>
                     </div>
                     {canRate ? (
                       <ul className="mt-2 divide-y divide-border/60">
@@ -300,13 +326,39 @@ export function LibraryManager({ subjects, refresh, showTopics = true, mode = "a
                                 value={ratings[line] ?? null}
                                 onChange={(v) => void topicRatings.rate(s.name, line, v)}
                               />
+                              {t.items.length ? (
+                                <button
+                                  type="button"
+                                  aria-label={`Delete ${label}`}
+                                  title="Delete this topic"
+                                  onClick={() => void removeItem(t.items[li]!)}
+                                  className="grid size-8 shrink-0 place-items-center rounded-full text-muted-foreground hover:bg-destructive/15 hover:text-destructive"
+                                >
+                                  <X className="size-4" />
+                                </button>
+                              ) : null}
                             </li>
                           );
                         })}
                       </ul>
                     ) : (
                       <ul className="mt-1 list-disc pl-5 text-[12px] font-medium text-muted-foreground">
-                        {t.items.map((it) => <li key={it.id}>{it.title}</li>)}
+                        {t.items.map((it) => (
+                          <li key={it.id}>
+                            <span className="inline-flex items-center gap-1">
+                              {it.title}
+                              <button
+                                type="button"
+                                aria-label={`Delete ${it.title}`}
+                                title="Delete this topic"
+                                onClick={() => void removeItem(it)}
+                                className="grid size-6 place-items-center rounded-full hover:bg-destructive/15 hover:text-destructive"
+                              >
+                                <X className="size-3.5" />
+                              </button>
+                            </span>
+                          </li>
+                        ))}
                       </ul>
                     )}
                   </li>

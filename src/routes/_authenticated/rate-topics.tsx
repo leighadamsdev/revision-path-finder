@@ -11,9 +11,8 @@ import { useActivePlan, usePlanSubjects } from "@/hooks/useActivePlan";
 import { useLibrary } from "@/hooks/useLibrary";
 import { useTopicRatings } from "@/hooks/useTopicRatings";
 import { GCSE_SUBJECTS, catalogueSubject } from "@/lib/gcse-subjects";
-import { detailedTopicText, subjectUnits } from "@/lib/gcse-topics";
-import { TOPIC_SUB_SEP, topicLines, withWholeTopicRatings, type LibSubject } from "@/lib/library";
-import { specUnits } from "@/lib/spec-topics";
+import { TOPIC_SUB_SEP, topicLines, withWholeTopicRatings, type LibSubject, updateSubject } from "@/lib/library";
+import { BOARD_INFO, boardsFor, specUnits, topicList } from "@/lib/board-topics";
 import { subjectStyle } from "@/lib/subjects";
 import { ratingsAreLocalOnly } from "@/lib/topic-ratings";
 import { saveTutorHandoff } from "@/lib/tutor-handoff";
@@ -40,26 +39,30 @@ export const Route = createFileRoute("/_authenticated/rate-topics")({
   component: RateTopicsPage,
 });
 
-type ListKind = "library" | "spec" | "dfe";
+type ListKind = "library" | "spec";
 const LIST_LABEL: Record<ListKind, string> = {
   library: "My topics",
   spec: "Exam board list",
-  dfe: "DfE list",
 };
 
 /** One rateable topic: `key` is the text plans use for it, so ratings carry across. */
 type RateRow = { key: string; label: string; detail?: string | undefined };
+type BoardChoice = { board?: string | null | undefined; tier?: string | null | undefined };
 type RateGroup = { heading: string | null; rows: RateRow[] };
 
 function listsFor(name: string, lib: LibSubject | undefined): ListKind[] {
   const out: ListKind[] = [];
   if (lib?.topics.length) out.push("library");
   if (specUnits(name).length) out.push("spec");
-  if (subjectUnits(name).length) out.push("dfe");
   return out;
 }
 
-function groupsFor(name: string, kind: ListKind, lib: LibSubject | undefined): RateGroup[] {
+function groupsFor(
+  name: string,
+  kind: ListKind,
+  lib: LibSubject | undefined,
+  choice: BoardChoice,
+): RateGroup[] {
   if (kind === "library") {
     // One row per sub-topic, grouped under its topic, so "Number" isn't rated as one block.
     return (lib?.topics ?? []).map((t) => ({
@@ -72,14 +75,9 @@ function groupsFor(name: string, kind: ListKind, lib: LibSubject | undefined): R
       })),
     }));
   }
-  const units = kind === "spec" ? specUnits(name) : subjectUnits(name);
-  return units.map((u) => ({
+  return specUnits(name, choice.board, choice.tier).map((u) => ({
     heading: u.unit,
-    rows: u.elements.map((e) => ({
-      key: kind === "dfe" ? detailedTopicText(name, e.label) : e.label,
-      label: e.label,
-      detail: kind === "dfe" ? e.detail : undefined,
-    })),
+    rows: u.elements.map((e) => ({ key: e.label, label: e.label, detail: e.detail || undefined })),
   }));
 }
 
@@ -88,11 +86,12 @@ function redTopics(
   name: string,
   lib: LibSubject | undefined,
   mine: Record<string, number | null>,
+  choice: BoardChoice,
 ): string[] {
   const seen = new Set<string>();
   const out: string[] = [];
   for (const kind of listsFor(name, lib)) {
-    for (const r of groupsFor(name, kind, lib).flatMap((g) => g.rows)) {
+    for (const r of groupsFor(name, kind, lib, choice).flatMap((g) => g.rows)) {
       const v = mine[r.key];
       const label = r.label.trim();
       if (!v || v > 2 || seen.has(label.toLowerCase())) continue;
@@ -113,6 +112,12 @@ function RateTopicsPage() {
   const [extra, setExtra] = useState<string[]>([]);
   const [open, setOpen] = useState<string | null>(null);
   const [list, setList] = useState<Record<string, ListKind>>({});
+  /** A board picked on this page wins over the one saved against the subject. */
+  const [boardPick, setBoardPick] = useState<Record<string, string>>({});
+  const choiceFor = (name: string, lib: LibSubject | undefined): BoardChoice => ({
+    board: boardPick[name] ?? lib?.exam_board,
+    tier: lib?.qualification_level,
+  });
 
   /** My Subjects first, then plan subjects, then any the student adds here. */
   const names = useMemo(() => {
@@ -140,7 +145,7 @@ function RateTopicsPage() {
       const kind = list[name] && kinds.includes(list[name]!) ? list[name]! : kinds[0];
       if (!kind) continue;
       const mine = withWholeTopicRatings(ratings[name] ?? {}, lib?.topics ?? []);
-      for (const r of groupsFor(name, kind, lib).flatMap((g) => g.rows)) out[bandOf(mine[r.key])]++;
+      for (const r of groupsFor(name, kind, lib, choiceFor(name, lib)).flatMap((g) => g.rows)) out[bandOf(mine[r.key])]++;
     }
     return out;
   }, [names, library.subjects, list, ratings]);
@@ -183,7 +188,8 @@ function RateTopicsPage() {
             );
             const kinds = listsFor(name, lib);
             const kind = list[name] && kinds.includes(list[name]!) ? list[name]! : kinds[0];
-            const groups = kind ? groupsFor(name, kind, lib) : [];
+            const choice = choiceFor(name, lib);
+            const groups = kind ? groupsFor(name, kind, lib, choice) : [];
             const rows = groups.flatMap((g) => g.rows);
             const mine = withWholeTopicRatings(ratings[name] ?? {}, lib?.topics ?? []);
             const shownGroups = groups
@@ -228,11 +234,11 @@ function RateTopicsPage() {
                   <div className="border-t border-border px-4 py-3">
                     <TutorFromReds
                       name={name}
-                      reds={redTopics(name, lib, mine)}
+                      reds={redTopics(name, lib, mine, choice)}
                       onBuild={(reds, to) => {
                         saveTutorHandoff({
                           subject: name,
-                          board: lib?.exam_board,
+                          board: choice.board,
                           tier: lib?.qualification_level,
                           topics: reds.map((text) => ({ text, rating: 1 })),
                         });
@@ -256,6 +262,24 @@ function RateTopicsPage() {
                           </button>
                         ))}
                       </div>
+                    ) : null}
+                    {kind === "spec" && boardsFor(name).length > 1 ? (
+                      <label className="mb-3 flex items-center gap-2 text-[12px] font-bold text-muted-foreground">
+                        Exam board
+                        <select
+                          value={topicList(name, choice.board)?.board}
+                          onChange={(e) => {
+                            const value = BOARD_INFO[e.target.value as keyof typeof BOARD_INFO].value;
+                            setBoardPick((prev) => ({ ...prev, [name]: value }));
+                            if (lib) void updateSubject(lib.id, { exam_board: value }).then(() => library.refresh());
+                          }}
+                          className="h-9 rounded-md bg-card px-2 text-sm font-bold text-foreground ring-1 ring-border"
+                        >
+                          {boardsFor(name).map((b) => (
+                            <option key={b} value={b}>{BOARD_INFO[b].label}</option>
+                          ))}
+                        </select>
+                      </label>
                     ) : null}
                     {!rows.length ? (
                       <p className="text-[13px] font-medium text-muted-foreground">

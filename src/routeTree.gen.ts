@@ -36,6 +36,7 @@ import { Route as AuthenticatedPrintPlanRouteImport } from './routes/_authentica
 import { Route as AuthenticatedRateTopicsRouteImport } from './routes/_authenticated/rate-topics'
 import { Route as AuthenticatedSetupRouteImport } from './routes/_authenticated/setup'
 import { Route as AuthenticatedSitesRouteImport } from './routes/_authenticated/sites'
+import { Route as AuthenticatedTopicCheckerRouteImport } from './routes/_authenticated/topic-checker'
 import { Route as AuthenticatedTopicsRouteImport } from './routes/_authenticated/topics'
 import { Route as AuthenticatedUpgradeRouteImport } from './routes/_authenticated/upgrade'
 import { Route as PremiumFeatureRouteImport } from './routes/premium.$feature'
@@ -177,6 +178,12 @@ const AuthenticatedSitesRoute = AuthenticatedSitesRouteImport.update({
   path: '/sites',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
+const AuthenticatedTopicCheckerRoute =
+  AuthenticatedTopicCheckerRouteImport.update({
+    id: '/topic-checker',
+    path: '/topic-checker',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
 const AuthenticatedTopicsRoute = AuthenticatedTopicsRouteImport.update({
   id: '/topics',
   path: '/topics',
@@ -225,6 +232,7 @@ export interface FileRoutesByFullPath {
   '/rate-topics': typeof AuthenticatedRateTopicsRoute
   '/setup': typeof AuthenticatedSetupRoute
   '/sites': typeof AuthenticatedSitesRoute
+  '/topic-checker': typeof AuthenticatedTopicCheckerRoute
   '/topics': typeof AuthenticatedTopicsRoute
   '/upgrade': typeof AuthenticatedUpgradeRoute
   '/premium/$feature': typeof PremiumFeatureRoute
@@ -257,6 +265,7 @@ export interface FileRoutesByTo {
   '/rate-topics': typeof AuthenticatedRateTopicsRoute
   '/setup': typeof AuthenticatedSetupRoute
   '/sites': typeof AuthenticatedSitesRoute
+  '/topic-checker': typeof AuthenticatedTopicCheckerRoute
   '/topics': typeof AuthenticatedTopicsRoute
   '/upgrade': typeof AuthenticatedUpgradeRoute
   '/premium/$feature': typeof PremiumFeatureRoute
@@ -291,6 +300,7 @@ export interface FileRoutesById {
   '/_authenticated/rate-topics': typeof AuthenticatedRateTopicsRoute
   '/_authenticated/setup': typeof AuthenticatedSetupRoute
   '/_authenticated/sites': typeof AuthenticatedSitesRoute
+  '/_authenticated/topic-checker': typeof AuthenticatedTopicCheckerRoute
   '/_authenticated/topics': typeof AuthenticatedTopicsRoute
   '/_authenticated/upgrade': typeof AuthenticatedUpgradeRoute
   '/premium/$feature': typeof PremiumFeatureRoute
@@ -325,6 +335,7 @@ export interface FileRouteTypes {
     | '/rate-topics'
     | '/setup'
     | '/sites'
+    | '/topic-checker'
     | '/topics'
     | '/upgrade'
     | '/premium/$feature'
@@ -357,6 +368,7 @@ export interface FileRouteTypes {
     | '/rate-topics'
     | '/setup'
     | '/sites'
+    | '/topic-checker'
     | '/topics'
     | '/upgrade'
     | '/premium/$feature'
@@ -390,6 +402,7 @@ export interface FileRouteTypes {
     | '/_authenticated/rate-topics'
     | '/_authenticated/setup'
     | '/_authenticated/sites'
+    | '/_authenticated/topic-checker'
     | '/_authenticated/topics'
     | '/_authenticated/upgrade'
     | '/premium/$feature'
@@ -603,6 +616,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedSitesRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/_authenticated/topic-checker': {
+      id: '/_authenticated/topic-checker'
+      path: '/topic-checker'
+      fullPath: '/topic-checker'
+      preLoaderRoute: typeof AuthenticatedTopicCheckerRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/topics': {
       id: '/_authenticated/topics'
       path: '/topics'
@@ -651,6 +671,7 @@ interface AuthenticatedRouteRouteChildren {
   AuthenticatedRateTopicsRoute: typeof AuthenticatedRateTopicsRoute
   AuthenticatedSetupRoute: typeof AuthenticatedSetupRoute
   AuthenticatedSitesRoute: typeof AuthenticatedSitesRoute
+  AuthenticatedTopicCheckerRoute: typeof AuthenticatedTopicCheckerRoute
   AuthenticatedTopicsRoute: typeof AuthenticatedTopicsRoute
   AuthenticatedUpgradeRoute: typeof AuthenticatedUpgradeRoute
 }
@@ -672,6 +693,7 @@ const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedRateTopicsRoute: AuthenticatedRateTopicsRoute,
   AuthenticatedSetupRoute: AuthenticatedSetupRoute,
   AuthenticatedSitesRoute: AuthenticatedSitesRoute,
+  AuthenticatedTopicCheckerRoute: AuthenticatedTopicCheckerRoute,
   AuthenticatedTopicsRoute: AuthenticatedTopicsRoute,
   AuthenticatedUpgradeRoute: AuthenticatedUpgradeRoute,
 }

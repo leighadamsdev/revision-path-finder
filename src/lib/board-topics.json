@@ -1,0 +1,7405 @@
+{
+ "Ancient History": {
+  "OCR": {
+   "code": "J198",
+   "exam": "Component 01: Greece and Persia (1h 45m, 105 marks, 50%). Component 02: Rome and its neighbours (1h 45m, 105 marks, 50%).",
+   "units": [
+    {
+     "unit": "Component 01 — Compulsory Period Study",
+     "elements": [
+      {
+       "label": "The Persian Empire",
+       "detail": ""
+      },
+      {
+       "label": "559–465 BC",
+       "detail": "Cyrus, Cambyses II, Darius I, Xerxes I, satrapies, Ionian Revolt, Persian Wars"
+      }
+     ]
+    },
+    {
+     "unit": "Component 01 — Greek Depth Study (choose 1)",
+     "elements": [
+      {
+       "label": "From Tyranny to Democracy, 546–483 BC",
+       "detail": ""
+      },
+      {
+       "label": "Athens in the Age of Pericles, 462–429 BC",
+       "detail": ""
+      },
+      {
+       "label": "Alexander the Great, 356–323 BC",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 02 — Compulsory Period Study",
+     "elements": [
+      {
+       "label": "The Foundations of Rome",
+       "detail": ""
+      },
+      {
+       "label": "753–440 BC",
+       "detail": "Romulus to Tarquinius Superbus, creation of the Republic, Conflict of the Orders"
+      }
+     ]
+    },
+    {
+     "unit": "Component 02 — Roman Depth Study (choose 1)",
+     "elements": [
+      {
+       "label": "Hannibal and the Second Punic War, 218–201 BC",
+       "detail": ""
+      },
+      {
+       "label": "Cleopatra: Rome and Egypt, 69–30 BC",
+       "detail": ""
+      },
+      {
+       "label": "Britannia: from conquest to province, AD 43–c.84",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    }
+   ]
+  }
+ },
+ "Ancient Languages": {
+  "OCR": {
+   "code": "J282",
+   "exam": "50% Language, 25% Prose Literature, 25% Verse Literature (or Literature & Culture).",
+   "units": [
+    {
+     "unit": "Language (50%)",
+     "elements": [
+      {
+       "label": "Unseen translation & comprehension using DVL",
+       "detail": ""
+      },
+      {
+       "label": "Declensions 1–5",
+       "detail": ""
+      },
+      {
+       "label": "Conjugations 1–4",
+       "detail": ""
+      },
+      {
+       "label": "Tenses",
+       "detail": ""
+      },
+      {
+       "label": "Participles",
+       "detail": ""
+      },
+      {
+       "label": "Indirect statement",
+       "detail": ""
+      },
+      {
+       "label": "Subjunctive",
+       "detail": ""
+      },
+      {
+       "label": "Gerundives",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Literature (25% prose, 25% verse)",
+     "elements": [
+      {
+       "label": "Prose Literature",
+       "detail": "set texts e.g. Tacitus, Pliny, Caesar"
+      },
+      {
+       "label": "Verse Literature (set texts e.g. Virgil, Ovid, Catullus) or Literature & Culture",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Eduqas": {
+   "code": "C990QS",
+   "exam": "50% Language, 25% Prose Literature, 25% Verse Literature (or Literature & Culture).",
+   "sameAs": "OCR"
+  }
+ },
+ "Art and Design": {
+  "AQA": {
+   "code": "8201–8206",
+   "exam": "All 4 boards = 60% Component 1 Portfolio (NEA) + 40% Component 2 Externally Set Assignment (prep + 10-hour supervised practical exam).",
+   "units": [
+    {
+     "unit": "Pathways",
+     "elements": [
+      {
+       "label": "Art",
+       "detail": ""
+      },
+      {
+       "label": "Craft & Design",
+       "detail": ""
+      },
+      {
+       "label": "Fine Art",
+       "detail": ""
+      },
+      {
+       "label": "Graphic Communication",
+       "detail": ""
+      },
+      {
+       "label": "Textile Design",
+       "detail": ""
+      },
+      {
+       "label": "3D Design",
+       "detail": ""
+      },
+      {
+       "label": "Photography",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "4 Assessment Objectives (25% each)",
+     "elements": [
+      {
+       "label": "AO1 Develop",
+       "detail": "contextual/artist sources"
+      },
+      {
+       "label": "AO2 Refine",
+       "detail": "media/materials/techniques"
+      },
+      {
+       "label": "AO3 Record",
+       "detail": "observations/annotations"
+      },
+      {
+       "label": "AO4 Present",
+       "detail": "personal/meaningful response"
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1FA0",
+   "exam": "All 4 boards = 60% Component 1 Portfolio (NEA) + 40% Component 2 Externally Set Assignment (prep + 10-hour supervised practical exam).",
+   "sameAs": "AQA"
+  },
+  "OCR": {
+   "code": "J170",
+   "exam": "All 4 boards = 60% Component 1 Portfolio (NEA) + 40% Component 2 Externally Set Assignment (prep + 10-hour supervised practical exam).",
+   "sameAs": "AQA"
+  },
+  "Eduqas": {
+   "code": "C650QS",
+   "exam": "All 4 boards = 60% Component 1 Portfolio (NEA) + 40% Component 2 Externally Set Assignment (prep + 10-hour supervised practical exam).",
+   "sameAs": "AQA"
+  }
+ },
+ "Astronomy": {
+  "Edexcel": {
+   "code": "1AS0",
+   "exam": "Paper 1: Naked-eye Astronomy (1h 45m, 100 marks, 50%). Paper 2: Telescopic Astronomy (1h 45m, 100 marks, 50%). Includes two compulsory astronomical observation tasks (1 aided, 1 unaided).",
+   "units": [
+    {
+     "unit": "Paper 1 — Naked-eye Astronomy",
+     "elements": [
+      {
+       "label": "Planet Earth",
+       "detail": "shape/dimensions, Eratosthenes, latitude/longitude, seasons, right ascension, declination"
+      },
+      {
+       "label": "The Lunar Disc",
+       "detail": "maria, craters, synchronous rotation, libration, giant impact hypothesis"
+      },
+      {
+       "label": "Earth–Moon–Sun System",
+       "detail": "solar/lunar eclipses, phases, spring/neap tides, precession"
+      },
+      {
+       "label": "Time & Cycles",
+       "detail": "solar vs. sidereal day, equation of time, sundials, synodic vs. sidereal month"
+      },
+      {
+       "label": "Solar System Observation",
+       "detail": "retrograde motion, conjunction/opposition/elongation/transit/occultation, meteor showers"
+      },
+      {
+       "label": "Celestial Observation",
+       "detail": "constellations, circumpolar stars, star trails, altitude/azimuth, light pollution"
+      },
+      {
+       "label": "Early Models & Planetary Motion",
+       "detail": "geocentric/heliocentric, Kepler's 3 laws, Newton's law of universal gravitation"
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 — Telescopic Astronomy",
+     "elements": [
+      {
+       "label": "Exploring the Moon",
+       "detail": "internal structure, Apollo missions, probes"
+      },
+      {
+       "label": "Solar Astronomy",
+       "detail": "photosphere, chromosphere, corona, sunspots, flares, prominences, solar wind, safe solar observation"
+      },
+      {
+       "label": "Exploring the Solar System",
+       "detail": "rocky vs. gas/ice giants, dwarf planets, Kuiper Belt, Oort Cloud, asteroids, comets, meteors"
+      },
+      {
+       "label": "Formation of Planetary Systems",
+       "detail": "accretion, exoplanets: transit/radial velocity/direct imaging, habitable zone, Drake equation"
+      },
+      {
+       "label": "Exploring Starlight",
+       "detail": "apparent/absolute magnitude, distance modulus, inverse square law, spectral classes OBAFGKM, H–R diagram, Cepheid variables"
+      },
+      {
+       "label": "Stellar Evolution",
+       "detail": "nebula to white dwarf / supernova to neutron star / black hole, Chandrasekhar limit"
+      },
+      {
+       "label": "Our Place in the Galaxy",
+       "detail": "Milky Way, Local Group, Hubble tuning fork, quasars"
+      },
+      {
+       "label": "Cosmology",
+       "detail": "red-shift, Hubble's law, CMB, Big Bang, dark matter/energy"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Biology": {
+  "AQA": {
+   "code": "8461",
+   "exam": "Combined = 6 papers x 1h 15m (70 marks each). Separate = 6 papers x 1h 45m (100 marks each). Physics equation sheets provided through 2027. [H] = Higher Tier; [T] = Separate/Triple only.",
+   "practicals": "AQA Required Practicals",
+   "units": [
+    {
+     "unit": "Biology: Cells",
+     "elements": [
+      {
+       "label": "Cells: eukaryotic/prokaryotic",
+       "detail": ""
+      },
+      {
+       "label": "Cells: microscopy",
+       "detail": ""
+      },
+      {
+       "label": "Cells: magnification",
+       "detail": ""
+      },
+      {
+       "label": "Cells: differentiation",
+       "detail": ""
+      },
+      {
+       "label": "Cells: stem cells",
+       "detail": ""
+      },
+      {
+       "label": "Cells: mitosis",
+       "detail": ""
+      },
+      {
+       "label": "Cells: diffusion/osmosis/active transport",
+       "detail": ""
+      },
+      {
+       "label": "Cells: culturing microorganisms",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Biology: Organisation",
+     "elements": [
+      {
+       "label": "Organisation: digestion",
+       "detail": ""
+      },
+      {
+       "label": "Organisation: enzymes",
+       "detail": ""
+      },
+      {
+       "label": "Organisation: food tests",
+       "detail": ""
+      },
+      {
+       "label": "Organisation: lungs/heart/blood",
+       "detail": ""
+      },
+      {
+       "label": "Organisation: CHD",
+       "detail": ""
+      },
+      {
+       "label": "Organisation: cancer",
+       "detail": ""
+      },
+      {
+       "label": "Organisation: xylem/phloem",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Biology: Infection & response",
+     "elements": [
+      {
+       "label": "Infection & response: pathogens",
+       "detail": ""
+      },
+      {
+       "label": "Infection & response: defences",
+       "detail": ""
+      },
+      {
+       "label": "Infection & response: vaccines",
+       "detail": ""
+      },
+      {
+       "label": "Infection & response: antibiotics",
+       "detail": ""
+      },
+      {
+       "label": "Infection & response: drug trials",
+       "detail": ""
+      },
+      {
+       "label": "Infection & response: monoclonal antibodies",
+       "detail": ""
+      },
+      {
+       "label": "Infection & response: plant diseases",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Biology: Bioenergetics",
+     "elements": [
+      {
+       "label": "Bioenergetics: photosynthesis",
+       "detail": ""
+      },
+      {
+       "label": "Bioenergetics: limiting factors",
+       "detail": ""
+      },
+      {
+       "label": "Bioenergetics: inverse square law",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Bioenergetics: respiration",
+       "detail": ""
+      },
+      {
+       "label": "Bioenergetics: oxygen debt",
+       "detail": ""
+      },
+      {
+       "label": "Bioenergetics: metabolism",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Biology: Homeostasis",
+     "elements": [
+      {
+       "label": "Homeostasis: nervous system",
+       "detail": ""
+      },
+      {
+       "label": "Homeostasis: reflex arc",
+       "detail": ""
+      },
+      {
+       "label": "Homeostasis: endocrine",
+       "detail": ""
+      },
+      {
+       "label": "Homeostasis: blood glucose/diabetes",
+       "detail": ""
+      },
+      {
+       "label": "Homeostasis: glucagon/IVF/thyroxine/adrenaline",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Homeostasis: brain/eye/thermoregulation/kidneys/ADH/plant hormones",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Biology: Inheritance & evolution",
+     "elements": [
+      {
+       "label": "Inheritance & evolution: meiosis",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: DNA",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: Punnett squares",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: disorders",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: natural selection",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: selective breeding",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: genetic engineering",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: fossils",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: classification",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: protein synthesis",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: cloning",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: speciation",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: Mendel",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Biology: Ecology",
+     "elements": [
+      {
+       "label": "Ecology: abiotic/biotic",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: adaptations",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: quadrats/transects",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: cycles",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: biodiversity",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: global warming",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: decomposition",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: biomass pyramids",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: food security",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: mycoprotein",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1BI0",
+   "exam": "Combined = 6 papers x 1h 10m (60 marks each). Separate = 6 papers x 1h 45m (100 marks each). Physics equation sheets provided through 2027.",
+   "sameAs": "AQA",
+   "practicals": "Edexcel Core Practicals"
+  },
+  "OCR": {
+   "code": "J247",
+   "exam": "Gateway A Combined = 6 papers x 1h 10m (60 marks each); Separate = 6 papers x 1h 45m (90 marks each). (21st Century B Combined uses 4 longer context-based papers.) Physics equation sheets provided through 2027.",
+   "sameAs": "AQA",
+   "practicals": "OCR Practical Activity Groups (PAGs)"
+  },
+  "Eduqas": {
+   "code": "",
+   "exam": "Combined = 6 papers x 1h 15m (60 marks each). Separate = 6 papers x 1h 45m (90 marks each). Physics equation sheets provided through 2027.",
+   "sameAs": "AQA",
+   "practicals": "Eduqas Specified Practicals"
+  }
+ },
+ "Business": {
+  "AQA": {
+   "code": "8132",
+   "exam": "Paper 1 (1h 45m, 90 marks, 50%): Topics 1–4. Paper 2 (1h 45m, 90 marks, 50%): Topics 1, 2, 5, and 6.",
+   "units": [
+    {
+     "unit": "Business in the Real World (P1 & P2)",
+     "elements": [
+      {
+       "label": "Goods/services",
+       "detail": ""
+      },
+      {
+       "label": "Primary, secondary, tertiary sectors",
+       "detail": ""
+      },
+      {
+       "label": "Opportunity cost",
+       "detail": ""
+      },
+      {
+       "label": "Enterprise & entrepreneurs",
+       "detail": ""
+      },
+      {
+       "label": "Ownership",
+       "detail": "sole trader, partnership, Ltd, PLC, not-for-profit, unlimited/limited liability"
+      },
+      {
+       "label": "Aims & objectives",
+       "detail": "survival, profit, sales, market share, growth, social"
+      },
+      {
+       "label": "Stakeholders",
+       "detail": "objectives & conflicts"
+      },
+      {
+       "label": "Location factors",
+       "detail": ""
+      },
+      {
+       "label": "Business planning",
+       "detail": ""
+      },
+      {
+       "label": "Organic growth (franchising, e-commerce, outsourcing) vs. external (mergers, takeovers), economies/diseconomies of scale",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Influences on Business (P1 & P2)",
+     "elements": [
+      {
+       "label": "Technology",
+       "detail": "e-commerce, social media, digital comms, payment systems"
+      },
+      {
+       "label": "Ethical & environmental considerations",
+       "detail": "Fairtrade, sustainability, pollution, recycling"
+      },
+      {
+       "label": "Economic climate",
+       "detail": "interest rates, consumer spending, employment, exchange rates"
+      },
+      {
+       "label": "Globalisation",
+       "detail": "exports/imports, MNCs, tariffs"
+      },
+      {
+       "label": "Legislation",
+       "detail": "employment & consumer law"
+      },
+      {
+       "label": "Competitive environment",
+       "detail": "uncertainty, barriers to entry, risk/reward"
+      }
+     ]
+    },
+    {
+     "unit": "Business Operations (P1)",
+     "elements": [
+      {
+       "label": "Production processes",
+       "detail": "job vs. flow production"
+      },
+      {
+       "label": "Efficiency, lean production, JIT, Kaizen",
+       "detail": ""
+      },
+      {
+       "label": "Procurement & stock control",
+       "detail": "JIT vs. JIC/buffer stock, choosing suppliers, logistics"
+      },
+      {
+       "label": "Quality control vs. quality assurance, TQM",
+       "detail": ""
+      },
+      {
+       "label": "Customer service",
+       "detail": "product knowledge, post-sales, ICT/databases, loyalty"
+      }
+     ]
+    },
+    {
+     "unit": "Human Resources (P1)",
+     "elements": [
+      {
+       "label": "Tall vs. flat structures, span of control, chain of command, delayering, delegation, centralisation vs. decentralisation",
+       "detail": ""
+      },
+      {
+       "label": "Recruitment & selection",
+       "detail": "internal/external, job description, person spec, CVs, assessment centres"
+      },
+      {
+       "label": "Contracts",
+       "detail": "full/part-time, job share, zero-hours"
+      },
+      {
+       "label": "Financial & non-financial motivation",
+       "detail": ""
+      },
+      {
+       "label": "Induction, on-the-job, and off-the-job training",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Marketing (P2)",
+     "elements": [
+      {
+       "label": "Identifying customer needs",
+       "detail": ""
+      },
+      {
+       "label": "Segmentation",
+       "detail": "age, gender, income, location, lifestyle"
+      },
+      {
+       "label": "Primary vs. secondary research",
+       "detail": "qualitative/quantitative, market size & share"
+      },
+      {
+       "label": "4Ps — Product (design mix, PLC, Boston Matrix), Price (penetration, skimming, competitive, cost-plus, loss leaders), Promotion (ads, PR, sales promo, sponsorship, social media), Place (distribution channels, e-commerce)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Finance (P2)",
+     "elements": [
+      {
+       "label": "Internal/external finance sources",
+       "detail": "savings, retained profit, asset sales, overdrafts, trade credit, loans, mortgages, share issue, hire purchase, grants"
+      },
+      {
+       "label": "Cash-flow forecasts",
+       "detail": "cash vs. profit, solving shortfalls"
+      },
+      {
+       "label": "Revenue, costs, profit, break-even charts & margin of safety, Average Rate of Return",
+       "detail": "ARR %"
+      },
+      {
+       "label": "Interpreting Income Statements (Gross/Net Profit Margins) and Statements of Financial Position / Balance Sheets (assets, liabilities, working capital)",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1BS0",
+   "exam": "Paper 1: Theme 1 — Investigating Small Business (1h 45m, 90 marks, 50%). Paper 2: Theme 2 — Building a Business (1h 45m, 90 marks, 50%).",
+   "units": [
+    {
+     "unit": "Theme 1.1–1.2 (P1)",
+     "elements": [
+      {
+       "label": "Dynamic nature of business",
+       "detail": "tech, consumer needs, obsolescence"
+      },
+      {
+       "label": "Risk vs. reward",
+       "detail": ""
+      },
+      {
+       "label": "Adding value",
+       "detail": ""
+      },
+      {
+       "label": "Customer needs",
+       "detail": "price, quality, choice, convenience"
+      },
+      {
+       "label": "Primary/secondary research",
+       "detail": "qualitative/quantitative, reliability"
+      },
+      {
+       "label": "Market segmentation",
+       "detail": ""
+      },
+      {
+       "label": "Market mapping",
+       "detail": ""
+      },
+      {
+       "label": "Competitive environment",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Theme 1.3–1.5 (P1)",
+     "elements": [
+      {
+       "label": "Financial & non-financial aims/objectives",
+       "detail": ""
+      },
+      {
+       "label": "Revenue, fixed/variable/total costs, profit",
+       "detail": ""
+      },
+      {
+       "label": "Interest calculation [(Total repayment - Borrowed) / Borrowed x 100]",
+       "detail": ""
+      },
+      {
+       "label": "Break-even & margin of safety",
+       "detail": ""
+      },
+      {
+       "label": "Cash vs. profit & cash-flow forecasts",
+       "detail": ""
+      },
+      {
+       "label": "Short-term (overdraft, trade credit) vs. long-term finance (savings, venture capital, share capital, loans, retained profit, crowdfunding)",
+       "detail": ""
+      },
+      {
+       "label": "Ownership",
+       "detail": "sole trader, partnership, Ltd, franchising, liability"
+      },
+      {
+       "label": "Location factors",
+       "detail": ""
+      },
+      {
+       "label": "4Ps integrated mix",
+       "detail": ""
+      },
+      {
+       "label": "Business plans",
+       "detail": ""
+      },
+      {
+       "label": "Stakeholders",
+       "detail": ""
+      },
+      {
+       "label": "Tech, legislation (consumer & employment), economy (unemployment, income, inflation, interest, tax, exchange rates)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Theme 2.1–2.2 (P2)",
+     "elements": [
+      {
+       "label": "Internal/organic growth (new products, R&D, new markets) vs. external (mergers, takeovers)",
+       "detail": ""
+      },
+      {
+       "label": "PLCs & stock market flotation",
+       "detail": ""
+      },
+      {
+       "label": "Changing aims",
+       "detail": ""
+      },
+      {
+       "label": "Globalisation",
+       "detail": "imports/exports, tariffs, trade blocs, MNCs"
+      },
+      {
+       "label": "Ethics/environment trade-offs",
+       "detail": ""
+      },
+      {
+       "label": "Product (design mix, PLC, extension, differentiation), Price, Promotion (targeted ads, viral, e-newsletters), Place (retailers, e-tailers) as an integrated mix",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Theme 2.3–2.5 (P2)",
+     "elements": [
+      {
+       "label": "Operations",
+       "detail": ""
+      },
+      {
+       "label": "Job, batch, and flow production",
+       "detail": ""
+      },
+      {
+       "label": "Bar gate stock graphs, buffer stock, lead time, JIT",
+       "detail": ""
+      },
+      {
+       "label": "Procurement",
+       "detail": ""
+      },
+      {
+       "label": "Quality control vs. assurance",
+       "detail": ""
+      },
+      {
+       "label": "Sales process & customer service",
+       "detail": ""
+      },
+      {
+       "label": "HR structures",
+       "detail": "hierarchical/flat, centralisation/decentralisation, communication barriers"
+      },
+      {
+       "label": "Ways of working",
+       "detail": "full/part-time, flexible, freelance, remote"
+      },
+      {
+       "label": "Recruitment",
+       "detail": "job description, person spec, CV, interview"
+      },
+      {
+       "label": "Formal/informal training & performance reviews",
+       "detail": ""
+      },
+      {
+       "label": "Financial & non-financial motivation",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Theme 2.4 Finance (P2)",
+     "elements": [
+      {
+       "label": "Gross Profit & Gross Profit Margin",
+       "detail": "%"
+      },
+      {
+       "label": "Net Profit & Net Profit Margin",
+       "detail": "%"
+      },
+      {
+       "label": "Average Rate of Return",
+       "detail": "ARR %"
+      },
+      {
+       "label": "Interpreting quantitative business data/charts",
+       "detail": ""
+      }
+     ],
+     "note": "Balance Sheets / Statements of Financial Position are NOT required."
+    }
+   ]
+  },
+  "OCR": {
+   "code": "J204",
+   "exam": "Component 01 (1h 30m, 80 marks, 50%): Units 1–3. Component 02 (1h 30m, 80 marks, 50%): Units 4–6 + synoptic assessment.",
+   "units": [
+    {
+     "unit": "Business Activity (C01)",
+     "elements": [
+      {
+       "label": "Enterprise, risk & reward, entrepreneurs, adding value",
+       "detail": ""
+      },
+      {
+       "label": "Business planning",
+       "detail": "purpose/components"
+      },
+      {
+       "label": "Ownership",
+       "detail": "sole traders, partnerships, Ltd, PLC, limited/unlimited liability"
+      },
+      {
+       "label": "Aims & objectives",
+       "detail": "survival, profit, growth, service"
+      },
+      {
+       "label": "Stakeholders",
+       "detail": "objectives & conflicts"
+      },
+      {
+       "label": "Organic vs. external growth",
+       "detail": "mergers, takeovers — horizontal, vertical, diversification"
+      }
+     ]
+    },
+    {
+     "unit": "Marketing (C01)",
+     "elements": [
+      {
+       "label": "Role of marketing",
+       "detail": ""
+      },
+      {
+       "label": "Primary vs. secondary research",
+       "detail": "qualitative/quantitative, reliability/bias"
+      },
+      {
+       "label": "Segmentation",
+       "detail": "age, gender, income, location, lifestyle"
+      },
+      {
+       "label": "4Ps — Product (PLC, extension strategies, design), Price (skimming, penetration, competitive, cost-plus, psychological), Promotion (point of sale, ads, PR, digital), Place (distribution channels, physical vs. digital)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "People (C01)",
+     "elements": [
+      {
+       "label": "Tall vs. flat structures, span of control, chain of command, delegation",
+       "detail": ""
+      },
+      {
+       "label": "Ways of working",
+       "detail": "full/part-time, flexible, zero-hours, remote, self-employed"
+      },
+      {
+       "label": "Communication",
+       "detail": "written, verbal, digital, formal/informal, barriers"
+      },
+      {
+       "label": "Recruitment & selection",
+       "detail": "internal/external, job description, person spec, shortlist, interview"
+      },
+      {
+       "label": "Financial & non-financial motivation/retention",
+       "detail": ""
+      },
+      {
+       "label": "Induction, on-the-job, off-the-job training",
+       "detail": ""
+      },
+      {
+       "label": "Employment law",
+       "detail": "discrimination, working hours, holidays, H&S, contracts"
+      }
+     ]
+    },
+    {
+     "unit": "Operations (C02)",
+     "elements": [
+      {
+       "label": "Job, batch, and flow production",
+       "detail": ""
+      },
+      {
+       "label": "Automation, robotics, computers",
+       "detail": ""
+      },
+      {
+       "label": "Quality control vs. quality assurance, costs of poor quality",
+       "detail": ""
+      },
+      {
+       "label": "Sales process & customer service",
+       "detail": "product knowledge, speed, engagement, post-sales"
+      },
+      {
+       "label": "Consumer law",
+       "detail": "satisfactory quality, fit for purpose, as described"
+      },
+      {
+       "label": "Business location",
+       "detail": ""
+      },
+      {
+       "label": "Procurement",
+       "detail": "buffer stock / logistics, supplier selection"
+      }
+     ]
+    },
+    {
+     "unit": "Finance (C02)",
+     "elements": [
+      {
+       "label": "Role of finance",
+       "detail": ""
+      },
+      {
+       "label": "Sources of finance",
+       "detail": "owners' capital, retained profit, asset sales, overdrafts, trade credit, loans, share issue, crowdfunding"
+      },
+      {
+       "label": "Revenue, fixed/variable/total costs, Gross & Net Profit, Gross & Net Profit Margins",
+       "detail": ""
+      },
+      {
+       "label": "Break-even charts & margin of safety",
+       "detail": ""
+      },
+      {
+       "label": "Cash vs. profit, cash-flow forecasts & shortfalls",
+       "detail": ""
+      }
+     ],
+     "note": "ARR is NOT required."
+    },
+    {
+     "unit": "Influences & Synoptic (C02)",
+     "elements": [
+      {
+       "label": "Ethics & environment",
+       "detail": "Fairtrade, sustainability, recycling, pollution, waste"
+      },
+      {
+       "label": "Economic climate",
+       "detail": "unemployment, incomes, inflation, interest rates, exchange rates"
+      },
+      {
+       "label": "Globalisation",
+       "detail": "imports/exports, MNCs"
+      },
+      {
+       "label": "Interdependent nature of business",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Eduqas": {
+   "code": "C510QS",
+   "exam": "Component 1 (2h, 100 marks, 62.5%) & Component 2 (1h 30m, 60 marks, 37.5%). All 6 topics assessed on both papers. At least 10% maths skills.",
+   "units": [
+    {
+     "unit": "Business Activity",
+     "elements": [
+      {
+       "label": "Nature of business",
+       "detail": ""
+      },
+      {
+       "label": "Goods vs. services",
+       "detail": ""
+      },
+      {
+       "label": "Primary, secondary, tertiary sectors",
+       "detail": ""
+      },
+      {
+       "label": "Competitive/dynamic environments",
+       "detail": ""
+      },
+      {
+       "label": "Entrepreneurs",
+       "detail": "characteristics, motives, risks/rewards"
+      },
+      {
+       "label": "Business plans",
+       "detail": "purpose/contents"
+      },
+      {
+       "label": "Financial vs. non-financial & SMART aims/objectives",
+       "detail": ""
+      },
+      {
+       "label": "Ownership",
+       "detail": "sole trader, partnership, Ltd, PLC, co-operatives, charities, unlimited vs. limited liability, franchising"
+      },
+      {
+       "label": "Organic vs. external growth",
+       "detail": "mergers/takeovers, economies/diseconomies of scale"
+      },
+      {
+       "label": "Location & site factors",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Influences on Business",
+     "elements": [
+      {
+       "label": "Technology",
+       "detail": "e-commerce, m-commerce, social media, CAD/CAM, robotics, remote working"
+      },
+      {
+       "label": "Ethics vs. profit",
+       "detail": "Fairtrade, supply chains"
+      },
+      {
+       "label": "Environment",
+       "detail": "sustainability, carbon footprint, recycling, pollution"
+      },
+      {
+       "label": "Economic climate",
+       "detail": "incomes, unemployment, inflation, interest rates, exchange rates, tax"
+      },
+      {
+       "label": "Globalisation",
+       "detail": "imports/exports, tariffs, MNCs"
+      },
+      {
+       "label": "Legislation",
+       "detail": "employment: NMW/NLW, Equality Act, H&S; consumer: Consumer Rights Act"
+      }
+     ]
+    },
+    {
+     "unit": "Business Operations",
+     "elements": [
+      {
+       "label": "Job, batch, and flow production",
+       "detail": ""
+      },
+      {
+       "label": "Automation & lean production",
+       "detail": "JIT"
+      },
+      {
+       "label": "Quality control vs. quality assurance & TQM",
+       "detail": ""
+      },
+      {
+       "label": "Supply chain/procurement",
+       "detail": "choosing suppliers, buffer stock, lead time, re-order level, logistics"
+      },
+      {
+       "label": "Sales process & customer service",
+       "detail": "product knowledge, speed/efficiency, post-sales, online vs. in-store"
+      }
+     ]
+    },
+    {
+     "unit": "Finance",
+     "elements": [
+      {
+       "label": "Internal (savings, retained profit, asset sales) vs. external (overdrafts, trade credit, loans, share capital, venture capital, crowdfunding, hire purchase, leasing, grants)",
+       "detail": ""
+      },
+      {
+       "label": "Revenue, fixed/variable/total costs, profit",
+       "detail": ""
+      },
+      {
+       "label": "Break-even & margin of safety",
+       "detail": ""
+      },
+      {
+       "label": "Gross & Net Profit Margins",
+       "detail": ""
+      },
+      {
+       "label": "Constructing/interpreting P&L (Income Statements) and Balance Sheets (Statements of Financial Position)",
+       "detail": ""
+      },
+      {
+       "label": "Cash-flow forecasts",
+       "detail": "inflows, outflows, net, opening/closing balance, cash vs. profit"
+      }
+     ],
+     "note": "ARR is NOT required."
+    },
+    {
+     "unit": "Marketing",
+     "elements": [
+      {
+       "label": "Identifying customers & segmentation",
+       "detail": "age, gender, income, location, lifestyle, socio-economic"
+      },
+      {
+       "label": "Primary vs. secondary research",
+       "detail": "qualitative/quantitative, reliability"
+      },
+      {
+       "label": "4Ps — Product (design mix, PLC, extension strategies, branding), Price (skimming, penetration, competitive, cost-plus, psychological, loss leaders), Promotion (ads, sales promo, PR, digital), Place (distribution channels, retail vs. e-commerce)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Human Resources",
+     "elements": [
+      {
+       "label": "Recruitment",
+       "detail": "job description, person spec, internal vs. external, CVs, interviews, testing"
+      },
+      {
+       "label": "Training",
+       "detail": "induction, on-the-job, off-the-job"
+      },
+      {
+       "label": "Financial (wages, salary, commission, bonus, profit-sharing, fringe benefits) & non-financial motivation (job rotation, enrichment, empowerment, praise)",
+       "detail": ""
+      },
+      {
+       "label": "Tall vs. flat structures, span of control, chain of command, delegation, communication barriers",
+       "detail": ""
+      },
+      {
+       "label": "Interdependent nature of business",
+       "detail": "synoptic focus across all 6 areas"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Chemistry": {
+  "AQA": {
+   "code": "8462",
+   "exam": "Combined = 6 papers x 1h 15m (70 marks each). Separate = 6 papers x 1h 45m (100 marks each). Physics equation sheets provided through 2027. [H] = Higher Tier; [T] = Separate/Triple only.",
+   "practicals": "AQA Required Practicals",
+   "units": [
+    {
+     "unit": "Chemistry: Atomic structure & periodic table",
+     "elements": [
+      {
+       "label": "Atomic structure & periodic table: separation",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure & periodic table: history",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure & periodic table: isotopes",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure & periodic table: Groups 0/1/7",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure & periodic table: transition metals",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Bonding & structure",
+     "elements": [
+      {
+       "label": "Bonding & structure: ionic",
+       "detail": ""
+      },
+      {
+       "label": "Bonding & structure: covalent",
+       "detail": ""
+      },
+      {
+       "label": "Bonding & structure: diamond/graphite/graphene/fullerenes",
+       "detail": ""
+      },
+      {
+       "label": "Bonding & structure: metallic",
+       "detail": ""
+      },
+      {
+       "label": "Bonding & structure: alloys",
+       "detail": ""
+      },
+      {
+       "label": "Bonding & structure: nanoparticles",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Quantitative chemistry",
+     "elements": [
+      {
+       "label": "Quantitative chemistry: conservation of mass",
+       "detail": ""
+      },
+      {
+       "label": "Quantitative chemistry: Mr",
+       "detail": ""
+      },
+      {
+       "label": "Quantitative chemistry: moles/limiting reactants",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Quantitative chemistry: concentration",
+       "detail": ""
+      },
+      {
+       "label": "Quantitative chemistry: titrations",
+       "detail": ""
+      },
+      {
+       "label": "Quantitative chemistry: % yield",
+       "detail": ""
+      },
+      {
+       "label": "Quantitative chemistry: atom economy",
+       "detail": ""
+      },
+      {
+       "label": "Quantitative chemistry: gas volume",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Chemical changes",
+     "elements": [
+      {
+       "label": "Chemical changes: reactivity",
+       "detail": ""
+      },
+      {
+       "label": "Chemical changes: redox/OIL RIG",
+       "detail": ""
+      },
+      {
+       "label": "Chemical changes: acids/salts",
+       "detail": ""
+      },
+      {
+       "label": "Chemical changes: strong/weak acids",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Chemical changes: electrolysis",
+       "detail": ""
+      },
+      {
+       "label": "Chemical changes: half-equations",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Chemical changes: titrations",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Energy changes",
+     "elements": [
+      {
+       "label": "Energy changes: exo/endothermic",
+       "detail": ""
+      },
+      {
+       "label": "Energy changes: profiles",
+       "detail": ""
+      },
+      {
+       "label": "Energy changes: bond energies",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Energy changes: cells/fuel cells",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Rates & equilibrium",
+     "elements": [
+      {
+       "label": "Rates & equilibrium: collision theory",
+       "detail": ""
+      },
+      {
+       "label": "Rates & equilibrium: catalysts",
+       "detail": ""
+      },
+      {
+       "label": "Rates & equilibrium: dynamic equilibrium",
+       "detail": ""
+      },
+      {
+       "label": "Rates & equilibrium: Le Chatelier",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Organic",
+     "elements": [
+      {
+       "label": "Organic: crude oil",
+       "detail": ""
+      },
+      {
+       "label": "Organic: alkanes",
+       "detail": ""
+      },
+      {
+       "label": "Organic: fractional distillation",
+       "detail": ""
+      },
+      {
+       "label": "Organic: cracking",
+       "detail": ""
+      },
+      {
+       "label": "Organic: alkenes",
+       "detail": ""
+      },
+      {
+       "label": "Organic: alcohols",
+       "detail": ""
+      },
+      {
+       "label": "Organic: carboxylic acids",
+       "detail": ""
+      },
+      {
+       "label": "Organic: polymers",
+       "detail": ""
+      },
+      {
+       "label": "Organic: DNA",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Analysis",
+     "elements": [
+      {
+       "label": "Analysis: formulations",
+       "detail": ""
+      },
+      {
+       "label": "Analysis: chromatography/Rf",
+       "detail": ""
+      },
+      {
+       "label": "Analysis: gas tests",
+       "detail": ""
+      },
+      {
+       "label": "Analysis: flame/ion tests",
+       "detail": ""
+      },
+      {
+       "label": "Analysis: spectroscopy",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Atmosphere & resources",
+     "elements": [
+      {
+       "label": "Atmosphere & resources: greenhouse gases",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: pollutants",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: potable/waste water",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: LCAs",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: recycling",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: phytomining/bioleaching",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Atmosphere & resources: corrosion",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: composites",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: Haber process",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: NPK",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1CH0",
+   "exam": "Combined = 6 papers x 1h 10m (60 marks each). Separate = 6 papers x 1h 45m (100 marks each). Physics equation sheets provided through 2027.",
+   "sameAs": "AQA",
+   "practicals": "Edexcel Core Practicals"
+  },
+  "OCR": {
+   "code": "J248",
+   "exam": "Gateway A Combined = 6 papers x 1h 10m (60 marks each); Separate = 6 papers x 1h 45m (90 marks each). (21st Century B Combined uses 4 longer context-based papers.) Physics equation sheets provided through 2027.",
+   "sameAs": "AQA",
+   "practicals": "OCR Practical Activity Groups (PAGs)"
+  },
+  "Eduqas": {
+   "code": "",
+   "exam": "Combined = 6 papers x 1h 15m (60 marks each). Separate = 6 papers x 1h 45m (90 marks each). Physics equation sheets provided through 2027.",
+   "sameAs": "AQA",
+   "practicals": "Eduqas Specified Practicals"
+  }
+ },
+ "Citizenship Studies": {
+  "AQA": {
+   "code": "8100",
+   "exam": "AQA = 2 papers x 1h 45m (80m each). Edexcel = 2 papers x 1h 45m (80m each). OCR = 3 papers (C01: 50m, C02: 1h 45m, C03: 1h).",
+   "units": [
+    {
+     "unit": "Life in Modern Britain / Living Together in the UK",
+     "elements": [
+      {
+       "label": "Identity, diversity, migration",
+       "detail": ""
+      },
+      {
+       "label": "Human rights",
+       "detail": "UDHR, ECHR, Human Rights Act 1998"
+      },
+      {
+       "label": "Media",
+       "detail": "press freedom, regulation, social media"
+      },
+      {
+       "label": "International organisations",
+       "detail": "UN, NATO, Commonwealth, WTO, EU"
+      }
+     ]
+    },
+    {
+     "unit": "Rights, Responsibilities & the Law",
+     "elements": [
+      {
+       "label": "Rule of law, presumption of innocence",
+       "detail": ""
+      },
+      {
+       "label": "Civil vs. criminal law",
+       "detail": ""
+      },
+      {
+       "label": "Courts",
+       "detail": "Magistrates, Crown, Supreme Court"
+      },
+      {
+       "label": "Police, CPS, juries, sentencing",
+       "detail": ""
+      },
+      {
+       "label": "Consumer/employment rights",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Politics, Democracy & Participation",
+     "elements": [
+      {
+       "label": "UK uncodified constitution",
+       "detail": ""
+      },
+      {
+       "label": "Parliament",
+       "detail": "Commons, Lords, Monarch"
+      },
+      {
+       "label": "Voting systems",
+       "detail": "FPTP, PR, AMS, STV"
+      },
+      {
+       "label": "Devolution",
+       "detail": ""
+      },
+      {
+       "label": "Political parties, local government, council tax",
+       "detail": ""
+      },
+      {
+       "label": "Pressure groups, petitions, trade unions",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Active Citizenship Action",
+     "elements": [
+      {
+       "label": "Planning",
+       "detail": ""
+      },
+      {
+       "label": "Researching",
+       "detail": ""
+      },
+      {
+       "label": "Executing",
+       "detail": ""
+      },
+      {
+       "label": "Evaluating a real-world citizenship campaign",
+       "detail": "assessed in exam"
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1CS0",
+   "exam": "AQA = 2 papers x 1h 45m (80m each). Edexcel = 2 papers x 1h 45m (80m each). OCR = 3 papers (C01: 50m, C02: 1h 45m, C03: 1h).",
+   "sameAs": "AQA"
+  },
+  "OCR": {
+   "code": "J270",
+   "exam": "AQA = 2 papers x 1h 45m (80m each). Edexcel = 2 papers x 1h 45m (80m each). OCR = 3 papers (C01: 50m, C02: 1h 45m, C03: 1h).",
+   "sameAs": "AQA"
+  }
+ },
+ "Classical Civilisation": {
+  "OCR": {
+   "code": "J199",
+   "exam": "Component 1: Thematic Study (1h 30m, 90m, 50%). Component 2: Literature and Culture (1h 30m, 90m, 50%).",
+   "units": [
+    {
+     "unit": "Component 1 (choose 1)",
+     "elements": [
+      {
+       "label": "Myth and Religion",
+       "detail": "Olympian gods, universal heroes, temples, sacrifices, festivals, death/burial & Underworld"
+      },
+      {
+       "label": "Women in the Ancient World",
+       "detail": "Helen, Pandora, Medea, domestic/public life, Aspasia, Vestal Virgins, Cleopatra, Agrippina, Amazons"
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 2 (choose 1)",
+     "elements": [
+      {
+       "label": "The Homeric World",
+       "detail": "Mycenae, Tiryns, Troy, Linear B, tombs + Homer's Odyssey Bks 9, 10, 19, 21, 22"
+      },
+      {
+       "label": "Roman City Life",
+       "detail": "domus, insulae, slavery, baths, amphitheatre, Pompeii/Herculaneum + set literature"
+      },
+      {
+       "label": "War and Warfare",
+       "detail": "Sparta, Athens, Roman army, Trajan's Column + Iliad/Tyrtaeus/Horace/Aeneid extracts"
+      }
+     ],
+     "choose": true
+    }
+   ]
+  }
+ },
+ "Classical Greek": {
+  "OCR": {
+   "code": "J292",
+   "exam": "50% Language, 25% Prose Literature, 25% Verse Literature (or Literature & Culture).",
+   "units": [
+    {
+     "unit": "Language (50%)",
+     "elements": [
+      {
+       "label": "Unseen translation & comprehension using DVL",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Literature (25% prose, 25% verse)",
+     "elements": [
+      {
+       "label": "Prose Literature",
+       "detail": ""
+      },
+      {
+       "label": "Verse Literature or Literature & Culture",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Combined Science (Trilogy / Double Award)": {
+  "AQA": {
+   "code": "8464",
+   "exam": "Combined = 6 papers x 1h 15m (70 marks each). Separate = 6 papers x 1h 45m (100 marks each). Physics equation sheets provided through 2027. [H] = Higher Tier; [T] = Separate/Triple only.",
+   "practicals": "AQA Required Practicals",
+   "units": [
+    {
+     "unit": "Biology: Cells",
+     "elements": [
+      {
+       "label": "Cells: eukaryotic/prokaryotic",
+       "detail": ""
+      },
+      {
+       "label": "Cells: microscopy",
+       "detail": ""
+      },
+      {
+       "label": "Cells: magnification",
+       "detail": ""
+      },
+      {
+       "label": "Cells: differentiation",
+       "detail": ""
+      },
+      {
+       "label": "Cells: stem cells",
+       "detail": ""
+      },
+      {
+       "label": "Cells: mitosis",
+       "detail": ""
+      },
+      {
+       "label": "Cells: diffusion/osmosis/active transport",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Biology: Organisation",
+     "elements": [
+      {
+       "label": "Organisation: digestion",
+       "detail": ""
+      },
+      {
+       "label": "Organisation: enzymes",
+       "detail": ""
+      },
+      {
+       "label": "Organisation: food tests",
+       "detail": ""
+      },
+      {
+       "label": "Organisation: lungs/heart/blood",
+       "detail": ""
+      },
+      {
+       "label": "Organisation: CHD",
+       "detail": ""
+      },
+      {
+       "label": "Organisation: cancer",
+       "detail": ""
+      },
+      {
+       "label": "Organisation: xylem/phloem",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Biology: Infection & response",
+     "elements": [
+      {
+       "label": "Infection & response: pathogens",
+       "detail": ""
+      },
+      {
+       "label": "Infection & response: defences",
+       "detail": ""
+      },
+      {
+       "label": "Infection & response: vaccines",
+       "detail": ""
+      },
+      {
+       "label": "Infection & response: antibiotics",
+       "detail": ""
+      },
+      {
+       "label": "Infection & response: drug trials",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Biology: Bioenergetics",
+     "elements": [
+      {
+       "label": "Bioenergetics: photosynthesis",
+       "detail": ""
+      },
+      {
+       "label": "Bioenergetics: limiting factors",
+       "detail": ""
+      },
+      {
+       "label": "Bioenergetics: inverse square law",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Bioenergetics: respiration",
+       "detail": ""
+      },
+      {
+       "label": "Bioenergetics: oxygen debt",
+       "detail": ""
+      },
+      {
+       "label": "Bioenergetics: metabolism",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Biology: Homeostasis",
+     "elements": [
+      {
+       "label": "Homeostasis: nervous system",
+       "detail": ""
+      },
+      {
+       "label": "Homeostasis: reflex arc",
+       "detail": ""
+      },
+      {
+       "label": "Homeostasis: endocrine",
+       "detail": ""
+      },
+      {
+       "label": "Homeostasis: blood glucose/diabetes",
+       "detail": ""
+      },
+      {
+       "label": "Homeostasis: glucagon/IVF/thyroxine/adrenaline",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Biology: Inheritance & evolution",
+     "elements": [
+      {
+       "label": "Inheritance & evolution: meiosis",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: DNA",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: Punnett squares",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: disorders",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: natural selection",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: selective breeding",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: genetic engineering",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: fossils",
+       "detail": ""
+      },
+      {
+       "label": "Inheritance & evolution: classification",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Biology: Ecology",
+     "elements": [
+      {
+       "label": "Ecology: abiotic/biotic",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: adaptations",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: quadrats/transects",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: cycles",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: biodiversity",
+       "detail": ""
+      },
+      {
+       "label": "Ecology: global warming",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Atomic structure & periodic table",
+     "elements": [
+      {
+       "label": "Atomic structure & periodic table: separation",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure & periodic table: history",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure & periodic table: isotopes",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure & periodic table: Groups 0/1/7",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Bonding & structure",
+     "elements": [
+      {
+       "label": "Bonding & structure: ionic",
+       "detail": ""
+      },
+      {
+       "label": "Bonding & structure: covalent",
+       "detail": ""
+      },
+      {
+       "label": "Bonding & structure: diamond/graphite/graphene/fullerenes",
+       "detail": ""
+      },
+      {
+       "label": "Bonding & structure: metallic",
+       "detail": ""
+      },
+      {
+       "label": "Bonding & structure: alloys",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Quantitative chemistry",
+     "elements": [
+      {
+       "label": "Quantitative chemistry: conservation of mass",
+       "detail": ""
+      },
+      {
+       "label": "Quantitative chemistry: Mr",
+       "detail": ""
+      },
+      {
+       "label": "Quantitative chemistry: moles/limiting reactants",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Quantitative chemistry: concentration",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Chemical changes",
+     "elements": [
+      {
+       "label": "Chemical changes: reactivity",
+       "detail": ""
+      },
+      {
+       "label": "Chemical changes: redox/OIL RIG",
+       "detail": ""
+      },
+      {
+       "label": "Chemical changes: acids/salts",
+       "detail": ""
+      },
+      {
+       "label": "Chemical changes: strong/weak acids",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Chemical changes: electrolysis",
+       "detail": ""
+      },
+      {
+       "label": "Chemical changes: half-equations",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Energy changes",
+     "elements": [
+      {
+       "label": "Energy changes: exo/endothermic",
+       "detail": ""
+      },
+      {
+       "label": "Energy changes: profiles",
+       "detail": ""
+      },
+      {
+       "label": "Energy changes: bond energies",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Rates & equilibrium",
+     "elements": [
+      {
+       "label": "Rates & equilibrium: collision theory",
+       "detail": ""
+      },
+      {
+       "label": "Rates & equilibrium: catalysts",
+       "detail": ""
+      },
+      {
+       "label": "Rates & equilibrium: dynamic equilibrium",
+       "detail": ""
+      },
+      {
+       "label": "Rates & equilibrium: Le Chatelier",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Organic",
+     "elements": [
+      {
+       "label": "Organic: crude oil",
+       "detail": ""
+      },
+      {
+       "label": "Organic: alkanes",
+       "detail": ""
+      },
+      {
+       "label": "Organic: fractional distillation",
+       "detail": ""
+      },
+      {
+       "label": "Organic: cracking",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Analysis",
+     "elements": [
+      {
+       "label": "Analysis: formulations",
+       "detail": ""
+      },
+      {
+       "label": "Analysis: chromatography/Rf",
+       "detail": ""
+      },
+      {
+       "label": "Analysis: gas tests",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Chemistry: Atmosphere & resources",
+     "elements": [
+      {
+       "label": "Atmosphere & resources: greenhouse gases",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: pollutants",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: potable/waste water",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: LCAs",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: recycling",
+       "detail": ""
+      },
+      {
+       "label": "Atmosphere & resources: phytomining/bioleaching",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Energy",
+     "elements": [
+      {
+       "label": "Energy: stores/transfers",
+       "detail": ""
+      },
+      {
+       "label": "Energy: Ek",
+       "detail": ""
+      },
+      {
+       "label": "Energy: Ee",
+       "detail": ""
+      },
+      {
+       "label": "Energy: Ep",
+       "detail": ""
+      },
+      {
+       "label": "Energy: specific heat",
+       "detail": ""
+      },
+      {
+       "label": "Energy: power",
+       "detail": ""
+      },
+      {
+       "label": "Energy: efficiency",
+       "detail": ""
+      },
+      {
+       "label": "Energy: resources",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Electricity",
+     "elements": [
+      {
+       "label": "Electricity: Q=It",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: V=IR",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: I-V graphs",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: LDR/thermistor",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: series/parallel",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: mains AC/DC 230V/50Hz",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: P=VI=I^2R",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: National Grid",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Particle model",
+     "elements": [
+      {
+       "label": "Particle model: density",
+       "detail": ""
+      },
+      {
+       "label": "Particle model: state changes",
+       "detail": ""
+      },
+      {
+       "label": "Particle model: latent heat",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Atomic structure",
+     "elements": [
+      {
+       "label": "Atomic structure: isotopes",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure: alpha/beta/gamma",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure: half-life",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure: contamination/irradiation",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Forces",
+     "elements": [
+      {
+       "label": "Forces: scalars/vectors",
+       "detail": ""
+      },
+      {
+       "label": "Forces: W=mg",
+       "detail": ""
+      },
+      {
+       "label": "Forces: W=Fs",
+       "detail": ""
+      },
+      {
+       "label": "Forces: Hooke's law",
+       "detail": ""
+      },
+      {
+       "label": "Forces: motion graphs",
+       "detail": ""
+      },
+      {
+       "label": "Forces: Newton's 1st/2nd/3rd laws",
+       "detail": ""
+      },
+      {
+       "label": "Forces: stopping distance",
+       "detail": ""
+      },
+      {
+       "label": "Forces: momentum",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Waves",
+     "elements": [
+      {
+       "label": "Waves: transverse/longitudinal",
+       "detail": ""
+      },
+      {
+       "label": "Waves: v=f*lambda",
+       "detail": ""
+      },
+      {
+       "label": "Waves: EM spectrum",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Magnetism",
+     "elements": [
+      {
+       "label": "Magnetism: Fleming's left-hand rule",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Magnetism: F=BIl",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1SC0",
+   "exam": "Combined = 6 papers x 1h 10m (60 marks each). Separate = 6 papers x 1h 45m (100 marks each). Physics equation sheets provided through 2027.",
+   "sameAs": "AQA",
+   "practicals": "Edexcel Core Practicals"
+  },
+  "OCR": {
+   "code": "J250 / J260",
+   "exam": "Gateway A Combined = 6 papers x 1h 10m (60 marks each); Separate = 6 papers x 1h 45m (90 marks each). (21st Century B Combined uses 4 longer context-based papers.) Physics equation sheets provided through 2027.",
+   "sameAs": "AQA",
+   "practicals": "OCR Practical Activity Groups (PAGs)"
+  },
+  "Eduqas": {
+   "code": "",
+   "exam": "Combined = 6 papers x 1h 15m (60 marks each). Separate = 6 papers x 1h 45m (90 marks each). Physics equation sheets provided through 2027.",
+   "sameAs": "AQA",
+   "practicals": "Eduqas Specified Practicals"
+  }
+ },
+ "Computer Science": {
+  "AQA": {
+   "code": "8525",
+   "exam": "OCR J277 = 2 x 1h 30m written. AQA 8525 = 2 x 1h 45m–2h written. Edexcel 1CP2 = P1 written (1h 30m) + P2 onscreen Python (2h). Eduqas = P1 written (1h 45m) + P2 onscreen (2h).",
+   "sameAs": "OCR"
+  },
+  "Edexcel": {
+   "code": "1CP2",
+   "exam": "OCR J277 = 2 x 1h 30m written. AQA 8525 = 2 x 1h 45m–2h written. Edexcel 1CP2 = P1 written (1h 30m) + P2 onscreen Python (2h). Eduqas = P1 written (1h 45m) + P2 onscreen (2h).",
+   "sameAs": "OCR"
+  },
+  "OCR": {
+   "code": "J277",
+   "exam": "OCR J277 = 2 x 1h 30m written. AQA 8525 = 2 x 1h 45m–2h written. Edexcel 1CP2 = P1 written (1h 30m) + P2 onscreen Python (2h). Eduqas = P1 written (1h 45m) + P2 onscreen (2h).",
+   "units": [
+    {
+     "unit": "Paper 1 — Computer Systems",
+     "elements": [
+      {
+       "label": "Systems architecture",
+       "detail": "CPU, Von Neumann, FDE cycle, registers, clock/cache/cores, embedded"
+      },
+      {
+       "label": "Memory & storage",
+       "detail": "RAM/ROM, virtual memory, magnetic/optical/SSD"
+      },
+      {
+       "label": "Data representation",
+       "detail": "binary/denary/hex, ASCII/Unicode, images, sound, compression"
+      },
+      {
+       "label": "Networks & security",
+       "detail": "LAN/WAN, star/mesh, TCP/IP, protocols, packet switching, threats & prevention"
+      },
+      {
+       "label": "Software (OS, utilities) & ethical/legal/environmental impacts (DPA, CMA, Copyright)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 — Computational Thinking & Programming",
+     "elements": [
+      {
+       "label": "Algorithms",
+       "detail": "abstraction, decomposition, flowcharts, pseudocode, trace tables, linear/binary search, bubble/merge/insertion sort"
+      },
+      {
+       "label": "Programming",
+       "detail": "variables, types, selection, iteration, arrays, subroutines, file handling, SQL"
+      },
+      {
+       "label": "Robust programs",
+       "detail": "defensive design, validation, testing"
+      },
+      {
+       "label": "Boolean logic",
+       "detail": "AND/OR/NOT, truth tables"
+      },
+      {
+       "label": "Translators & IDEs",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Eduqas": {
+   "code": "C500QS",
+   "exam": "OCR J277 = 2 x 1h 30m written. AQA 8525 = 2 x 1h 45m–2h written. Edexcel 1CP2 = P1 written (1h 30m) + P2 onscreen Python (2h). Eduqas = P1 written (1h 45m) + P2 onscreen (2h).",
+   "sameAs": "OCR"
+  }
+ },
+ "Dance": {
+  "AQA": {
+   "code": "8236",
+   "exam": "Component 1 Performance & Choreography NEA (60%: Solo 30% + Duo/Trio 30%). Component 2 Dance Appreciation Exam (1h 30m, 80m, 40%).",
+   "units": [
+    {
+     "unit": "Component 2 Theory",
+     "elements": [
+      {
+       "label": "Safe working practices",
+       "detail": ""
+      },
+      {
+       "label": "Physical, technical, expressive & mental skills",
+       "detail": ""
+      },
+      {
+       "label": "Choreographic process",
+       "detail": "stimulus, motif/development, structure, climax, aural setting"
+      }
+     ]
+    },
+    {
+     "unit": "6 Set Anthology Works",
+     "elements": [
+      {
+       "label": "Artificial Things",
+       "detail": "Lucy Bennett"
+      },
+      {
+       "label": "A Linha Curva",
+       "detail": "Itzik Galili"
+      },
+      {
+       "label": "Infra",
+       "detail": "Wayne McGregor"
+      },
+      {
+       "label": "Shadows",
+       "detail": "Christopher Bruce"
+      },
+      {
+       "label": "Within Her Eyes",
+       "detail": "James Cousins"
+      },
+      {
+       "label": "Emancipation of Expressionism",
+       "detail": "Kenrick H2O Sandy"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Design & Technology": {
+  "AQA": {
+   "code": "8552",
+   "exam": "All 4 boards = 50% Written Exam (2h; 1h 45m Edexcel) + 50% NEA (~30–35h portfolio).",
+   "units": [
+    {
+     "unit": "Core Technical Principles",
+     "elements": [
+      {
+       "label": "New & emerging tech",
+       "detail": "automation, CAD/CAM, sustainability, planned obsolescence"
+      },
+      {
+       "label": "Energy generation & storage",
+       "detail": ""
+      },
+      {
+       "label": "Modern & smart materials",
+       "detail": ""
+      },
+      {
+       "label": "Systems approach",
+       "detail": "input/process/output"
+      },
+      {
+       "label": "Mechanical devices",
+       "detail": "levers, linkages, cams, pulleys, gears"
+      }
+     ]
+    },
+    {
+     "unit": "Specialist Technical Principles",
+     "elements": [
+      {
+       "label": "Chosen material area (papers/boards, timbers, metals, polymers, textiles, or electronics) — sources, stock forms, scales of production, shaping/joining/finishing, ecological footprint",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Designing & Making Principles",
+     "elements": [
+      {
+       "label": "Investigation",
+       "detail": ""
+      },
+      {
+       "label": "Briefs/specs",
+       "detail": ""
+      },
+      {
+       "label": "Iterative sketching",
+       "detail": ""
+      },
+      {
+       "label": "Prototyping",
+       "detail": ""
+      },
+      {
+       "label": "Tolerances",
+       "detail": ""
+      },
+      {
+       "label": "Anthropometrics/ergonomics",
+       "detail": ""
+      },
+      {
+       "label": "Nesting",
+       "detail": ""
+      },
+      {
+       "label": "H&S",
+       "detail": ""
+      },
+      {
+       "label": "QC",
+       "detail": ""
+      },
+      {
+       "label": "Evaluation",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1DT0",
+   "exam": "All 4 boards = 50% Written Exam (2h; 1h 45m Edexcel) + 50% NEA (~30–35h portfolio).",
+   "sameAs": "AQA"
+  },
+  "OCR": {
+   "code": "J310",
+   "exam": "All 4 boards = 50% Written Exam (2h; 1h 45m Edexcel) + 50% NEA (~30–35h portfolio).",
+   "sameAs": "AQA"
+  },
+  "Eduqas": {
+   "code": "C600QS",
+   "exam": "All 4 boards = 50% Written Exam (2h; 1h 45m Edexcel) + 50% NEA (~30–35h portfolio).",
+   "sameAs": "AQA"
+  }
+ },
+ "Drama": {
+  "AQA": {
+   "code": "8261",
+   "exam": "40% Written Exam (1 set play + Live Theatre Evaluation) + 40% Devising NEA (performance + log/portfolio) + 20% Texts in Practice NEA (2 extracts).",
+   "units": [
+    {
+     "unit": "Core Written Knowledge",
+     "elements": [
+      {
+       "label": "Staging configurations",
+       "detail": "proscenium, thrust, traverse, in-the-round, promenade, end-on"
+      },
+      {
+       "label": "Set, props, lighting, sound, costume/make-up",
+       "detail": ""
+      },
+      {
+       "label": "Vocal skills (pitch, pace, pause, tone, volume, emphasis, accent) & physical skills (posture, gait, gesture, facial expression, proxemics, levels)",
+       "detail": ""
+      },
+      {
+       "label": "Set play context & live theatre evaluation",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1DR0",
+   "exam": "40% Written Exam (1 set play + Live Theatre Evaluation) + 40% Devising NEA (performance + log/portfolio) + 20% Texts in Practice NEA (2 extracts).",
+   "sameAs": "AQA"
+  },
+  "OCR": {
+   "code": "J316",
+   "exam": "40% Written Exam (1 set play + Live Theatre Evaluation) + 40% Devising NEA (performance + log/portfolio) + 20% Texts in Practice NEA (2 extracts).",
+   "sameAs": "AQA"
+  },
+  "Eduqas": {
+   "code": "C690QS",
+   "exam": "40% Written Exam (1 set play + Live Theatre Evaluation) + 40% Devising NEA (performance + log/portfolio) + 20% Texts in Practice NEA (2 extracts).",
+   "sameAs": "AQA"
+  }
+ },
+ "Economics": {
+  "AQA": {
+   "code": "8136",
+   "exam": "Both boards: 2 papers x 1h 45m (80m each, 50% each).",
+   "units": [
+    {
+     "unit": "Paper 1 — Microeconomics",
+     "elements": [
+      {
+       "label": "Economic foundations",
+       "detail": "needs/wants, factors of production, opportunity cost"
+      },
+      {
+       "label": "Resource allocation",
+       "detail": "sectors, supply & demand, equilibrium, PED & PES"
+      },
+      {
+       "label": "Production, costs, revenue, profit, economies/diseconomies of scale",
+       "detail": ""
+      },
+      {
+       "label": "Markets & failure",
+       "detail": "monopoly/oligopoly, labour market, externalities, merit/demerit/public goods, intervention"
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 — Macroeconomics",
+     "elements": [
+      {
+       "label": "Objectives",
+       "detail": "GDP growth, unemployment, CPI inflation, balance of payments"
+      },
+      {
+       "label": "Fiscal, Monetary, and Supply-side policies",
+       "detail": ""
+      },
+      {
+       "label": "International trade, exchange rates (SPICED), globalisation",
+       "detail": ""
+      },
+      {
+       "label": "Money & financial markets",
+       "detail": "Bank of England, commercial banks, interest rates"
+      }
+     ]
+    }
+   ]
+  },
+  "OCR": {
+   "code": "J205",
+   "exam": "Both boards: 2 papers x 1h 45m (80m each, 50% each).",
+   "sameAs": "AQA"
+  }
+ },
+ "Electronics": {
+  "Eduqas": {
+   "code": "C490QS",
+   "exam": "Component 1 (1h 30m, 40%), Component 2 (1h 30m, 40%), Component 3 Extended system design NEA (20%).",
+   "units": [
+    {
+     "unit": "Core Content",
+     "elements": [
+      {
+       "label": "Systems & sub-systems",
+       "detail": ""
+      },
+      {
+       "label": "Circuit concepts",
+       "detail": "Ohm's law, power, series/parallel, potential dividers, diodes/LEDs"
+      },
+      {
+       "label": "Resistive sensors",
+       "detail": "LDR, thermistor"
+      },
+      {
+       "label": "Switching circuits",
+       "detail": "BJT, MOSFET, thyristors, relays"
+      },
+      {
+       "label": "Logic gates & Boolean algebra",
+       "detail": ""
+      },
+      {
+       "label": "Timing circuits",
+       "detail": "RC, 555 timers"
+      },
+      {
+       "label": "Sequential systems",
+       "detail": "flip-flops, counters, BCD"
+      },
+      {
+       "label": "Op-amps",
+       "detail": ""
+      },
+      {
+       "label": "Interfacing & microcontrollers",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Engineering": {
+  "AQA": {
+   "code": "8852",
+   "exam": "Written Exam (2h, 120m, 60%) + NEA Practical Task (80m, 40%).",
+   "units": [
+    {
+     "unit": "Core Content",
+     "elements": [
+      {
+       "label": "Engineering materials",
+       "detail": "ferrous/non-ferrous, alloys, polymers, composites, smart materials"
+      },
+      {
+       "label": "Manufacturing processes",
+       "detail": "additive, wasting, shaping, forming, joining, heat treatment"
+      },
+      {
+       "label": "Systems",
+       "detail": "mechanical, electrical/electronic, pneumatic, hydraulic"
+      },
+      {
+       "label": "Testing & investigation",
+       "detail": "destructive/non-destructive, stress/strain, Ohm's law, gear ratios, efficiency"
+      },
+      {
+       "label": "Modern technologies",
+       "detail": "automation, robotics, CAD/CAM, lean/JIT, sustainability"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "English Language": {
+  "AQA": {
+   "code": "8700",
+   "exam": "Paper 1 (1h 45m, 50%): Creative Reading & Writing. Paper 2 (1h 45m, 50%): Writers' Viewpoints & Perspectives. Spoken Language Endorsement (0%, separate). Core AOs: AO1 (explicit/implicit info, synthesis); AO2 (language & structure analysis); AO3 (compare perspectives); AO4 (critical evaluation); AO5 (content, organisation, form, audience, tone); AO6 (vocabulary, sentence structures, SPaG).",
+   "units": [
+    {
+     "unit": "Paper 1 Sec A (Reading — 40m, 1 unseen 20th/21st C fiction extract)",
+     "elements": [
+      {
+       "label": "Paper 1 Q1 (4m, AO1: 4 true things)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 1 Q2 (8m, AO2: language)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 1 Q3 (8m, AO2: structure)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 1 Q4 (20m, AO4: critical evaluation)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 1 Sec B (Writing — 40m)",
+     "elements": [
+      {
+       "label": "Paper 1 Q5 choice of 2 tasks — descriptive (image-based) OR narrative story (24m AO5, 16m AO6)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 Sec A (Reading — 40m, 19th C + 20th/21st C non-fiction extracts)",
+     "elements": [
+      {
+       "label": "Paper 2 Q1 (4m, AO1: 4 true statements)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 2 Q2 (8m, AO1: summarise & synthesise)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 2 Q3 (12m, AO2: language)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 2 Q4 (16m, AO3: compare attitudes/perspectives)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 Sec B (Writing — 40m)",
+     "elements": [
+      {
+       "label": "Paper 2 Q5 1 compulsory task — transactional/persuasive viewpoint (article, letter, speech, essay, or leaflet; 24m AO5, 16m AO6)",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1EN0",
+   "exam": "Paper 1 (1h 45m, 40%): Fiction & Imaginative Writing. Paper 2 (2h 05m, 60%): Non-fiction & Transactional Writing. Spoken Language Endorsement (0%). Core AOs: AO1–AO6.",
+   "units": [
+    {
+     "unit": "Paper 1 Sec A (Reading — 24m, 1 unseen 19th C fiction extract)",
+     "elements": [
+      {
+       "label": "Paper 1 Q1 (1m, AO1)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 1 Q2 (2m, AO1)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 1 Q3 (6m, AO2: language & structure)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 1 Q4 (15m, AO4: evaluate)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 1 Sec B (Imaginative Writing — 40m)",
+     "elements": [
+      {
+       "label": "Paper 1 Q5/Q6 choice of 2 tasks — monologue, description, or story (24m AO5, 16m AO6)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 Sec A (Reading — 56m, 20th C + 21st C non-fiction extracts)",
+     "elements": [
+      {
+       "label": "Paper 2 Q1–Q2 (Text 1 retrieval)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 2 Q3 (Text 1, 15m, AO2)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 2 Q4–Q5 (Text 2 retrieval)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 2 Q6 (Text 2, 15m, AO4)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 2 Q7a (6m, AO1: synthesis)",
+       "detail": ""
+      },
+      {
+       "label": "Paper 2 Q7b (14m, AO3: compare)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 Sec B (Transactional Writing — 40m)",
+     "elements": [
+      {
+       "label": "Paper 2 Q8/Q9 choice of 2 tasks — article, letter, speech, review, report, or guide (24m AO5, 16m AO6)",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "OCR": {
+   "code": "J351",
+   "exam": "Component 01 (2h, 50%): Non-fiction. Component 02 (2h, 50%): Fiction. Spoken Language Endorsement (0%). Core AOs: AO1–AO6.",
+   "units": [
+    {
+     "unit": "Component 01 Sec A (Reading — 40m, 19th C + 20th/21st C non-fiction extracts)",
+     "elements": [
+      {
+       "label": "Component 01 Q1 (4m, AO1)",
+       "detail": ""
+      },
+      {
+       "label": "Component 01 Q2 (6m, AO1: synthesis)",
+       "detail": ""
+      },
+      {
+       "label": "Component 01 Q3 (12m, AO2)",
+       "detail": ""
+      },
+      {
+       "label": "Component 01 Q4 (18m, AO3/AO4: compare & evaluate)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Component 01 Sec B (Transactional Writing — 40m)",
+     "elements": [
+      {
+       "label": "Choice of 2 tasks — article, speech, letter, blog, guide",
+       "detail": "24m AO5, 16m AO6"
+      }
+     ]
+    },
+    {
+     "unit": "Component 02 Sec A (Reading — 40m, 2 unseen 20th/21st C fiction extracts)",
+     "elements": [
+      {
+       "label": "Component 02 Q1 (4m, AO1)",
+       "detail": ""
+      },
+      {
+       "label": "Component 02 Q2 (6m, AO2)",
+       "detail": ""
+      },
+      {
+       "label": "Component 02 Q3 (12m, AO2)",
+       "detail": ""
+      },
+      {
+       "label": "Component 02 Q4 (18m, AO3/AO4: compare & evaluate)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Component 02 Sec B (Creative Writing — 40m)",
+     "elements": [
+      {
+       "label": "Choice of 2 tasks — narrative or descriptive writing",
+       "detail": "24m AO5, 16m AO6"
+      }
+     ]
+    }
+   ]
+  },
+  "Eduqas": {
+   "code": "C700QS",
+   "exam": "Component 1 (1h 45m, 40%): 20th C Literature & Creative Prose. Component 2 (2h, 60%): 19th/21st C Non-Fiction & Transactional Writing. Spoken Language Endorsement (0%). Core AOs: AO1–AO6.",
+   "units": [
+    {
+     "unit": "Component 1 Sec A (Reading — 40m, 1 unseen 20th C fiction extract)",
+     "elements": [
+      {
+       "label": "Component 1 Q1 (5m, AO1)",
+       "detail": ""
+      },
+      {
+       "label": "Component 1 Q2 (5m, AO2)",
+       "detail": ""
+      },
+      {
+       "label": "Component 1 Q3 (10m, AO2)",
+       "detail": ""
+      },
+      {
+       "label": "Component 1 Q4 (10m, AO2)",
+       "detail": ""
+      },
+      {
+       "label": "Component 1 Q5 (10m, AO4)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Component 1 Sec B (Creative Prose — 40m)",
+     "elements": [
+      {
+       "label": "Choice of 4 narrative titles — complete short story",
+       "detail": "24m AO5, 16m AO6"
+      }
+     ]
+    },
+    {
+     "unit": "Component 2 Sec A (Reading — 40m, 19th C + 21st C non-fiction extracts)",
+     "elements": [
+      {
+       "label": "Component 2 Q1 & Q3 (AO1)",
+       "detail": ""
+      },
+      {
+       "label": "Component 2 Q2 & Q4 (10m each, AO2)",
+       "detail": ""
+      },
+      {
+       "label": "Component 2 Q5 (4m, AO1: synthesis)",
+       "detail": ""
+      },
+      {
+       "label": "Component 2 Q6 (10m, AO3: compare)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Component 2 Sec B (Transactional Writing — 40m)",
+     "elements": [
+      {
+       "label": "2 compulsory tasks (no choice, 20m each: 12 AO5, 8 AO6) — e.g., formal letter + article/speech/review/report/leaflet",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "English Literature": {
+  "AQA": {
+   "code": "8702",
+   "exam": "Paper 1 (1h 45m, 64m, 40%). Paper 2 (2h 15m, 96m, 60%). Core AOs: AO1 (references/quotes), AO2 (language, form, structure), AO3 (context), AO4 (SPaG).",
+   "units": [
+    {
+     "unit": "Paper 1 Sec A — Shakespeare (choose 1)",
+     "elements": [
+      {
+       "label": "Macbeth",
+       "detail": ""
+      },
+      {
+       "label": "Romeo and Juliet",
+       "detail": ""
+      },
+      {
+       "label": "The Tempest",
+       "detail": ""
+      },
+      {
+       "label": "The Merchant of Venice",
+       "detail": ""
+      },
+      {
+       "label": "Much Ado About Nothing",
+       "detail": ""
+      },
+      {
+       "label": "Julius Caesar",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 1 Sec B — 19th-Century Novel (choose 1)",
+     "elements": [
+      {
+       "label": "Dr Jekyll and Mr Hyde",
+       "detail": ""
+      },
+      {
+       "label": "A Christmas Carol",
+       "detail": ""
+      },
+      {
+       "label": "Great Expectations",
+       "detail": ""
+      },
+      {
+       "label": "Jane Eyre",
+       "detail": ""
+      },
+      {
+       "label": "Frankenstein",
+       "detail": ""
+      },
+      {
+       "label": "Pride and Prejudice",
+       "detail": ""
+      },
+      {
+       "label": "The Sign of Four",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 2 Sec A — Modern Prose/Drama (choose 1)",
+     "elements": [
+      {
+       "label": "An Inspector Calls",
+       "detail": ""
+      },
+      {
+       "label": "Blood Brothers",
+       "detail": ""
+      },
+      {
+       "label": "DNA",
+       "detail": ""
+      },
+      {
+       "label": "A Taste of Honey",
+       "detail": ""
+      },
+      {
+       "label": "Princess & The Hustler",
+       "detail": ""
+      },
+      {
+       "label": "Leave Taking",
+       "detail": ""
+      },
+      {
+       "label": "Lord of the Flies",
+       "detail": ""
+      },
+      {
+       "label": "Telling Tales",
+       "detail": "anthology"
+      },
+      {
+       "label": "Animal Farm",
+       "detail": ""
+      },
+      {
+       "label": "Anita and Me",
+       "detail": ""
+      },
+      {
+       "label": "Pigeon English",
+       "detail": ""
+      },
+      {
+       "label": "My Name is Leon",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 2 Sec B — Poetry Anthology (choose 1 cluster of 15 poems)",
+     "elements": [
+      {
+       "label": "Love and Relationships",
+       "detail": ""
+      },
+      {
+       "label": "Power and Conflict",
+       "detail": ""
+      },
+      {
+       "label": "Worlds and Lives",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 2 Sec C — Unseen Poetry",
+     "elements": [
+      {
+       "label": "2 unseen poems",
+       "detail": "24m analysis + 8m comparison"
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1ET0",
+   "exam": "Paper 1 (1h 45m, 50%). Paper 2 (2h 15m, 50%). Core AOs: AO1–AO4.",
+   "units": [
+    {
+     "unit": "Paper 1 Sec A — Shakespeare (choose 1)",
+     "elements": [
+      {
+       "label": "Macbeth",
+       "detail": ""
+      },
+      {
+       "label": "The Tempest",
+       "detail": ""
+      },
+      {
+       "label": "Romeo and Juliet",
+       "detail": ""
+      },
+      {
+       "label": "Much Ado About Nothing",
+       "detail": ""
+      },
+      {
+       "label": "Twelfth Night",
+       "detail": ""
+      },
+      {
+       "label": "The Merchant of Venice",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 1 Sec B — Post-1914 Literature (choose 1)",
+     "elements": [
+      {
+       "label": "An Inspector Calls",
+       "detail": ""
+      },
+      {
+       "label": "Blood Brothers",
+       "detail": ""
+      },
+      {
+       "label": "Hobson's Choice",
+       "detail": ""
+      },
+      {
+       "label": "Journey's End",
+       "detail": ""
+      },
+      {
+       "label": "The Empress",
+       "detail": ""
+      },
+      {
+       "label": "Refugee Boy",
+       "detail": ""
+      },
+      {
+       "label": "Animal Farm",
+       "detail": ""
+      },
+      {
+       "label": "Lord of the Flies",
+       "detail": ""
+      },
+      {
+       "label": "Anita and Me",
+       "detail": ""
+      },
+      {
+       "label": "The Woman in Black",
+       "detail": ""
+      },
+      {
+       "label": "Coram Boy",
+       "detail": ""
+      },
+      {
+       "label": "Boys Don't Cry",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 2 Sec A — 19th-Century Novel (choose 1)",
+     "elements": [
+      {
+       "label": "Jane Eyre",
+       "detail": ""
+      },
+      {
+       "label": "Great Expectations",
+       "detail": ""
+      },
+      {
+       "label": "Dr Jekyll and Mr Hyde",
+       "detail": ""
+      },
+      {
+       "label": "A Christmas Carol",
+       "detail": ""
+      },
+      {
+       "label": "Pride and Prejudice",
+       "detail": ""
+      },
+      {
+       "label": "Silas Marner",
+       "detail": ""
+      },
+      {
+       "label": "Frankenstein",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 2 Sec B — Poetry Anthology & Unseen",
+     "elements": [
+      {
+       "label": "1 of 4 clusters of 15 poems (Relationships, Conflict, Time and Place, Belonging) + 2 unseen poems (comparison)",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "OCR": {
+   "code": "J352",
+   "exam": "Component 01 (2h, 50%). Component 02 (2h, 50%). Core AOs: AO1–AO4.",
+   "units": [
+    {
+     "unit": "Component 01 Sec A — Modern Prose/Drama (choose 1)",
+     "elements": [
+      {
+       "label": "Anita and Me",
+       "detail": ""
+      },
+      {
+       "label": "Never Let Me Go",
+       "detail": ""
+      },
+      {
+       "label": "Animal Farm",
+       "detail": ""
+      },
+      {
+       "label": "An Inspector Calls",
+       "detail": ""
+      },
+      {
+       "label": "DNA",
+       "detail": ""
+      },
+      {
+       "label": "Leave Taking",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 01 Sec B — 19th-Century Prose (choose 1)",
+     "elements": [
+      {
+       "label": "Great Expectations",
+       "detail": ""
+      },
+      {
+       "label": "Pride and Prejudice",
+       "detail": ""
+      },
+      {
+       "label": "The War of the Worlds",
+       "detail": ""
+      },
+      {
+       "label": "Dr Jekyll and Mr Hyde",
+       "detail": ""
+      },
+      {
+       "label": "Jane Eyre",
+       "detail": ""
+      },
+      {
+       "label": "A Christmas Carol",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 02 Sec A — Poetry Across Time & Unseen",
+     "elements": [
+      {
+       "label": "1 of 3 clusters of 15 poems (Love and Relationships, Conflict, Youth and Age) + unseen comparison to an anthology poem",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Component 02 Sec B — Shakespeare (choose 1)",
+     "elements": [
+      {
+       "label": "Romeo and Juliet",
+       "detail": ""
+      },
+      {
+       "label": "The Merchant of Venice",
+       "detail": ""
+      },
+      {
+       "label": "Macbeth",
+       "detail": ""
+      },
+      {
+       "label": "Much Ado About Nothing",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    }
+   ]
+  },
+  "Eduqas": {
+   "code": "C720QS",
+   "exam": "Component 1 (2h, 40%). Component 2 (2h 30m, 60%). Core AOs: AO1–AO4.",
+   "units": [
+    {
+     "unit": "Component 1 Sec A — Shakespeare (choose 1)",
+     "elements": [
+      {
+       "label": "Macbeth",
+       "detail": ""
+      },
+      {
+       "label": "Romeo and Juliet",
+       "detail": ""
+      },
+      {
+       "label": "Much Ado About Nothing",
+       "detail": ""
+      },
+      {
+       "label": "The Merchant of Venice",
+       "detail": ""
+      },
+      {
+       "label": "Othello",
+       "detail": ""
+      },
+      {
+       "label": "Henry V",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 1 Sec B — Poetry Anthology",
+     "elements": [
+      {
+       "label": "Compulsory WJEC Eduqas Poetry Anthology",
+       "detail": "18 poems, 1789 to present — no cluster choice"
+      }
+     ]
+    },
+    {
+     "unit": "Component 2 Sec A — Post-1914 Prose/Drama (choose 1)",
+     "elements": [
+      {
+       "label": "An Inspector Calls",
+       "detail": ""
+      },
+      {
+       "label": "Blood Brothers",
+       "detail": ""
+      },
+      {
+       "label": "A Taste of Honey",
+       "detail": ""
+      },
+      {
+       "label": "The History Boys",
+       "detail": ""
+      },
+      {
+       "label": "The Curious Incident of the Dog in the Night-Time",
+       "detail": ""
+      },
+      {
+       "label": "Leave Taking",
+       "detail": ""
+      },
+      {
+       "label": "Lord of the Flies",
+       "detail": ""
+      },
+      {
+       "label": "Anita and Me",
+       "detail": ""
+      },
+      {
+       "label": "Never Let Me Go",
+       "detail": ""
+      },
+      {
+       "label": "The Woman in Black",
+       "detail": ""
+      },
+      {
+       "label": "Oranges Are Not the Only Fruit",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 2 Sec B — 19th-Century Prose (choose 1)",
+     "elements": [
+      {
+       "label": "A Christmas Carol",
+       "detail": ""
+      },
+      {
+       "label": "Silas Marner",
+       "detail": ""
+      },
+      {
+       "label": "The War of the Worlds",
+       "detail": ""
+      },
+      {
+       "label": "Pride and Prejudice",
+       "detail": ""
+      },
+      {
+       "label": "Jane Eyre",
+       "detail": ""
+      },
+      {
+       "label": "Dr Jekyll and Mr Hyde",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 2 Sec C — Unseen Poetry",
+     "elements": [
+      {
+       "label": "2 unseen poems",
+       "detail": "analysis + comparison"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Film Studies": {
+  "Eduqas": {
+   "code": "C670QS",
+   "exam": "Component 1 US Film (1h 30m, 35%), Component 2 Global Film (1h 30m, 35%), Component 3 Production NEA (30%).",
+   "units": [
+    {
+     "unit": "Core Framework",
+     "elements": [
+      {
+       "label": "Cinematography, mise-en-scène, editing, sound",
+       "detail": ""
+      },
+      {
+       "label": "Narrative, representation, aesthetics, film technology timeline (1895–present), specialist writing",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Set Film Structure",
+     "elements": [
+      {
+       "label": "Component 1 — 1 US comparative pair (1930–60 vs. 1961–90) + 1 US independent film",
+       "detail": ""
+      },
+      {
+       "label": "Component 2 — 1 Global English-language + 1 Global non-English-language + 1 Contemporary UK film",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Food Preparation and Nutrition": {
+  "AQA": {
+   "code": "8585",
+   "exam": "All boards = 50% Written Exam (1h 45m) + 50% NEA (NEA 1: Food Investigation 15%; NEA 2: 3-hour 3-dish practical 35%).",
+   "units": [
+    {
+     "unit": "Food, Nutrition & Health",
+     "elements": [
+      {
+       "label": "Macronutrients",
+       "detail": "proteins HBV/LBV, fats, carbs/fibre"
+      },
+      {
+       "label": "Micronutrients",
+       "detail": "vitamins A–K, minerals"
+      },
+      {
+       "label": "Water",
+       "detail": ""
+      },
+      {
+       "label": "Eatwell Guide",
+       "detail": ""
+      },
+      {
+       "label": "Life stages",
+       "detail": ""
+      },
+      {
+       "label": "Diet-related diseases",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Food Science",
+     "elements": [
+      {
+       "label": "Heat transfer",
+       "detail": "conduction/convection/radiation"
+      },
+      {
+       "label": "Cooking methods",
+       "detail": ""
+      },
+      {
+       "label": "Functional/chemical properties",
+       "detail": "denaturation, coagulation, gelatinisation, dextrinisation, caramelisation, shortening, aeration, emulsification, enzymic browning, raising agents"
+      }
+     ]
+    },
+    {
+     "unit": "Food Safety",
+     "elements": [
+      {
+       "label": "Microorganisms/enzymes",
+       "detail": ""
+      },
+      {
+       "label": "Food poisoning bacteria",
+       "detail": ""
+      },
+      {
+       "label": "Cross-contamination",
+       "detail": ""
+      },
+      {
+       "label": "Danger zone",
+       "detail": "5–63°C"
+      },
+      {
+       "label": "Storage/dates",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Food Choice",
+     "elements": [
+      {
+       "label": "Cost",
+       "detail": ""
+      },
+      {
+       "label": "Religion",
+       "detail": ""
+      },
+      {
+       "label": "Culture",
+       "detail": ""
+      },
+      {
+       "label": "Ethical/medical",
+       "detail": "allergies/intolerances"
+      },
+      {
+       "label": "Labelling",
+       "detail": ""
+      },
+      {
+       "label": "International cuisines",
+       "detail": ""
+      },
+      {
+       "label": "Sensory evaluation",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Food Provenance",
+     "elements": [
+      {
+       "label": "Food miles",
+       "detail": ""
+      },
+      {
+       "label": "Carbon footprint",
+       "detail": ""
+      },
+      {
+       "label": "Organic/free-range/GM",
+       "detail": ""
+      },
+      {
+       "label": "Sustainability",
+       "detail": ""
+      },
+      {
+       "label": "Waste",
+       "detail": ""
+      },
+      {
+       "label": "Primary/secondary processing",
+       "detail": ""
+      },
+      {
+       "label": "Fortification",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "OCR": {
+   "code": "J309",
+   "exam": "All boards = 50% Written Exam (1h 45m) + 50% NEA (NEA 1: Food Investigation 15%; NEA 2: 3-hour 3-dish practical 35%).",
+   "sameAs": "AQA"
+  },
+  "Eduqas": {
+   "code": "C560QS",
+   "exam": "All boards = 50% Written Exam (1h 45m) + 50% NEA (NEA 1: Food Investigation 15%; NEA 2: 3-hour 3-dish practical 35%).",
+   "sameAs": "AQA"
+  }
+ },
+ "French": {
+  "AQA": {
+   "code": "8652",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "units": [
+    {
+     "unit": "Exam skills",
+     "elements": [
+      {
+       "label": "Paper 1 Listening",
+       "detail": "incl. dictation on reformed 2026 specs"
+      },
+      {
+       "label": "Paper 2 Speaking",
+       "detail": "read-aloud, role-play, photocard, conversation"
+      },
+      {
+       "label": "Paper 3 Reading",
+       "detail": "comprehension + translation to English"
+      },
+      {
+       "label": "Paper 4 Writing",
+       "detail": "photo/short message, 90-word, 150-word (Higher), translation to target language"
+      }
+     ]
+    },
+    {
+     "unit": "Core themes",
+     "elements": [
+      {
+       "label": "People and Lifestyle",
+       "detail": "identity, healthy living, education & work"
+      },
+      {
+       "label": "Popular Culture",
+       "detail": "free-time, customs/festivals, celebrity"
+      },
+      {
+       "label": "Communication & the World Around Us",
+       "detail": "travel/tourism, media/tech, environment & home"
+      }
+     ]
+    },
+    {
+     "unit": "Grammar Mastery",
+     "elements": [
+      {
+       "label": "Present",
+       "detail": ""
+      },
+      {
+       "label": "Past",
+       "detail": ""
+      },
+      {
+       "label": "Near/simple future",
+       "detail": ""
+      },
+      {
+       "label": "Conditional",
+       "detail": ""
+      },
+      {
+       "label": "Pluperfect",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Subjunctive",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Articles",
+       "detail": ""
+      },
+      {
+       "label": "Adjectives",
+       "detail": ""
+      },
+      {
+       "label": "Comparatives/superlatives",
+       "detail": ""
+      },
+      {
+       "label": "Pronouns",
+       "detail": ""
+      },
+      {
+       "label": "Negations",
+       "detail": ""
+      },
+      {
+       "label": "Modals",
+       "detail": ""
+      },
+      {
+       "label": "Connectives",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1FR1",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "sameAs": "AQA"
+  },
+  "Eduqas": {
+   "code": "",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "sameAs": "AQA"
+  }
+ },
+ "Geography": {
+  "AQA": {
+   "code": "8035",
+   "exam": "AQA 8035 = 3 papers x 1h 30m (P1 35%, P2 35%, P3 Applications w/ pre-release & fieldwork 30%). Edexcel A/B = 3 x 1h 30m. OCR A = 1h/1h/1h 30m. OCR B = 1h 15m/1h 15m/1h 30m. Eduqas A/B = 3 x 1h 30m.",
+   "units": [
+    {
+     "unit": "Core Physical Geography",
+     "elements": [
+      {
+       "label": "Natural Hazards",
+       "detail": "tectonics, LIC vs. HIC case studies, 3 Ps, global atmospheric circulation, tropical storms, extreme UK weather, climate change mitigation/adaptation"
+      },
+      {
+       "label": "Living World / Ecosystems",
+       "detail": "UK ecosystem, tropical rainforests, hot deserts OR cold environments"
+      },
+      {
+       "label": "Physical Landscapes",
+       "detail": "Coasts, Rivers, optional Glacial"
+      }
+     ]
+    },
+    {
+     "unit": "Core Human Geography",
+     "elements": [
+      {
+       "label": "Urban Issues & Challenges",
+       "detail": "urbanisation, megacities, LIC/NEE city case study, UK city case study, sustainability"
+      },
+      {
+       "label": "Changing Economic World",
+       "detail": "GNI, HDI, DTM, reducing the gap, LIC/NEE case study, UK post-industrial economy"
+      },
+      {
+       "label": "Resource Management",
+       "detail": "food, water, energy inequalities + 1 deep dive"
+      }
+     ]
+    },
+    {
+     "unit": "Geographical Skills & Fieldwork",
+     "elements": [
+      {
+       "label": "OS maps, GIS, choropleth/isoline/proportional maps, graphs, stats",
+       "detail": ""
+      },
+      {
+       "label": "2 fieldwork enquiries",
+       "detail": "1 physical, 1 human"
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1GB0",
+   "exam": "AQA 8035 = 3 papers x 1h 30m (P1 35%, P2 35%, P3 Applications w/ pre-release & fieldwork 30%). Edexcel A/B = 3 x 1h 30m. OCR A = 1h/1h/1h 30m. OCR B = 1h 15m/1h 15m/1h 30m. Eduqas A/B = 3 x 1h 30m.",
+   "sameAs": "AQA"
+  },
+  "OCR": {
+   "code": "J384",
+   "exam": "AQA 8035 = 3 papers x 1h 30m (P1 35%, P2 35%, P3 Applications w/ pre-release & fieldwork 30%). Edexcel A/B = 3 x 1h 30m. OCR A = 1h/1h/1h 30m. OCR B = 1h 15m/1h 15m/1h 30m. Eduqas A/B = 3 x 1h 30m.",
+   "sameAs": "AQA"
+  },
+  "Eduqas": {
+   "code": "C112QS",
+   "exam": "AQA 8035 = 3 papers x 1h 30m (P1 35%, P2 35%, P3 Applications w/ pre-release & fieldwork 30%). Edexcel A/B = 3 x 1h 30m. OCR A = 1h/1h/1h 30m. OCR B = 1h 15m/1h 15m/1h 30m. Eduqas A/B = 3 x 1h 30m.",
+   "sameAs": "AQA"
+  }
+ },
+ "Geology": {
+  "Eduqas": {
+   "code": "C480QS",
+   "exam": "Component 1: Geological Principles (1h 15m, 80 marks, 50%, on-screen). Component 2: Investigative Geology (1h 30m, 80 marks, 50%, resource booklet/map).",
+   "units": [
+    {
+     "unit": "Minerals & Rocks",
+     "elements": [
+      {
+       "label": "Diagnostic mineral properties",
+       "detail": "Mohs hardness, cleavage, fracture, lustre, streak, acid test for calcite"
+      },
+      {
+       "label": "Igneous",
+       "detail": "intrusive/extrusive, cooling rate vs. crystal size, mafic/silicic, granite, gabbro, basalt, obsidian, dykes/sills/batholiths"
+      },
+      {
+       "label": "Sedimentary",
+       "detail": "weathering, erosion, transport, deposition, lithification, bedding planes, graded bedding, ripple marks, cross-bedding, sandstone/shale/limestone/conglomerate"
+      },
+      {
+       "label": "Metamorphic",
+       "detail": "contact vs. regional, heat/pressure, foliation/cleavage, marble, quartzite, slate, schist, gneiss"
+      }
+     ]
+    },
+    {
+     "unit": "Fossils & Geological Time",
+     "elements": [
+      {
+       "label": "Modes of preservation",
+       "detail": "body fossils, moulds/casts, trace fossils, replacement"
+      },
+      {
+       "label": "Index fossils & biostratigraphy",
+       "detail": ""
+      },
+      {
+       "label": "Relative dating",
+       "detail": "superposition, cross-cutting, included fragments, unconformities, way-up criteria"
+      },
+      {
+       "label": "Absolute radiometric dating",
+       "detail": "half-life"
+      }
+     ]
+    },
+    {
+     "unit": "Plate Tectonics",
+     "elements": [
+      {
+       "label": "Earth's internal structure",
+       "detail": "crust, mantle, outer/inner core, lithosphere/asthenosphere"
+      },
+      {
+       "label": "Constructive/divergent, destructive/convergent, conservative/transform boundaries",
+       "detail": ""
+      },
+      {
+       "label": "Earthquakes (focus, epicentre, P/S/surface waves, magnitude/intensity), volcanoes (shield vs. stratovolcano, hazards, prediction/monitoring)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Structural Geology",
+     "elements": [
+      {
+       "label": "Folds",
+       "detail": "anticlines, synclines, axial plane, limbs"
+      },
+      {
+       "label": "Faults",
+       "detail": "normal, reverse, thrust, strike-slip"
+      },
+      {
+       "label": "Joints",
+       "detail": ""
+      },
+      {
+       "label": "Interpreting geological maps, strike & dip, cross-sections",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Applied & Environmental Geology",
+     "elements": [
+      {
+       "label": "Resources",
+       "detail": "coal, oil/gas traps, metallic ores, aggregates, aquifers/groundwater"
+      },
+      {
+       "label": "Engineering geology",
+       "detail": "dam siting, tunnels, landslips"
+      },
+      {
+       "label": "Waste disposal, contaminated land, climate change in the rock record",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "German": {
+  "AQA": {
+   "code": "8662",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "units": [
+    {
+     "unit": "Exam skills",
+     "elements": [
+      {
+       "label": "Paper 1 Listening",
+       "detail": "incl. dictation on reformed 2026 specs"
+      },
+      {
+       "label": "Paper 2 Speaking",
+       "detail": "read-aloud, role-play, photocard, conversation"
+      },
+      {
+       "label": "Paper 3 Reading",
+       "detail": "comprehension + translation to English"
+      },
+      {
+       "label": "Paper 4 Writing",
+       "detail": "photo/short message, 90-word, 150-word (Higher), translation to target language"
+      }
+     ]
+    },
+    {
+     "unit": "Core themes",
+     "elements": [
+      {
+       "label": "People and Lifestyle",
+       "detail": "identity, healthy living, education & work"
+      },
+      {
+       "label": "Popular Culture",
+       "detail": "free-time, customs/festivals, celebrity"
+      },
+      {
+       "label": "Communication & the World Around Us",
+       "detail": "travel/tourism, media/tech, environment & home"
+      }
+     ]
+    },
+    {
+     "unit": "Grammar Mastery",
+     "elements": [
+      {
+       "label": "Present",
+       "detail": ""
+      },
+      {
+       "label": "Past",
+       "detail": ""
+      },
+      {
+       "label": "Near/simple future",
+       "detail": ""
+      },
+      {
+       "label": "Conditional",
+       "detail": ""
+      },
+      {
+       "label": "Pluperfect",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Subjunctive",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Articles",
+       "detail": ""
+      },
+      {
+       "label": "Adjectives",
+       "detail": ""
+      },
+      {
+       "label": "Comparatives/superlatives",
+       "detail": ""
+      },
+      {
+       "label": "Pronouns",
+       "detail": ""
+      },
+      {
+       "label": "Negations",
+       "detail": ""
+      },
+      {
+       "label": "Modals",
+       "detail": ""
+      },
+      {
+       "label": "Connectives",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1GN1",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "sameAs": "AQA"
+  },
+  "Eduqas": {
+   "code": "",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "sameAs": "AQA"
+  }
+ },
+ "History": {
+  "AQA": {
+   "code": "8145",
+   "exam": "Paper 1 (2h, 84m, 50%), Paper 2 (2h, 84m, 50%). Includes 4 SPaG marks per paper.",
+   "units": [
+    {
+     "unit": "Paper 1 Sec A — Period Study (choose 1)",
+     "elements": [
+      {
+       "label": "America 1840–1895",
+       "detail": ""
+      },
+      {
+       "label": "Germany 1890–1945",
+       "detail": ""
+      },
+      {
+       "label": "Russia 1894–1945",
+       "detail": ""
+      },
+      {
+       "label": "America 1920–1973",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 1 Sec B — Wider World Depth Study (choose 1)",
+     "elements": [
+      {
+       "label": "WWI 1894–1918",
+       "detail": ""
+      },
+      {
+       "label": "Inter-war years 1918–1939",
+       "detail": ""
+      },
+      {
+       "label": "East and West 1945–1972",
+       "detail": ""
+      },
+      {
+       "label": "Asia 1950–1975",
+       "detail": ""
+      },
+      {
+       "label": "Gulf and Afghanistan 1990–2009",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 2 Sec A — Thematic Study (choose 1)",
+     "elements": [
+      {
+       "label": "Health and the people c1000–present",
+       "detail": ""
+      },
+      {
+       "label": "Power and the people c1170–present",
+       "detail": ""
+      },
+      {
+       "label": "Migration, empires and the people c790–present",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 2 Sec B — British Depth Study + Historic Environment (choose 1)",
+     "elements": [
+      {
+       "label": "Norman England c1066–c1100",
+       "detail": ""
+      },
+      {
+       "label": "Edward I 1272–1307",
+       "detail": ""
+      },
+      {
+       "label": "Elizabethan England c1568–1603",
+       "detail": ""
+      },
+      {
+       "label": "Restoration England 1660–1685",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1HI0",
+   "exam": "Paper 1 (1h 20m, 52m, 30%), Paper 2 (1h 50m, 64m, 40%), Paper 3 (1h 30m, 52m, 30%).",
+   "units": [
+    {
+     "unit": "Paper 1 — Thematic + Historic Environment (choose 1)",
+     "elements": [
+      {
+       "label": "Medicine c1250–present",
+       "detail": "+ Western Front 1914–18"
+      },
+      {
+       "label": "Crime & punishment c1000–present",
+       "detail": "+ Whitechapel c1870–c1900"
+      },
+      {
+       "label": "Warfare c1250–present",
+       "detail": "+ London WWII"
+      },
+      {
+       "label": "Migrants c800–present",
+       "detail": "+ Notting Hill c1948–c1970"
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 2 Booklet P — Period Study (choose 1)",
+     "elements": [
+      {
+       "label": "Spain & New World c1490–c1555",
+       "detail": ""
+      },
+      {
+       "label": "British America 1713–83",
+       "detail": ""
+      },
+      {
+       "label": "American West c1835–c1895",
+       "detail": ""
+      },
+      {
+       "label": "Cold War 1941–91",
+       "detail": ""
+      },
+      {
+       "label": "Middle East 1945–95",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 2 Booklet B — British Depth Study (choose 1)",
+     "elements": [
+      {
+       "label": "Anglo-Saxon & Norman England c1060–88",
+       "detail": ""
+      },
+      {
+       "label": "Richard I & John 1189–1216",
+       "detail": ""
+      },
+      {
+       "label": "Henry VIII 1509–40",
+       "detail": ""
+      },
+      {
+       "label": "Early Elizabethan England 1558–88",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Paper 3 — Modern Depth Study (choose 1)",
+     "elements": [
+      {
+       "label": "Russia 1917–41",
+       "detail": ""
+      },
+      {
+       "label": "Weimar & Nazi Germany 1918–39",
+       "detail": ""
+      },
+      {
+       "label": "Mao's China 1945–76",
+       "detail": ""
+      },
+      {
+       "label": "USA 1954–75",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    }
+   ]
+  },
+  "OCR": {
+   "code": "History B: SHP J411",
+   "exam": "Component 01 British History (1h 45m, 80m, 40%), Component 02 History Around Us (1h, 50m, 20%), Component 03 World History (1h 45m, 80m, 40%).",
+   "units": [
+    {
+     "unit": "Component 01 — Thematic (choose 1)",
+     "elements": [
+      {
+       "label": "People's Health c.1250–present",
+       "detail": ""
+      },
+      {
+       "label": "Crime & Punishment c.1250–present",
+       "detail": ""
+      },
+      {
+       "label": "Migrants to Britain c.1250–present",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 01 — British Depth (choose 1)",
+     "elements": [
+      {
+       "label": "Norman Conquest 1065–1087",
+       "detail": ""
+      },
+      {
+       "label": "Elizabethans 1580–1603",
+       "detail": ""
+      },
+      {
+       "label": "Britain in Peace and War 1900–1918",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 02 — History Around Us",
+     "elements": [
+      {
+       "label": "Local/site study chosen by the school",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Component 03 — Period Study (choose 1)",
+     "elements": [
+      {
+       "label": "Viking Expansion c.750–c.1050",
+       "detail": ""
+      },
+      {
+       "label": "Mughal Empire 1526–1707",
+       "detail": ""
+      },
+      {
+       "label": "Making of America 1789–1900",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 03 — World Depth (choose 1)",
+     "elements": [
+      {
+       "label": "Aztecs & Spanish Conquest 1519–1535",
+       "detail": ""
+      },
+      {
+       "label": "Living under Nazi Rule 1933–1945",
+       "detail": ""
+      },
+      {
+       "label": "First Crusade c.1070–1100",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    }
+   ]
+  },
+  "Eduqas": {
+   "code": "C100QS",
+   "exam": "Component 1 Studies in Depth (2h, 100m, 50%), Component 2 Studies in Breadth (2h, 100m, 50%).",
+   "units": [
+    {
+     "unit": "Component 1 — British Study in Depth (choose 1)",
+     "elements": [
+      {
+       "label": "The Elizabethan Age 1558–1603",
+       "detail": ""
+      },
+      {
+       "label": "Wales and England 1500–1660",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 1 — Non-British Study in Depth (choose 1)",
+     "elements": [
+      {
+       "label": "Germany in Transition 1919–1939",
+       "detail": ""
+      },
+      {
+       "label": "The USA: A Nation of Contrasts 1910–1929",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 2 — Period Study (choose 1)",
+     "elements": [
+      {
+       "label": "USA 1929–2000",
+       "detail": ""
+      },
+      {
+       "label": "Germany 1919–1991",
+       "detail": ""
+      },
+      {
+       "label": "USSR 1924–1991",
+       "detail": ""
+      },
+      {
+       "label": "UK 1919–1990",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 2 — Thematic Study + Historic Site (choose 1)",
+     "elements": [
+      {
+       "label": "Crime & Punishment c.500–present",
+       "detail": ""
+      },
+      {
+       "label": "Health & Medicine c.500–present",
+       "detail": ""
+      },
+      {
+       "label": "Warfare c.1250–present",
+       "detail": ""
+      },
+      {
+       "label": "Entertainment & Leisure c.500–present",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    }
+   ]
+  }
+ },
+ "Italian": {
+  "AQA": {
+   "code": "8633",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "units": [
+    {
+     "unit": "Exam skills",
+     "elements": [
+      {
+       "label": "Paper 1 Listening",
+       "detail": "incl. dictation on reformed 2026 specs"
+      },
+      {
+       "label": "Paper 2 Speaking",
+       "detail": "read-aloud, role-play, photocard, conversation"
+      },
+      {
+       "label": "Paper 3 Reading",
+       "detail": "comprehension + translation to English"
+      },
+      {
+       "label": "Paper 4 Writing",
+       "detail": "photo/short message, 90-word, 150-word (Higher), translation to target language"
+      }
+     ]
+    },
+    {
+     "unit": "Core themes",
+     "elements": [
+      {
+       "label": "People and Lifestyle",
+       "detail": "identity, healthy living, education & work"
+      },
+      {
+       "label": "Popular Culture",
+       "detail": "free-time, customs/festivals, celebrity"
+      },
+      {
+       "label": "Communication & the World Around Us",
+       "detail": "travel/tourism, media/tech, environment & home"
+      }
+     ]
+    },
+    {
+     "unit": "Grammar Mastery",
+     "elements": [
+      {
+       "label": "Present",
+       "detail": ""
+      },
+      {
+       "label": "Past",
+       "detail": ""
+      },
+      {
+       "label": "Near/simple future",
+       "detail": ""
+      },
+      {
+       "label": "Conditional",
+       "detail": ""
+      },
+      {
+       "label": "Pluperfect",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Subjunctive",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Articles",
+       "detail": ""
+      },
+      {
+       "label": "Adjectives",
+       "detail": ""
+      },
+      {
+       "label": "Comparatives/superlatives",
+       "detail": ""
+      },
+      {
+       "label": "Pronouns",
+       "detail": ""
+      },
+      {
+       "label": "Negations",
+       "detail": ""
+      },
+      {
+       "label": "Modals",
+       "detail": ""
+      },
+      {
+       "label": "Connectives",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1IN0",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "sameAs": "AQA"
+  }
+ },
+ "Latin": {
+  "OCR": {
+   "code": "J282",
+   "exam": "50% Language, 25% Prose Literature, 25% Verse Literature (or Literature & Culture).",
+   "units": [
+    {
+     "unit": "Language (50%)",
+     "elements": [
+      {
+       "label": "Unseen translation & comprehension using DVL",
+       "detail": ""
+      },
+      {
+       "label": "Declensions 1–5",
+       "detail": ""
+      },
+      {
+       "label": "Conjugations 1–4",
+       "detail": ""
+      },
+      {
+       "label": "Tenses",
+       "detail": ""
+      },
+      {
+       "label": "Participles",
+       "detail": ""
+      },
+      {
+       "label": "Indirect statement",
+       "detail": ""
+      },
+      {
+       "label": "Subjunctive",
+       "detail": ""
+      },
+      {
+       "label": "Gerundives",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Literature (25% prose, 25% verse)",
+     "elements": [
+      {
+       "label": "Prose Literature",
+       "detail": "set texts e.g. Tacitus, Pliny, Caesar"
+      },
+      {
+       "label": "Verse Literature (set texts e.g. Virgil, Ovid, Catullus) or Literature & Culture",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Eduqas": {
+   "code": "C990QS",
+   "exam": "50% Language, 25% Prose Literature, 25% Verse Literature (or Literature & Culture).",
+   "sameAs": "OCR"
+  }
+ },
+ "Mathematics": {
+  "AQA": {
+   "code": "8300",
+   "exam": "3 papers x 1h 30m (80 marks each = 240 total, 33.3% each). Paper 1 Non-Calculator; Papers 2 & 3 Calculator. Tiers: Foundation (1–5) & Higher (4–9, adds [H]). Formula sheets provided in exams (2025–2027).",
+   "units": [
+    {
+     "unit": "Number",
+     "elements": [
+      {
+       "label": "Ordering",
+       "detail": ""
+      },
+      {
+       "label": "Four operations",
+       "detail": ""
+      },
+      {
+       "label": "BIDMAS",
+       "detail": ""
+      },
+      {
+       "label": "Primes/HCF/LCM",
+       "detail": ""
+      },
+      {
+       "label": "Systematic listing",
+       "detail": ""
+      },
+      {
+       "label": "FDP",
+       "detail": ""
+      },
+      {
+       "label": "% change",
+       "detail": ""
+      },
+      {
+       "label": "Reverse %",
+       "detail": ""
+      },
+      {
+       "label": "Simple/compound interest",
+       "detail": ""
+      },
+      {
+       "label": "Growth/decay",
+       "detail": ""
+      },
+      {
+       "label": "Powers/roots",
+       "detail": ""
+      },
+      {
+       "label": "Index laws",
+       "detail": ""
+      },
+      {
+       "label": "Standard form",
+       "detail": ""
+      },
+      {
+       "label": "Rounding",
+       "detail": "d.p./s.f."
+      },
+      {
+       "label": "Estimation",
+       "detail": ""
+      },
+      {
+       "label": "Bounds",
+       "detail": ""
+      },
+      {
+       "label": "Product rule",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Recurring decimals",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Negative/fractional indices",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Surds",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Bounds calculations",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Algebra",
+     "elements": [
+      {
+       "label": "Simplifying",
+       "detail": ""
+      },
+      {
+       "label": "Expanding single/double brackets",
+       "detail": ""
+      },
+      {
+       "label": "Factorising",
+       "detail": ""
+      },
+      {
+       "label": "Linear equations",
+       "detail": ""
+      },
+      {
+       "label": "Rearranging",
+       "detail": ""
+      },
+      {
+       "label": "Linear simultaneous equations",
+       "detail": ""
+      },
+      {
+       "label": "Inequalities",
+       "detail": ""
+      },
+      {
+       "label": "Function machines",
+       "detail": ""
+      },
+      {
+       "label": "Linear/Fibonacci/geometric sequences",
+       "detail": ""
+      },
+      {
+       "label": "Coordinates",
+       "detail": ""
+      },
+      {
+       "label": "y = mx + c",
+       "detail": ""
+      },
+      {
+       "label": "Parallel lines — Algebra",
+       "detail": ""
+      },
+      {
+       "label": "Quadratic/cubic/reciprocal graphs",
+       "detail": ""
+      },
+      {
+       "label": "Distance/velocity-time graphs",
+       "detail": ""
+      },
+      {
+       "label": "Triple brackets",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Harder quadratics",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Diff of two squares",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Algebraic fractions",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Subject twice",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Quadratic formula/completing square",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Linear-quadratic simultaneous",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Quadratic inequalities",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Functions",
+       "detail": "f^-1, fg",
+       "higher": true
+      },
+      {
+       "label": "Proof",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Quadratic nth term",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Perpendicular lines",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Exponential/trig graphs",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Circle equation (x^2 + y^2 = r^2) & tangent",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Gradient/area under curves",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Iteration",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Ratio, Proportion & Rates",
+     "elements": [
+      {
+       "label": "Simplifying/sharing/combining ratios",
+       "detail": ""
+      },
+      {
+       "label": "Direct/inverse proportion",
+       "detail": ""
+      },
+      {
+       "label": "Speed",
+       "detail": ""
+      },
+      {
+       "label": "Density",
+       "detail": ""
+      },
+      {
+       "label": "Pressure",
+       "detail": ""
+      },
+      {
+       "label": "Metric conversions",
+       "detail": ""
+      },
+      {
+       "label": "Algebraic proportion",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Geometry & Measures",
+     "elements": [
+      {
+       "label": "Angles",
+       "detail": ""
+      },
+      {
+       "label": "Polygons",
+       "detail": ""
+      },
+      {
+       "label": "Parallel lines — Geometry & Measures",
+       "detail": ""
+      },
+      {
+       "label": "Bearings",
+       "detail": ""
+      },
+      {
+       "label": "Area/perimeter/volume",
+       "detail": "circles, sectors, prisms, cylinders, spheres, pyramids, cones"
+      },
+      {
+       "label": "Transformations",
+       "detail": ""
+      },
+      {
+       "label": "Constructions & loci",
+       "detail": ""
+      },
+      {
+       "label": "Congruence (SSS, SAS, ASA, RHS) & similarity",
+       "detail": ""
+      },
+      {
+       "label": "Pythagoras",
+       "detail": ""
+      },
+      {
+       "label": "SOHCAHTOA",
+       "detail": ""
+      },
+      {
+       "label": "Exact trig values",
+       "detail": ""
+      },
+      {
+       "label": "Column vectors",
+       "detail": ""
+      },
+      {
+       "label": "Frustums",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Negative/fractional enlargements",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "k^2/k^3 similarity",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Sine/Cosine Rules",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "1/2 ab sin C",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "3D trig",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Circle Theorems",
+       "detail": "all 7",
+       "higher": true
+      },
+      {
+       "label": "Vector proofs",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Probability",
+     "elements": [
+      {
+       "label": "Scale",
+       "detail": ""
+      },
+      {
+       "label": "Listing",
+       "detail": ""
+      },
+      {
+       "label": "Relative frequency",
+       "detail": ""
+      },
+      {
+       "label": "Expected outcomes",
+       "detail": ""
+      },
+      {
+       "label": "Sample spaces",
+       "detail": ""
+      },
+      {
+       "label": "Two-way tables",
+       "detail": ""
+      },
+      {
+       "label": "Frequency trees",
+       "detail": ""
+      },
+      {
+       "label": "Venn & tree diagrams",
+       "detail": ""
+      },
+      {
+       "label": "Conditional probability",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Statistics",
+     "elements": [
+      {
+       "label": "Sampling/bias",
+       "detail": ""
+      },
+      {
+       "label": "Discrete/continuous",
+       "detail": ""
+      },
+      {
+       "label": "Pictograms",
+       "detail": ""
+      },
+      {
+       "label": "Bar/pie",
+       "detail": ""
+      },
+      {
+       "label": "Stem-and-leaf",
+       "detail": ""
+      },
+      {
+       "label": "Time-series",
+       "detail": ""
+      },
+      {
+       "label": "Scatter graphs",
+       "detail": ""
+      },
+      {
+       "label": "Mean/median/mode/range",
+       "detail": "lists & grouped"
+      },
+      {
+       "label": "Cumulative frequency",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Box plots",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Histograms",
+       "detail": "frequency density",
+       "higher": true
+      },
+      {
+       "label": "IQR & quartiles",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1MA1",
+   "exam": "3 papers x 1h 30m (80 marks each = 240 total, 33.3% each). Paper 1 Non-Calculator; Papers 2 & 3 Calculator. Formula sheets provided (2025–2027).",
+   "sameAs": "AQA"
+  },
+  "OCR": {
+   "code": "J560",
+   "exam": "3 papers x 1h 30m (100 marks each = 300 total, 33.3% each). Note OCR puts Non-Calculator SECOND: Foundation (P1 Calc, P2 Non-Calc, P3 Calc) & Higher (P4 Calc, P5 Non-Calc, P6 Calc). Formula sheets provided (2025–2027).",
+   "sameAs": "AQA"
+  },
+  "Eduqas": {
+   "code": "C300U",
+   "exam": "2 papers x 2h 15m (120 marks each = 240 total, 50% each). Paper 1 Non-Calculator; Paper 2 Calculator. Formula sheets provided (2025–2027).",
+   "sameAs": "AQA"
+  }
+ },
+ "Media Studies": {
+  "AQA": {
+   "code": "8572",
+   "exam": "Paper 1 (1h 30m, 35%): CSPs (Language/Representation + Industries/Audiences). Paper 2 (1h 30m, 35%): Deeper CSP analysis. NEA (30%).",
+   "units": [
+    {
+     "unit": "Core Theoretical Framework",
+     "elements": [
+      {
+       "label": "Media Language",
+       "detail": "semiotics: signifier/signified, denotation/connotation, cinematography, sound, editing, mise-en-scène, layout, genre, narrative"
+      },
+      {
+       "label": "Representation",
+       "detail": "construction, stereotypes vs. countertypes, gender/age/ethnicity/place, contexts"
+      },
+      {
+       "label": "Industries",
+       "detail": "mainstream vs. indie, conglomerates, PSB vs. commercial, funding, distribution, regulation: BBFC, Ofcom, PEGI, ASA"
+      },
+      {
+       "label": "Audiences",
+       "detail": "demographics/psychographics, active/passive, targeting, convergence, participatory culture"
+      }
+     ]
+    },
+    {
+     "unit": "Named Theorists",
+     "elements": [
+      {
+       "label": "Barthes",
+       "detail": "semiotics"
+      },
+      {
+       "label": "Todorov",
+       "detail": "narrative"
+      },
+      {
+       "label": "Propp",
+       "detail": "characters"
+      },
+      {
+       "label": "Mulvey",
+       "detail": "male gaze"
+      },
+      {
+       "label": "Hall",
+       "detail": "representation/reception"
+      },
+      {
+       "label": "Gerbner",
+       "detail": "cultivation theory"
+      },
+      {
+       "label": "Bandura",
+       "detail": "social learning/media effects"
+      },
+      {
+       "label": "Blumler & Katz",
+       "detail": "Uses & Gratifications"
+      }
+     ]
+    },
+    {
+     "unit": "9 Media Forms via Close Study Products (CSPs)",
+     "elements": [
+      {
+       "label": "Television",
+       "detail": "1 episode/extract"
+      },
+      {
+       "label": "Film",
+       "detail": "industry/marketing only"
+      },
+      {
+       "label": "Radio",
+       "detail": "1 programme"
+      },
+      {
+       "label": "Newspapers",
+       "detail": "2 contrasting"
+      },
+      {
+       "label": "Magazines",
+       "detail": "2 contrasting"
+      },
+      {
+       "label": "Advertising & Marketing",
+       "detail": "print + TV/digital"
+      },
+      {
+       "label": "Online, Social & Participatory Media",
+       "detail": ""
+      },
+      {
+       "label": "Video Games",
+       "detail": "industry/audience"
+      },
+      {
+       "label": "Music Video",
+       "detail": "2 set videos"
+      }
+     ]
+    },
+    {
+     "unit": "Exam Focus",
+     "elements": [
+      {
+       "label": "Comparing two CSPs in extended essays and integrating social, cultural, historical, and political contexts",
+       "detail": ""
+      },
+      {
+       "label": "NEA: Practical media production & statement of aims",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1MS0",
+   "exam": "Component 1 (1h 30m, 40%): Exploring the Media. Component 2 (1h 30m, 30%): TV & Music. Component 3 (30%): Creating Media NEA.",
+   "units": [
+    {
+     "unit": "Core Theoretical Framework",
+     "elements": [
+      {
+       "label": "Media Language",
+       "detail": "camerawork, lighting, sound, editing, mise-en-scène, layout, genre, narrative, semiotics"
+      },
+      {
+       "label": "Representation",
+       "detail": "re-presentation, stereotypes/countertypes, ideology, contexts"
+      },
+      {
+       "label": "Industries",
+       "detail": "ownership, conglomerates, vertical/horizontal integration, PSB vs. commercial, regulation: BBFC, Ofcom, IPSO, PEGI, ASA, convergence"
+      },
+      {
+       "label": "Audiences",
+       "detail": "demographics/psychographics, mass vs. niche, active vs. passive, participatory culture"
+      }
+     ]
+    },
+    {
+     "unit": "Named Theorists",
+     "elements": [
+      {
+       "label": "Todorov",
+       "detail": "narrative"
+      },
+      {
+       "label": "Propp",
+       "detail": "characters"
+      },
+      {
+       "label": "Barthes",
+       "detail": "semiotics/codes"
+      },
+      {
+       "label": "Lévi-Strauss",
+       "detail": "binary oppositions"
+      },
+      {
+       "label": "Mulvey",
+       "detail": "male gaze"
+      },
+      {
+       "label": "Hall",
+       "detail": "representation/reception"
+      },
+      {
+       "label": "Blumler & Katz",
+       "detail": "Uses & Gratifications"
+      }
+     ]
+    },
+    {
+     "unit": "Component 1 Sec A (Print)",
+     "elements": [
+      {
+       "label": "Magazines",
+       "detail": ""
+      },
+      {
+       "label": "Film posters",
+       "detail": ""
+      },
+      {
+       "label": "Newspapers — Component 1 Sec A",
+       "detail": ""
+      },
+      {
+       "label": "Adverts",
+       "detail": "historical vs. contemporary comparison"
+      }
+     ]
+    },
+    {
+     "unit": "Component 1 Sec B (Industries & Audiences)",
+     "elements": [
+      {
+       "label": "Film",
+       "detail": "marketing/industry"
+      },
+      {
+       "label": "Newspapers — Component 1 Sec B",
+       "detail": "industry/audience"
+      },
+      {
+       "label": "Radio",
+       "detail": ""
+      },
+      {
+       "label": "Video games",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Component 2 Sec A (TV)",
+     "elements": [
+      {
+       "label": "One set TV programme across all 4 framework areas",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Component 2 Sec B (Music)",
+     "elements": [
+      {
+       "label": "Two set music videos + associated online/social media marketing and artist websites",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Component 3 NEA",
+     "elements": [
+      {
+       "label": "Practical production",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "OCR": {
+   "code": "J200",
+   "exam": "Component 01 (1h 45m, 35%): Television & Promoting Media. Component 02 (1h 15m, 35%): Music & News. Component 03/04 (30%): Creating Media NEA.",
+   "units": [
+    {
+     "unit": "Core Theoretical Framework",
+     "elements": [
+      {
+       "label": "Media Language",
+       "detail": "visual, audio, technical, symbolic codes, genre, narrative, semiotics, intertextuality"
+      },
+      {
+       "label": "Representation",
+       "detail": "mediation, selection, construction, stereotypes/counter-stereotypes, ideology, historical vs. contemporary shifts"
+      },
+      {
+       "label": "Industries",
+       "detail": "ownership, regulation: Ofcom, IPSO, BBFC, ASA, funding, production/distribution/exhibition, synergy, convergence"
+      },
+      {
+       "label": "Audiences",
+       "detail": "demographics/psychographics, mass vs. niche, active vs. passive, fandom/participatory culture"
+      }
+     ]
+    },
+    {
+     "unit": "Component 01 Sec A (TV)",
+     "elements": [
+      {
+       "label": "One contemporary and one historic TV drama episode",
+       "detail": "e.g., Cuffs & The Avengers"
+      }
+     ]
+    },
+    {
+     "unit": "Component 01 Sec B (Promoting Media)",
+     "elements": [
+      {
+       "label": "Film promotion campaign",
+       "detail": "e.g., The Lego Movie — poster, trailer, print/social ads, tie-in game"
+      }
+     ]
+    },
+    {
+     "unit": "Component 02 Sec A (Music)",
+     "elements": [
+      {
+       "label": "Radio",
+       "detail": "e.g., BBC Radio 1 Live Lounge"
+      },
+      {
+       "label": "2 contemporary music videos",
+       "detail": ""
+      },
+      {
+       "label": "1 music magazine",
+       "detail": "e.g., Mojo"
+      }
+     ]
+    },
+    {
+     "unit": "Component 02 Sec B (News)",
+     "elements": [
+      {
+       "label": "One UK newspaper",
+       "detail": "e.g., The Observer — print front page/article + online/social presence + historical 1960s front page"
+      }
+     ]
+    },
+    {
+     "unit": "NEA",
+     "elements": [
+      {
+       "label": "Creating Media practical production",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Eduqas": {
+   "code": "C680QS",
+   "exam": "Component 1 (1h 30m, 40%): Exploring the Media. Component 2 (1h 30m, 30%): TV & Music. Component 3 (30%): NEA practical production.",
+   "units": [
+    {
+     "unit": "Core Theoretical Framework",
+     "elements": [
+      {
+       "label": "Media Language",
+       "detail": "denotation/connotation, camera, editing, diegetic/non-diegetic sound, mise-en-scène, typography, layout, genre/hybridity, intertextuality, narrative"
+      },
+      {
+       "label": "Representation",
+       "detail": "stereotypes, countertypes, archetypes, gender/ethnicity/age, mediation, ideology, contexts"
+      },
+      {
+       "label": "Industries",
+       "detail": "ownership, conglomerates, vertical/horizontal integration, PSB vs. commercial, funding, regulation: BBFC, Ofcom, IPSO, digital tech"
+      },
+      {
+       "label": "Audiences",
+       "detail": "demographics/psychographics, active/passive, preferred/negotiated/oppositional readings, uses & gratifications"
+      }
+     ]
+    },
+    {
+     "unit": "Named Theorists",
+     "elements": [
+      {
+       "label": "Propp",
+       "detail": "character types"
+      },
+      {
+       "label": "Todorov",
+       "detail": "narrative"
+      },
+      {
+       "label": "Barthes",
+       "detail": "enigma/action codes, semiotics"
+      },
+      {
+       "label": "Mulvey",
+       "detail": "male gaze"
+      },
+      {
+       "label": "Hall",
+       "detail": "reception theory"
+      },
+      {
+       "label": "Blumler & Katz",
+       "detail": "Uses & Gratifications"
+      }
+     ]
+    },
+    {
+     "unit": "Component 1 Sec A (Print)",
+     "elements": [
+      {
+       "label": "Vogue (July 2021) & GQ (Aug 2019)",
+       "detail": ""
+      },
+      {
+       "label": "The Man with the Golden Gun (1974) & No Time to Die (2021) posters",
+       "detail": ""
+      },
+      {
+       "label": "Quality Street (1956) & NHS 111 – Help Us Help You (2023)",
+       "detail": ""
+      },
+      {
+       "label": "The Guardian & The Sun set front pages",
+       "detail": "2027/2028 editions"
+      }
+     ]
+    },
+    {
+     "unit": "Component 1 Sec B (Industries & Audiences)",
+     "elements": [
+      {
+       "label": "The Sun + thesun.co.uk",
+       "detail": ""
+      },
+      {
+       "label": "No Time to Die + 007.com",
+       "detail": ""
+      },
+      {
+       "label": "Desert Island Discs",
+       "detail": ""
+      },
+      {
+       "label": "Fortnite + official website",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Component 2 Sec A (TV — choose 1 pairing)",
+     "elements": [
+      {
+       "label": "Crime Drama",
+       "detail": "Trigger Point S2E1 + The Sweeney extract"
+      },
+      {
+       "label": "Sitcom",
+       "detail": "Man Like Mobeen / Modern Family + Friends Pilot extract"
+      }
+     ],
+     "choose": true
+    },
+    {
+     "unit": "Component 2 Sec B (Music & Online)",
+     "elements": [
+      {
+       "label": "Set contemporary & historical music videos + artist websites/social media profiles",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Component 3 NEA",
+     "elements": [
+      {
+       "label": "Practical production brief",
+       "detail": ""
+      },
+      {
+       "label": "Planning",
+       "detail": ""
+      },
+      {
+       "label": "Construction",
+       "detail": ""
+      },
+      {
+       "label": "Evaluation",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Modern Foreign Languages (MFL)": {
+  "AQA": {
+   "code": "8652",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "units": [
+    {
+     "unit": "Exam skills",
+     "elements": [
+      {
+       "label": "Paper 1 Listening",
+       "detail": "incl. dictation on reformed 2026 specs"
+      },
+      {
+       "label": "Paper 2 Speaking",
+       "detail": "read-aloud, role-play, photocard, conversation"
+      },
+      {
+       "label": "Paper 3 Reading",
+       "detail": "comprehension + translation to English"
+      },
+      {
+       "label": "Paper 4 Writing",
+       "detail": "photo/short message, 90-word, 150-word (Higher), translation to target language"
+      }
+     ]
+    },
+    {
+     "unit": "Core themes",
+     "elements": [
+      {
+       "label": "People and Lifestyle",
+       "detail": "identity, healthy living, education & work"
+      },
+      {
+       "label": "Popular Culture",
+       "detail": "free-time, customs/festivals, celebrity"
+      },
+      {
+       "label": "Communication & the World Around Us",
+       "detail": "travel/tourism, media/tech, environment & home"
+      }
+     ]
+    },
+    {
+     "unit": "Grammar Mastery",
+     "elements": [
+      {
+       "label": "Present",
+       "detail": ""
+      },
+      {
+       "label": "Past",
+       "detail": ""
+      },
+      {
+       "label": "Near/simple future",
+       "detail": ""
+      },
+      {
+       "label": "Conditional",
+       "detail": ""
+      },
+      {
+       "label": "Pluperfect",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Subjunctive",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Articles",
+       "detail": ""
+      },
+      {
+       "label": "Adjectives",
+       "detail": ""
+      },
+      {
+       "label": "Comparatives/superlatives",
+       "detail": ""
+      },
+      {
+       "label": "Pronouns",
+       "detail": ""
+      },
+      {
+       "label": "Negations",
+       "detail": ""
+      },
+      {
+       "label": "Modals",
+       "detail": ""
+      },
+      {
+       "label": "Connectives",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1FR1",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "sameAs": "AQA"
+  },
+  "Eduqas": {
+   "code": "",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "sameAs": "AQA"
+  }
+ },
+ "Music": {
+  "AQA": {
+   "code": "8271",
+   "exam": "All 4 boards = 30% Performing NEA (solo + ensemble, ~4 mins) + 30% Composing NEA (free + brief, ~3 mins) + 40% Appraising Written Listening Exam (1h 15m–1h 45m).",
+   "units": [
+    {
+     "unit": "Areas of study",
+     "elements": [
+      {
+       "label": "Western Classical 1650–1910",
+       "detail": ""
+      },
+      {
+       "label": "Popular",
+       "detail": ""
+      },
+      {
+       "label": "Traditional",
+       "detail": ""
+      },
+      {
+       "label": "Western Classical since 1910",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Core Theory",
+     "elements": [
+      {
+       "label": "DR P SMITH (dynamics, rhythm, pitch, structure, melody, instrumentation, texture, harmony)",
+       "detail": ""
+      },
+      {
+       "label": "Tonality",
+       "detail": ""
+      },
+      {
+       "label": "Cadences",
+       "detail": ""
+      },
+      {
+       "label": "Time/key signatures",
+       "detail": ""
+      },
+      {
+       "label": "Musical devices",
+       "detail": ""
+      },
+      {
+       "label": "Treble/bass clef",
+       "detail": ""
+      },
+      {
+       "label": "Dictation",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1MU0",
+   "exam": "All 4 boards = 30% Performing NEA (solo + ensemble, ~4 mins) + 30% Composing NEA (free + brief, ~3 mins) + 40% Appraising Written Listening Exam (1h 15m–1h 45m).",
+   "units": [
+    {
+     "unit": "Areas of study",
+     "elements": [
+      {
+       "label": "Instrumental 1700–1820",
+       "detail": ""
+      },
+      {
+       "label": "Vocal",
+       "detail": ""
+      },
+      {
+       "label": "Stage & Screen",
+       "detail": ""
+      },
+      {
+       "label": "Fusions",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Core Theory",
+     "elements": [
+      {
+       "label": "DR P SMITH (dynamics, rhythm, pitch, structure, melody, instrumentation, texture, harmony)",
+       "detail": ""
+      },
+      {
+       "label": "Tonality",
+       "detail": ""
+      },
+      {
+       "label": "Cadences",
+       "detail": ""
+      },
+      {
+       "label": "Time/key signatures",
+       "detail": ""
+      },
+      {
+       "label": "Musical devices",
+       "detail": ""
+      },
+      {
+       "label": "Treble/bass clef",
+       "detail": ""
+      },
+      {
+       "label": "Dictation",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "OCR": {
+   "code": "J536",
+   "exam": "All 4 boards = 30% Performing NEA (solo + ensemble, ~4 mins) + 30% Composing NEA (free + brief, ~3 mins) + 40% Appraising Written Listening Exam (1h 15m–1h 45m).",
+   "units": [
+    {
+     "unit": "Areas of study",
+     "elements": [
+      {
+       "label": "My Music",
+       "detail": ""
+      },
+      {
+       "label": "Concerto Through Time",
+       "detail": ""
+      },
+      {
+       "label": "Rhythms of the World",
+       "detail": ""
+      },
+      {
+       "label": "Film Music",
+       "detail": ""
+      },
+      {
+       "label": "Conventions of Pop",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Core Theory",
+     "elements": [
+      {
+       "label": "DR P SMITH (dynamics, rhythm, pitch, structure, melody, instrumentation, texture, harmony)",
+       "detail": ""
+      },
+      {
+       "label": "Tonality",
+       "detail": ""
+      },
+      {
+       "label": "Cadences",
+       "detail": ""
+      },
+      {
+       "label": "Time/key signatures",
+       "detail": ""
+      },
+      {
+       "label": "Musical devices",
+       "detail": ""
+      },
+      {
+       "label": "Treble/bass clef",
+       "detail": ""
+      },
+      {
+       "label": "Dictation",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Eduqas": {
+   "code": "C660QS",
+   "exam": "All 4 boards = 30% Performing NEA (solo + ensemble, ~4 mins) + 30% Composing NEA (free + brief, ~3 mins) + 40% Appraising Written Listening Exam (1h 15m–1h 45m).",
+   "units": [
+    {
+     "unit": "Areas of study",
+     "elements": [
+      {
+       "label": "Musical Forms & Devices",
+       "detail": ""
+      },
+      {
+       "label": "Music for Ensemble",
+       "detail": ""
+      },
+      {
+       "label": "Film Music",
+       "detail": ""
+      },
+      {
+       "label": "Popular Music",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Core Theory",
+     "elements": [
+      {
+       "label": "DR P SMITH (dynamics, rhythm, pitch, structure, melody, instrumentation, texture, harmony)",
+       "detail": ""
+      },
+      {
+       "label": "Tonality",
+       "detail": ""
+      },
+      {
+       "label": "Cadences",
+       "detail": ""
+      },
+      {
+       "label": "Time/key signatures",
+       "detail": ""
+      },
+      {
+       "label": "Musical devices",
+       "detail": ""
+      },
+      {
+       "label": "Treble/bass clef",
+       "detail": ""
+      },
+      {
+       "label": "Dictation",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Physical Education (Full Course)": {
+  "AQA": {
+   "code": "8582",
+   "exam": "Paper 1 (1h 15m, 78m, 30%), Paper 2 (1h 15m, 78m, 30%), NEA (100m, 40%: 3 practical sports + written analysis & evaluation).",
+   "units": [
+    {
+     "unit": "Paper 1 — Applied Anatomy & Physiology",
+     "elements": [
+      {
+       "label": "Skeletal system, synovial joints, joint movements",
+       "detail": ""
+      },
+      {
+       "label": "Muscular system, antagonistic pairs, isotonic/isometric",
+       "detail": ""
+      },
+      {
+       "label": "Respiratory system, gaseous exchange, lung volumes",
+       "detail": ""
+      },
+      {
+       "label": "Cardiovascular system, cardiac cycle, cardiac output",
+       "detail": ""
+      },
+      {
+       "label": "Aerobic/anaerobic, EPOC",
+       "detail": ""
+      },
+      {
+       "label": "Short/long-term effects of exercise",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 1 — Movement Analysis",
+     "elements": [
+      {
+       "label": "1st/2nd/3rd-class levers",
+       "detail": "mechanical advantage"
+      },
+      {
+       "label": "Planes (frontal, transverse, sagittal) & axes (sagittal, longitudinal, transverse)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 1 — Physical Training",
+     "elements": [
+      {
+       "label": "Health vs. fitness",
+       "detail": ""
+      },
+      {
+       "label": "Components & tests",
+       "detail": ""
+      },
+      {
+       "label": "SPORT/FITT",
+       "detail": ""
+      },
+      {
+       "label": "Training methods",
+       "detail": "circuit, continuous, fartlek, interval/HIIT, static, weight, plyometric"
+      },
+      {
+       "label": "HR max",
+       "detail": "220 - age"
+      },
+      {
+       "label": "Warm-up/cool-down",
+       "detail": ""
+      },
+      {
+       "label": "Injury prevention",
+       "detail": ""
+      },
+      {
+       "label": "High-altitude training",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 — Sports Psychology",
+     "elements": [
+      {
+       "label": "Skill classification",
+       "detail": ""
+      },
+      {
+       "label": "SMART goals",
+       "detail": ""
+      },
+      {
+       "label": "Information processing model",
+       "detail": ""
+      },
+      {
+       "label": "Guidance & feedback",
+       "detail": ""
+      },
+      {
+       "label": "Arousal",
+       "detail": "inverted-U"
+      },
+      {
+       "label": "Stress management",
+       "detail": ""
+      },
+      {
+       "label": "Aggression",
+       "detail": ""
+      },
+      {
+       "label": "Personality",
+       "detail": ""
+      },
+      {
+       "label": "Motivation",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 — Socio-Cultural Influences",
+     "elements": [
+      {
+       "label": "Engagement patterns",
+       "detail": ""
+      },
+      {
+       "label": "Commercialisation",
+       "detail": "golden triangle"
+      },
+      {
+       "label": "Etiquette/sportsmanship/gamesmanship",
+       "detail": ""
+      },
+      {
+       "label": "PEDs",
+       "detail": ""
+      },
+      {
+       "label": "Hooliganism",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 — Health, Fitness & Well-Being",
+     "elements": [
+      {
+       "label": "Physical/emotional/social health",
+       "detail": ""
+      },
+      {
+       "label": "Sedentary lifestyle",
+       "detail": ""
+      },
+      {
+       "label": "Somatotypes",
+       "detail": ""
+      },
+      {
+       "label": "Energy balance",
+       "detail": ""
+      },
+      {
+       "label": "Diet",
+       "detail": ""
+      },
+      {
+       "label": "Nutrition",
+       "detail": ""
+      },
+      {
+       "label": "Hydration",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1PE0",
+   "exam": "Component 1 (1h 45m, 90m, 36%), Component 2 (1h 15m, 70m, 24%), Component 3 Practical (30%), Component 4 PEP (10%).",
+   "units": [
+    {
+     "unit": "Content",
+     "elements": [
+      {
+       "label": "Full core anatomy",
+       "detail": ""
+      },
+      {
+       "label": "Physiology",
+       "detail": "incl. Type I/IIa/IIx muscle fibres & vascular shunting"
+      },
+      {
+       "label": "Levers/planes/axes",
+       "detail": ""
+      },
+      {
+       "label": "Physical training & PEDs",
+       "detail": ""
+      },
+      {
+       "label": "Health/diet",
+       "detail": "incl. carb loading"
+      },
+      {
+       "label": "Sport psychology",
+       "detail": "incl. practice structures"
+      },
+      {
+       "label": "Socio-cultural influences",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "OCR": {
+   "code": "J587",
+   "exam": "Component 01 (1h, 60m, 30%), Component 02 (1h, 60m, 30%), Component 03 Practical (30%) + AEP (10%).",
+   "units": [
+    {
+     "unit": "Content",
+     "elements": [
+      {
+       "label": "Full core anatomy & physiology",
+       "detail": "incl. fixators, double circulatory system"
+      },
+      {
+       "label": "Levers/planes/axes",
+       "detail": ""
+      },
+      {
+       "label": "Physical training",
+       "detail": "SPOR/FITT"
+      },
+      {
+       "label": "Socio-cultural influences",
+       "detail": ""
+      },
+      {
+       "label": "Sports psychology",
+       "detail": "incl. characteristics of skilful movement & selective attention"
+      },
+      {
+       "label": "Health/diet/well-being",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Eduqas": {
+   "code": "C550QS",
+   "exam": "Component 1 (2h, 100m, 50%), Component 2 (100m, 50%: 3 practicals 40% + Personal Fitness Programme 10%).",
+   "units": [
+    {
+     "unit": "Content",
+     "elements": [
+      {
+       "label": "Health/training/exercise",
+       "detail": "SPORR/FITT, first aid basics"
+      },
+      {
+       "label": "Exercise physiology",
+       "detail": ""
+      },
+      {
+       "label": "Movement analysis",
+       "detail": ""
+      },
+      {
+       "label": "Psychology of sport",
+       "detail": ""
+      },
+      {
+       "label": "Socio-cultural issues",
+       "detail": "incl. barriers to participation"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Physics": {
+  "AQA": {
+   "code": "8463",
+   "exam": "Combined = 6 papers x 1h 15m (70 marks each). Separate = 6 papers x 1h 45m (100 marks each). Physics equation sheets provided through 2027. [H] = Higher Tier; [T] = Separate/Triple only.",
+   "practicals": "AQA Required Practicals",
+   "units": [
+    {
+     "unit": "Physics: Energy",
+     "elements": [
+      {
+       "label": "Energy: stores/transfers",
+       "detail": ""
+      },
+      {
+       "label": "Energy: Ek",
+       "detail": ""
+      },
+      {
+       "label": "Energy: Ee",
+       "detail": ""
+      },
+      {
+       "label": "Energy: Ep",
+       "detail": ""
+      },
+      {
+       "label": "Energy: specific heat",
+       "detail": ""
+      },
+      {
+       "label": "Energy: power",
+       "detail": ""
+      },
+      {
+       "label": "Energy: efficiency",
+       "detail": ""
+      },
+      {
+       "label": "Energy: resources",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Electricity",
+     "elements": [
+      {
+       "label": "Electricity: Q=It",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: V=IR",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: I-V graphs",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: LDR/thermistor",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: series/parallel",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: mains AC/DC 230V/50Hz",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: P=VI=I^2R",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: National Grid",
+       "detail": ""
+      },
+      {
+       "label": "Electricity: static/electric fields",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Particle model",
+     "elements": [
+      {
+       "label": "Particle model: density",
+       "detail": ""
+      },
+      {
+       "label": "Particle model: state changes",
+       "detail": ""
+      },
+      {
+       "label": "Particle model: latent heat",
+       "detail": ""
+      },
+      {
+       "label": "Particle model: Boyle's Law",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Atomic structure",
+     "elements": [
+      {
+       "label": "Atomic structure: isotopes",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure: alpha/beta/gamma",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure: half-life",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure: contamination/irradiation",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure: background radiation",
+       "detail": ""
+      },
+      {
+       "label": "Atomic structure: fission/fusion",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Forces",
+     "elements": [
+      {
+       "label": "Forces: scalars/vectors",
+       "detail": ""
+      },
+      {
+       "label": "Forces: W=mg",
+       "detail": ""
+      },
+      {
+       "label": "Forces: W=Fs",
+       "detail": ""
+      },
+      {
+       "label": "Forces: Hooke's law",
+       "detail": ""
+      },
+      {
+       "label": "Forces: motion graphs",
+       "detail": ""
+      },
+      {
+       "label": "Forces: Newton's 1st/2nd/3rd laws",
+       "detail": ""
+      },
+      {
+       "label": "Forces: stopping distance",
+       "detail": ""
+      },
+      {
+       "label": "Forces: momentum",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Forces: moments/gears/fluid pressure",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Waves",
+     "elements": [
+      {
+       "label": "Waves: transverse/longitudinal",
+       "detail": ""
+      },
+      {
+       "label": "Waves: v=f*lambda",
+       "detail": ""
+      },
+      {
+       "label": "Waves: EM spectrum",
+       "detail": ""
+      },
+      {
+       "label": "Waves: reflection/refraction",
+       "detail": ""
+      },
+      {
+       "label": "Waves: sound/ultrasound",
+       "detail": ""
+      },
+      {
+       "label": "Waves: seismic",
+       "detail": ""
+      },
+      {
+       "label": "Waves: lenses",
+       "detail": ""
+      },
+      {
+       "label": "Waves: colour/black body",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Magnetism",
+     "elements": [
+      {
+       "label": "Magnetism: Fleming's left-hand rule",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Magnetism: F=BIl",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Magnetism: generator effect",
+       "detail": ""
+      },
+      {
+       "label": "Magnetism: microphones/loudspeakers",
+       "detail": ""
+      },
+      {
+       "label": "Magnetism: transformers",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Physics: Space Physics",
+     "elements": [
+      {
+       "label": "Space Physics: star life cycle",
+       "detail": ""
+      },
+      {
+       "label": "Space Physics: orbits",
+       "detail": ""
+      },
+      {
+       "label": "Space Physics: red-shift",
+       "detail": ""
+      },
+      {
+       "label": "Space Physics: Big Bang",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1PH0",
+   "exam": "Combined = 6 papers x 1h 10m (60 marks each). Separate = 6 papers x 1h 45m (100 marks each). Physics equation sheets provided through 2027.",
+   "sameAs": "AQA",
+   "practicals": "Edexcel Core Practicals"
+  },
+  "OCR": {
+   "code": "J249",
+   "exam": "Gateway A Combined = 6 papers x 1h 10m (60 marks each); Separate = 6 papers x 1h 45m (90 marks each). (21st Century B Combined uses 4 longer context-based papers.) Physics equation sheets provided through 2027.",
+   "sameAs": "AQA",
+   "practicals": "OCR Practical Activity Groups (PAGs)"
+  },
+  "Eduqas": {
+   "code": "",
+   "exam": "Combined = 6 papers x 1h 15m (60 marks each). Separate = 6 papers x 1h 45m (90 marks each). Physics equation sheets provided through 2027.",
+   "sameAs": "AQA",
+   "practicals": "Eduqas Specified Practicals"
+  }
+ },
+ "Psychology": {
+  "AQA": {
+   "code": "8182",
+   "exam": "Paper 1: Cognition & Behaviour (1h 45m, 100 marks, 50%). Paper 2: Social Context & Behaviour (1h 45m, 100 marks, 50%).",
+   "units": [
+    {
+     "unit": "Paper 1 — Memory",
+     "elements": [
+      {
+       "label": "Encoding/storage/retrieval",
+       "detail": ""
+      },
+      {
+       "label": "Episodic, semantic, procedural",
+       "detail": ""
+      },
+      {
+       "label": "Multi-Store Model",
+       "detail": "Atkinson & Shiffrin"
+      },
+      {
+       "label": "Murdock's serial position curve",
+       "detail": ""
+      },
+      {
+       "label": "Bartlett's Reconstructive Memory",
+       "detail": "War of the Ghosts"
+      },
+      {
+       "label": "Interference, context, false memories",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 1 — Perception",
+     "elements": [
+      {
+       "label": "Sensation vs. perception",
+       "detail": ""
+      },
+      {
+       "label": "Monocular/binocular depth cues",
+       "detail": ""
+      },
+      {
+       "label": "Visual illusions",
+       "detail": "Müller-Lyer, Ponzo, Necker cube, Rubin's vase"
+      },
+      {
+       "label": "Gibson's Direct Theory vs. Gregory's Constructivist Theory",
+       "detail": ""
+      },
+      {
+       "label": "Gilchrist & Nesberg",
+       "detail": ""
+      },
+      {
+       "label": "Bruner & Minturn",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 1 — Development",
+     "elements": [
+      {
+       "label": "Early brain development",
+       "detail": ""
+      },
+      {
+       "label": "Piaget's stages & conservation/egocentrism",
+       "detail": "Hughes, McGarrigle & Donaldson"
+      },
+      {
+       "label": "Dweck's Mindset Theory",
+       "detail": ""
+      },
+      {
+       "label": "Willingham's Learning Theory",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 1 — Research Methods",
+     "elements": [
+      {
+       "label": "Hypotheses",
+       "detail": ""
+      },
+      {
+       "label": "IV/DV/extraneous variables",
+       "detail": ""
+      },
+      {
+       "label": "Experimental designs",
+       "detail": ""
+      },
+      {
+       "label": "Sampling",
+       "detail": ""
+      },
+      {
+       "label": "Interviews/questionnaires",
+       "detail": ""
+      },
+      {
+       "label": "Observations",
+       "detail": ""
+      },
+      {
+       "label": "Case studies",
+       "detail": ""
+      },
+      {
+       "label": "Correlations",
+       "detail": ""
+      },
+      {
+       "label": "Ethics",
+       "detail": ""
+      },
+      {
+       "label": "Descriptive stats",
+       "detail": ""
+      },
+      {
+       "label": "Normal distribution",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 — Social Influence",
+     "elements": [
+      {
+       "label": "Conformity",
+       "detail": "Asch"
+      },
+      {
+       "label": "Obedience",
+       "detail": "Milgram, agency theory, legitimate authority"
+      },
+      {
+       "label": "Prosocial behaviour & bystander effect",
+       "detail": "Piliavin"
+      },
+      {
+       "label": "Crowd & collective behaviour",
+       "detail": "deindividuation"
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 — Language, Thought & Communication",
+     "elements": [
+      {
+       "label": "Piaget vs. Sapir-Whorf",
+       "detail": ""
+      },
+      {
+       "label": "Human vs. animal communication",
+       "detail": "Von Frisch"
+      },
+      {
+       "label": "Non-verbal communication",
+       "detail": ""
+      },
+      {
+       "label": "Darwin's evolutionary theory vs. Yuki's emoticon study",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 — Brain & Neuropsychology",
+     "elements": [
+      {
+       "label": "CNS/PNS/ANS, fight-or-flight",
+       "detail": ""
+      },
+      {
+       "label": "Neuron structure & synaptic transmission",
+       "detail": ""
+      },
+      {
+       "label": "Cerebral lobes & localisation",
+       "detail": ""
+      },
+      {
+       "label": "Penfield",
+       "detail": ""
+      },
+      {
+       "label": "Hebb",
+       "detail": ""
+      },
+      {
+       "label": "CT/PET/fMRI scanning",
+       "detail": ""
+      },
+      {
+       "label": "Tulving's gold study",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2 — Psychological Problems",
+     "elements": [
+      {
+       "label": "Mental health & stigma",
+       "detail": ""
+      },
+      {
+       "label": "Unipolar depression",
+       "detail": "ICD, biological/cognitive theories, Wiles CBT, SSRIs"
+      },
+      {
+       "label": "Addiction",
+       "detail": "ICD, genetic/peer theories, aversion therapy, Griffiths"
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1PS0",
+   "exam": "Paper 1 (1h 45m, 98 marks, 55%): Topics 1–5. Paper 2 (1h 20m, 79 marks, 45%): Research methods + 2 options.",
+   "units": [
+    {
+     "unit": "Paper 1",
+     "elements": [
+      {
+       "label": "Development",
+       "detail": "Piaget, Dweck, Willingham, Gunderson et al."
+      },
+      {
+       "label": "Memory",
+       "detail": "MSM, reconstructive, Bartlett, Peterson & Peterson"
+      },
+      {
+       "label": "Psychological problems",
+       "detail": "depression, addiction, Caspi et al., Young"
+      },
+      {
+       "label": "Brain & neuropsychology",
+       "detail": "structure, synapses, Damasio et al., Sperry"
+      },
+      {
+       "label": "Social influence",
+       "detail": "obedience, conformity, bystander, Piliavin, Haney, Banks & Zimbardo"
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2",
+     "elements": [
+      {
+       "label": "Research methods",
+       "detail": "compulsory"
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2: options (choose 2)",
+     "elements": [
+      {
+       "label": "Criminal psychology",
+       "detail": ""
+      },
+      {
+       "label": "The self",
+       "detail": ""
+      },
+      {
+       "label": "Perception",
+       "detail": ""
+      },
+      {
+       "label": "Sleep & dreaming",
+       "detail": ""
+      },
+      {
+       "label": "Language/thought/communication",
+       "detail": ""
+      }
+     ],
+     "choose": true
+    }
+   ]
+  },
+  "OCR": {
+   "code": "J203",
+   "exam": "Paper 1: Studies & Applications 1 (1h 30m, 90 marks, 50%). Paper 2: Studies & Applications 2 (1h 30m, 90 marks, 50%).",
+   "units": [
+    {
+     "unit": "Paper 1",
+     "elements": [
+      {
+       "label": "Criminal psychology",
+       "detail": "social learning, Cooper & Mackie, Eysenck, Heaven, rehab/punishment"
+      },
+      {
+       "label": "Development",
+       "detail": "Piaget, Hughes, Dweck, Blackwell, Willingham"
+      },
+      {
+       "label": "Psychological problems",
+       "detail": "schizophrenia, clinical depression, Daniel et al., Tandoc et al."
+      },
+      {
+       "label": "Research methods",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Paper 2",
+     "elements": [
+      {
+       "label": "Social influence",
+       "detail": "situational/dispositional, Bickman, NatCen"
+      },
+      {
+       "label": "Memory",
+       "detail": "multi-store, Murdock, reconstructive, Wilson et al."
+      },
+      {
+       "label": "Sleep & dreaming",
+       "detail": "circadian/ultradian, Freud, Hobson & McCarley, Williams et al."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Religious Studies": {
+  "AQA": {
+   "code": "8062",
+   "exam": "AQA A = 2 x 1h 45m. Edexcel B = 2 x 1h 45m. OCR = 1h + 1h + 2h. Eduqas A = 2h + 1h + 1h.",
+   "units": [
+    {
+     "unit": "Component 1 — Study of 2 Religions (Beliefs, Teachings & Practices)",
+     "elements": [
+      {
+       "label": "Typically Christianity + one other",
+       "detail": "Islam, Judaism, Hinduism, Sikhism, or Buddhism"
+      },
+      {
+       "label": "Christianity",
+       "detail": "Trinity, evil, creation, incarnation, crucifixion, resurrection, salvation, afterlife, worship, prayer, sacraments, pilgrimage, festivals, Church in community"
+      },
+      {
+       "label": "Second religion",
+       "detail": "e.g., Islam: Six Articles / Five Roots, Tawhid, Akhirah, prophethood, Qur'an, Five Pillars, Jihad, festivals"
+      }
+     ]
+    },
+    {
+     "unit": "Component 2 — Thematic Studies",
+     "elements": [
+      {
+       "label": "Relationships & families",
+       "detail": ""
+      },
+      {
+       "label": "Religion & life",
+       "detail": "origins, stewardship, abortion, euthanasia, animal rights"
+      },
+      {
+       "label": "Existence of God & revelation",
+       "detail": ""
+      },
+      {
+       "label": "Peace & conflict",
+       "detail": "pacifism, Just War, Holy War, WMDs, forgiveness"
+      },
+      {
+       "label": "Crime & punishment",
+       "detail": "causes, aims, death penalty"
+      },
+      {
+       "label": "Human rights & social justice",
+       "detail": "prejudice, wealth/poverty, charity"
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1RB0",
+   "exam": "AQA A = 2 x 1h 45m. Edexcel B = 2 x 1h 45m. OCR = 1h + 1h + 2h. Eduqas A = 2h + 1h + 1h.",
+   "sameAs": "AQA"
+  },
+  "OCR": {
+   "code": "J625",
+   "exam": "AQA A = 2 x 1h 45m. Edexcel B = 2 x 1h 45m. OCR = 1h + 1h + 2h. Eduqas A = 2h + 1h + 1h.",
+   "sameAs": "AQA"
+  },
+  "Eduqas": {
+   "code": "C120QS",
+   "exam": "AQA A = 2 x 1h 45m. Edexcel B = 2 x 1h 45m. OCR = 1h + 1h + 2h. Eduqas A = 2h + 1h + 1h.",
+   "sameAs": "AQA"
+  }
+ },
+ "Sociology": {
+  "AQA": {
+   "code": "8192",
+   "exam": "Both boards: 2 papers x 1h 45m (100m each, 50% each).",
+   "units": [
+    {
+     "unit": "Sociological Approach & Theorists",
+     "elements": [
+      {
+       "label": "Functionalism",
+       "detail": "Durkheim, Parsons"
+      },
+      {
+       "label": "Marxism",
+       "detail": "Marx, Bowles & Gintis"
+      },
+      {
+       "label": "Feminism",
+       "detail": "Oakley, Delphy & Leonard"
+      },
+      {
+       "label": "Interactionism",
+       "detail": "Becker"
+      },
+      {
+       "label": "New Right",
+       "detail": "Murray"
+      }
+     ]
+    },
+    {
+     "unit": "Research Methods",
+     "elements": [
+      {
+       "label": "Primary/secondary",
+       "detail": ""
+      },
+      {
+       "label": "Quant/qual",
+       "detail": ""
+      },
+      {
+       "label": "Validity/reliability/representativeness",
+       "detail": ""
+      },
+      {
+       "label": "Sampling",
+       "detail": ""
+      },
+      {
+       "label": "Surveys",
+       "detail": ""
+      },
+      {
+       "label": "Interviews",
+       "detail": ""
+      },
+      {
+       "label": "Observations",
+       "detail": ""
+      },
+      {
+       "label": "Longitudinal studies",
+       "detail": ""
+      },
+      {
+       "label": "Official stats",
+       "detail": ""
+      },
+      {
+       "label": "Ethics",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Core Topics",
+     "elements": [
+      {
+       "label": "Families",
+       "detail": "functions, diversity, conjugal roles, divorce"
+      },
+      {
+       "label": "Education",
+       "detail": "functions, class/gender/ethnicity, internal vs. external factors — Willis, Ball, Halsey"
+      },
+      {
+       "label": "Crime & Deviance",
+       "detail": "social construction, control, Merton, Cohen, Becker, official stats, media"
+      },
+      {
+       "label": "Social Stratification",
+       "detail": "class, mobility, Weber, Davis & Moore, poverty — Townsend, Murray, welfare, power, inequality"
+      }
+     ]
+    }
+   ]
+  },
+  "Eduqas": {
+   "code": "C200QS",
+   "exam": "Both boards: 2 papers x 1h 45m (100m each, 50% each).",
+   "sameAs": "AQA"
+  }
+ },
+ "Spanish": {
+  "AQA": {
+   "code": "8692",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "units": [
+    {
+     "unit": "Exam skills",
+     "elements": [
+      {
+       "label": "Paper 1 Listening",
+       "detail": "incl. dictation on reformed 2026 specs"
+      },
+      {
+       "label": "Paper 2 Speaking",
+       "detail": "read-aloud, role-play, photocard, conversation"
+      },
+      {
+       "label": "Paper 3 Reading",
+       "detail": "comprehension + translation to English"
+      },
+      {
+       "label": "Paper 4 Writing",
+       "detail": "photo/short message, 90-word, 150-word (Higher), translation to target language"
+      }
+     ]
+    },
+    {
+     "unit": "Core themes",
+     "elements": [
+      {
+       "label": "People and Lifestyle",
+       "detail": "identity, healthy living, education & work"
+      },
+      {
+       "label": "Popular Culture",
+       "detail": "free-time, customs/festivals, celebrity"
+      },
+      {
+       "label": "Communication & the World Around Us",
+       "detail": "travel/tourism, media/tech, environment & home"
+      }
+     ]
+    },
+    {
+     "unit": "Grammar Mastery",
+     "elements": [
+      {
+       "label": "Present",
+       "detail": ""
+      },
+      {
+       "label": "Past",
+       "detail": ""
+      },
+      {
+       "label": "Near/simple future",
+       "detail": ""
+      },
+      {
+       "label": "Conditional",
+       "detail": ""
+      },
+      {
+       "label": "Pluperfect",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Subjunctive",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Articles",
+       "detail": ""
+      },
+      {
+       "label": "Adjectives",
+       "detail": ""
+      },
+      {
+       "label": "Comparatives/superlatives",
+       "detail": ""
+      },
+      {
+       "label": "Pronouns",
+       "detail": ""
+      },
+      {
+       "label": "Negations",
+       "detail": ""
+      },
+      {
+       "label": "Modals",
+       "detail": ""
+      },
+      {
+       "label": "Connectives",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1SP1",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "sameAs": "AQA"
+  },
+  "Eduqas": {
+   "code": "",
+   "exam": "4 skills, 25% each. Foundation (1–5) and Higher (4–9).",
+   "sameAs": "AQA"
+  }
+ },
+ "Statistics": {
+  "AQA": {
+   "code": "8382",
+   "exam": "Both boards: 2 papers x 1h 30m (80 marks each, 50% each). Foundation (1–5) & Higher (4–9, adds [H]).",
+   "units": [
+    {
+     "unit": "Collection of Data",
+     "elements": [
+      {
+       "label": "Hypotheses, census vs. sample, primary/secondary",
+       "detail": ""
+      },
+      {
+       "label": "Sampling",
+       "detail": "random, systematic, stratified, quota, opportunity, judgement"
+      },
+      {
+       "label": "Questionnaires/interviews & bias",
+       "detail": ""
+      },
+      {
+       "label": "Petersen capture-recapture",
+       "detail": "",
+       "higher": true
+      },
+      {
+       "label": "Experimental design & control groups",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Processing & Representing Data",
+     "elements": [
+      {
+       "label": "Frequency tables, bar/pie charts (Higher: proportional circles), pictograms, stem-and-leaf, population pyramids, choropleth maps",
+       "detail": ""
+      },
+      {
+       "label": "Cumulative frequency, box plots (outliers: 1.5 x IQR), histograms (Higher: unequal widths, frequency density)",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Summarising Data",
+     "elements": [
+      {
+       "label": "Mean, median, mode, range, IQR, percentiles",
+       "detail": ""
+      },
+      {
+       "label": "Weighted/geometric mean, standard deviation, skewness",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Scatter Diagrams & Correlation",
+     "elements": [
+      {
+       "label": "Correlation, line of best fit, interpolation/extrapolation, causality",
+       "detail": ""
+      },
+      {
+       "label": "Spearman's rank & Pearson's correlation coefficient",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Time Series",
+     "elements": [
+      {
+       "label": "Line graphs",
+       "detail": ""
+      },
+      {
+       "label": "Moving averages",
+       "detail": "3/4-point"
+      },
+      {
+       "label": "Trend lines",
+       "detail": ""
+      },
+      {
+       "label": "Seasonal variation",
+       "detail": ""
+      },
+      {
+       "label": "Predictions",
+       "detail": ""
+      }
+     ]
+    },
+    {
+     "unit": "Probability & Distributions",
+     "elements": [
+      {
+       "label": "Experimental vs. theoretical, sample space, two-way tables, Venn/tree diagrams, conditional probability",
+       "detail": ""
+      },
+      {
+       "label": "Binomial distribution, normal distribution (68–95–99.7% rule), standardised z-scores",
+       "detail": "",
+       "higher": true
+      }
+     ]
+    },
+    {
+     "unit": "Index Numbers & Rates",
+     "elements": [
+      {
+       "label": "Simple index numbers, RPI/CPI, weighted index numbers, Higher: chain base index numbers",
+       "detail": ""
+      },
+      {
+       "label": "Crude vs. standardised rates",
+       "detail": ""
+      }
+     ]
+    }
+   ]
+  },
+  "Edexcel": {
+   "code": "1ST0",
+   "exam": "Both boards: 2 papers x 1h 30m (80 marks each, 50% each). Foundation (1–5) & Higher (4–9, adds [H]).",
+   "sameAs": "AQA"
+  }
+ }
+}

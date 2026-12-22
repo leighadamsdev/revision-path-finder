@@ -5,7 +5,7 @@ import { toast } from "sonner";
 
 import { supabase } from "@/integrations/supabase/client";
 import { SessionTimer } from "@/components/SessionTimer";
-import { detailedTopicText } from "@/lib/gcse-topics";
+import { detailedTopicText } from "@/lib/board-topics";
 import { regenerateSessionTopic, type SessionRow, type Subject } from "@/lib/plan";
 import { subjectStyle } from "@/lib/subjects";
 import { syncFlashcards } from "@/lib/leitner";

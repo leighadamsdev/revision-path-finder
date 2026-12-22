@@ -23,13 +23,12 @@ import { SavedCheckers, type CheckerToPrint } from "@/components/SavedCheckers";
 import { useAuth } from "@/hooks/useAuth";
 import { useActivePlan, usePlanSubjects } from "@/hooks/useActivePlan";
 import { FocusSound } from "@/components/FocusSound";
-import { detailedTopicText, subjectUnits } from "@/lib/gcse-topics";
 import { TOPIC_SUB_SEP, withWholeTopicRatings } from "@/lib/library";
 import { useTopicRatings } from "@/hooks/useTopicRatings";
 import { ConfidencePicker } from "@/components/ConfidencePicker";
 import { BandLegend } from "@/components/BandChip";
 import { GCSE_SUBJECTS } from "@/lib/gcse-subjects";
-import { specUnits } from "@/lib/spec-topics";
+import { BOARD_INFO, boardsFor, specUnits, topicList } from "@/lib/board-topics";
 import { Checkbox } from "@/components/ui/checkbox";
 import { useLibrary } from "@/hooks/useLibrary";
 import {
@@ -144,6 +143,7 @@ function buildFlashcards(rows: CheckerRow[]) {
 function KnowledgeCheckerPage() {
   const library = useLibrary();
   const [libSubjectId, setLibSubjectId] = useState("");
+  const [boardPick, setBoardPick] = useState<Record<string, string>>({});
   const { user } = useAuth();
   const { plan } = useActivePlan();
   const planSubjectsQuery = usePlanSubjects(plan?.id);
@@ -161,21 +161,21 @@ function KnowledgeCheckerPage() {
             source: "library",
             topics: s.topics.map((t) => ({ id: t.id, title: t.title, items: t.items.map((i) => ({ id: i.id, title: i.title })) })),
           }
-        : { id: s.id, name: s.name, mine: true, ...fallbackTopics(s.name) },
+        : { id: s.id, name: s.name, mine: true, ...fallbackTopics(s.name, boardPick[s.name] ?? s.exam_board, s.qualification_level) },
     );
     const seen = new Set(list.map((s) => s.name.trim().toLowerCase()));
     for (const ps of planSubjectsQuery.data ?? []) {
       const name = (ps as unknown as { name?: string; subject?: { name: string } }).name ?? (ps as unknown as { subject?: { name: string } }).subject?.name;
       if (!name || seen.has(name.trim().toLowerCase())) continue;
       seen.add(name.trim().toLowerCase());
-      list.push({ id: `plan:${name}`, name, mine: true, ...fallbackTopics(name) });
+      list.push({ id: `plan:${name}`, name, mine: true, ...fallbackTopics(name, boardPick[name]) });
     }
     for (const c of GCSE_SUBJECTS) {
       if (seen.has(c.name.toLowerCase())) continue;
-      list.push({ id: `cat:${c.name}`, name: c.name, mine: false, ...fallbackTopics(c.name) });
+      list.push({ id: `cat:${c.name}`, name: c.name, mine: false, ...fallbackTopics(c.name, boardPick[c.name]) });
     }
     return list;
-  }, [library.subjects, planSubjectsQuery.data]);
+  }, [library.subjects, planSubjectsQuery.data, boardPick]);
   const libSubject = subjectOptions.find((s) => s.id === libSubjectId);
   const [tickedItems, setTickedItems] = useState<Set<string>>(new Set());
   const itemKey = (topicId: string, itemId: string) => `${topicId}|||${itemId}`;
@@ -217,7 +217,7 @@ function KnowledgeCheckerPage() {
             )
           : topics.flatMap((t) =>
               t.items.map((i) => ({
-                key: libSubject.source === "dfe" ? detailedTopicText(libSubject.name, i.title) : i.title,
+                key: i.title,
                 label: i.title,
               })),
             ),
@@ -588,16 +588,32 @@ function KnowledgeCheckerPage() {
                   <p className="text-[12px] font-semibold text-muted-foreground">
                     {libSubject.source === "library"
                       ? "From your Topic Library."
-                      : libSubject.source === "dfe"
-                        ? "You haven't added your own topics for this subject, so the DfE list is shown."
-                        : libSubject.source === "spec"
-                          ? "There's no DfE list for this subject, so the exam-board list is shown."
-                          : "There's no topic list for this subject yet."}{" "}
+                      : libSubject.source === "spec"
+                        ? "From the exam-board list."
+                        : "There's no topic list for this subject yet."}{" "}
                     {libSubject.source !== "library" ? (
                       <Link to="/topics" className="font-extrabold underline">Add your own topics</Link>
                     ) : null}
                   </p>
                 </div>
+                {libSubject.source === "spec" && boardsFor(libSubject.name).length > 1 ? (
+                  <label className="mt-2 flex items-center gap-2 text-xs font-extrabold uppercase text-muted-foreground">
+                    Exam board
+                    <select
+                      value={topicList(libSubject.name, boardPick[libSubject.name] ?? library.subjects.find((s) => s.name === libSubject.name)?.exam_board)?.board}
+                      onChange={(e) => {
+                        const value = BOARD_INFO[e.target.value as keyof typeof BOARD_INFO].value;
+                        setBoardPick((prev) => ({ ...prev, [libSubject.name]: value }));
+                        setTickedItems(new Set());
+                      }}
+                      className="h-9 rounded-md bg-card px-2 text-sm font-bold normal-case text-foreground ring-1 ring-border"
+                    >
+                      {boardsFor(libSubject.name).map((b) => (
+                        <option key={b} value={b}>{BOARD_INFO[b].label}</option>
+                      ))}
+                    </select>
+                  </label>
+                ) : null}
                 {libSubject.topics.length ? (
                   <>
                     <div className="mt-2 flex flex-wrap items-center gap-2">
@@ -904,13 +920,16 @@ function FlashcardPanel({ flashcards }: { flashcards: Flashcard[] }) {
   );
 }
 type CheckerTopic = { id: string; title: string; items: { id: string; title: string }[] };
-type CheckerSubject = { id: string; name: string; mine: boolean; source: "library" | "dfe" | "spec" | "none"; topics: CheckerTopic[] };
+type CheckerSubject = { id: string; name: string; mine: boolean; source: "library" | "spec" | "none"; topics: CheckerTopic[] };
 
-/** Topics for a subject with nothing in the Topic Library: the DfE list, else the exam-board list. */
-function fallbackTopics(name: string): Pick<CheckerSubject, "source" | "topics"> {
-  const dfe = subjectUnits(name);
-  const units = dfe.length ? dfe : specUnits(name);
-  const source = dfe.length ? "dfe" : units.length ? "spec" : "none";
+/** Topics for a subject with nothing in the Topic Library: the exam-board list. */
+function fallbackTopics(
+  name: string,
+  board?: string | null,
+  tier?: string | null,
+): Pick<CheckerSubject, "source" | "topics"> {
+  const units = specUnits(name, board, tier);
+  const source = units.length ? "spec" : "none";
   return {
     source,
     topics: units.map((u, i) => ({

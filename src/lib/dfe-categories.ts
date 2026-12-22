@@ -1,4 +1,4 @@
-import { subjectUnits } from "./gcse-topics";
+import { specUnits } from "./board-topics";
 
 const STOP = new Set(["and", "the", "of", "in", "to", "a", "an", "for", "with", "on", "by", "or", "its", "their", "how", "what", "paper", "section", "topic", "unit"]);
 
@@ -19,21 +19,25 @@ export const OTHER_CATEGORY = "Other topics";
 export function groupByDfeCategory<T extends { title: string; items: { title: string }[]; category?: string | null }>(
   subjectName: string,
   topics: T[],
+  board?: string | null,
 ): { category: string; topics: T[] }[] {
-  const units = subjectUnits(subjectName);
+  // Headings drop the trailing paper or component tag, e.g. "Marketing (P2)".
+  const units = specUnits(subjectName, board).map((u) => ({ ...u, unit: u.unit.replace(/ \([^()]*\)$/, "") }));
   if (!units.length) return topics.length ? [{ category: OTHER_CATEGORY, topics }] : [];
   const unitWords = units.map((u) => ({
     title: words(u.unit),
     all: words([u.unit, ...u.elements.map((e) => e.label)].join(" ")),
   }));
   const buckets = new Map<number, T[]>();
+  const own = new Map<string, T[]>();
   for (const t of topics) {
     // A heading the student chose beats the automatic wording match.
     const stored = t.category?.trim().toLowerCase();
     if (stored) {
       const i = units.findIndex((u) => u.unit.trim().toLowerCase() === stored);
-      const k = i >= 0 ? i : -1;
-      buckets.set(k, [...(buckets.get(k) ?? []), t]);
+      // A heading from another board or an earlier list is the student's own: keep it.
+      if (i < 0) own.set(t.category!.trim(), [...(own.get(t.category!.trim()) ?? []), t]);
+      else buckets.set(i, [...(buckets.get(i) ?? []), t]);
       continue;
     }
     const tw = words([t.title, ...t.items.map((i) => i.title)].join(" "));
@@ -49,6 +53,7 @@ export function groupByDfeCategory<T extends { title: string; items: { title: st
     buckets.set(k, [...(buckets.get(k) ?? []), t]);
   }
   const out = units.flatMap((u, i) => (buckets.get(i) ? [{ category: u.unit, topics: buckets.get(i)! }] : []));
+  for (const [category, list] of own) out.push({ category, topics: list });
   if (buckets.get(-1)) out.push({ category: OTHER_CATEGORY, topics: buckets.get(-1)! });
   return out;
 }

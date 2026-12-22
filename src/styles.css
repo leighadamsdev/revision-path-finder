@@ -515,3 +515,107 @@
 .checker-print-measure .checker-print-page-height {
   height: 267mm; /* A4 height minus the 1.5cm print margins */
 }
+
+/* Topic checker: a plain black-on-white sheet, shown only when printing. */
+.topic-checker-sheet {
+  display: none;
+}
+
+@media print {
+  body:has(.topic-checker-print) .print\:hidden,
+  body:has(.topic-checker-print) nav,
+  body:has(.topic-checker-print) aside,
+  body:has(.topic-checker-print) header {
+    display: none !important;
+  }
+
+  html:has(.topic-checker-print),
+  body:has(.topic-checker-print) {
+    color-scheme: light;
+  }
+
+  body:has(.topic-checker-print) *,
+  body:has(.topic-checker-print) *::before,
+  body:has(.topic-checker-print) *::after {
+    background: transparent !important;
+    color: black !important;
+    box-shadow: none !important;
+  }
+
+  body:has(.topic-checker-print),
+  html:has(.topic-checker-print) {
+    background: white !important;
+  }
+
+  body:has(.topic-checker-print) *:has(.topic-checker-print) {
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .topic-checker-print {
+    max-width: none;
+    margin: 0;
+  }
+
+  .topic-checker-sheet {
+    display: block;
+    /* Keeps the outer table borders inside the printable width. */
+    padding: 0 1pt;
+    font-size: 10.5pt;
+    line-height: 1.35;
+  }
+
+  .topic-checker-sheet h1 {
+    font-size: 16pt;
+    font-weight: 800;
+  }
+
+  .topic-checker-sheet p {
+    margin-top: 4pt;
+  }
+
+  .topic-checker-exam {
+    font-size: 9pt;
+  }
+
+  .topic-checker-sheet .topic-checker-name {
+    margin-top: 10pt;
+  }
+
+  .topic-checker-sheet table {
+    width: 100%;
+    margin-top: 10pt;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+
+  .topic-checker-sheet th,
+  .topic-checker-sheet td {
+    border: 0.75pt solid black;
+    padding: 3pt 5pt;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .topic-checker-sheet th:not(:first-child),
+  .topic-checker-sheet .topic-checker-box {
+    width: 48pt;
+    text-align: center;
+  }
+
+  .topic-checker-sheet tr {
+    break-inside: avoid;
+  }
+
+  .topic-checker-detail {
+    display: block;
+    font-size: 8.5pt;
+  }
+
+  .topic-checker-total {
+    margin-top: 10pt;
+    font-weight: 700;
+  }
+}

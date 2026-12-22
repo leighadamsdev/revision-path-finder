@@ -15,7 +15,7 @@ test("a topic added under a heading stays there even when its words don't match"
   expect(r[0]!.topics.map((t) => t.title)).toEqual(["My own revision notes"]);
 });
 
-test("a stored heading that isn't a DfE category falls back to Other topics", () => {
+test("a stored heading that isn't on the list is kept as its own heading", () => {
   const r = groupByDfeCategory("Business", [{ title: "Anything", items: [], category: "Made up heading" }]);
-  expect(r.map((g) => g.category)).toEqual(["Other topics"]);
+  expect(r.map((g) => g.category)).toEqual(["Made up heading"]);
 });

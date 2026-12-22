@@ -3118,68 +3118,604 @@
    "exam": "Paper 1 (1h 45m, 64m, 40%). Paper 2 (2h 15m, 96m, 60%). Core AOs: AO1 (references/quotes), AO2 (language, form, structure), AO3 (context), AO4 (SPaG).",
    "units": [
     {
-     "unit": "Paper 1 Sec A — Shakespeare (choose 1)",
+     "unit": "Macbeth (Shakespeare)",
+     "choose": true,
      "elements": [
       {
-       "label": "Macbeth",
-       "detail": ""
+       "label": "Macbeth: plot and key moments",
+       "detail": "Witches' prophecy; Duncan murdered; Banquo killed; Macduff's family killed; Birnam Wood; Macbeth killed"
       },
       {
-       "label": "Romeo and Juliet",
-       "detail": ""
+       "label": "Macbeth: character Macbeth",
+       "detail": "from loyal thane to tyrant"
       },
       {
-       "label": "The Tempest",
-       "detail": ""
+       "label": "Macbeth: character Lady Macbeth",
+       "detail": "the driving force, whose guilt breaks her"
       },
       {
-       "label": "The Merchant of Venice",
-       "detail": ""
+       "label": "Macbeth: character Banquo",
+       "detail": "the foil, who keeps his integrity"
       },
       {
-       "label": "Much Ado About Nothing",
-       "detail": ""
+       "label": "Macbeth: theme of ambition",
+       "detail": "how it corrupts and is never satisfied"
       },
       {
-       "label": "Julius Caesar",
-       "detail": ""
+       "label": "Macbeth: theme of guilt",
+       "detail": "blood, sleep and hands as symbols of conscience"
+      },
+      {
+       "label": "Macbeth: theme of kingship and tyranny",
+       "detail": "divine right versus a usurper"
+      },
+      {
+       "label": "Macbeth: context",
+       "detail": "Jacobean England; James I; Gunpowder Plot (1605); the Stuart line traced to Banquo"
+      },
+      {
+       "label": "Macbeth: writer's methods",
+       "detail": "imagery of blood, light, darkness and clothing; soliloquy; dramatic irony; equivocation"
+      },
+      {
+       "label": "Macbeth: key quotations",
+       "detail": "\"Stars, hide your fires\"; \"Is this a dagger\"; \"Out, damned spot\"; \"Tomorrow, and tomorrow\""
       }
      ],
-     "choose": true
+     "note": "Choose one Shakespeare play."
     },
     {
-     "unit": "Paper 1 Sec B — 19th-Century Novel (choose 1)",
+     "unit": "Romeo and Juliet (Shakespeare)",
+     "choose": true,
      "elements": [
       {
-       "label": "Dr Jekyll and Mr Hyde",
-       "detail": ""
+       "label": "Romeo and Juliet: plot and key moments",
+       "detail": "Feud and masked ball; balcony scene; secret marriage; Tybalt and Mercutio killed; poison and tomb"
       },
       {
-       "label": "A Christmas Carol",
-       "detail": ""
+       "label": "Romeo and Juliet: character Romeo",
+       "detail": "impulsive, moves from infatuation to a deeper love"
       },
       {
-       "label": "Great Expectations",
-       "detail": ""
+       "label": "Romeo and Juliet: character Juliet",
+       "detail": "grows from obedient daughter to independent woman"
       },
       {
-       "label": "Jane Eyre",
-       "detail": ""
+       "label": "Romeo and Juliet: character Friar Laurence",
+       "detail": "good intentions that cause disaster"
       },
       {
-       "label": "Frankenstein",
-       "detail": ""
+       "label": "Romeo and Juliet: theme of love",
+       "detail": "romantic and physical, idealised then tested"
       },
       {
-       "label": "Pride and Prejudice",
-       "detail": ""
+       "label": "Romeo and Juliet: theme of conflict and violence",
+       "detail": "the feud and its cost"
       },
       {
-       "label": "The Sign of Four",
-       "detail": ""
+       "label": "Romeo and Juliet: theme of fate",
+       "detail": "the prologue and the sense of doom"
+      },
+      {
+       "label": "Romeo and Juliet: context",
+       "detail": "Elizabethan marriage customs; honour and family; the Montague–Capulet feud"
+      },
+      {
+       "label": "Romeo and Juliet: writer's methods",
+       "detail": "sonnet and dramatic irony; light and dark imagery; oxymoron; time and haste"
+      },
+      {
+       "label": "Romeo and Juliet: key quotations",
+       "detail": "\"O Romeo, Romeo\"; \"A plague o' both your houses\"; \"These violent delights have violent ends\""
+      }
+     ]
+    },
+    {
+     "unit": "The Tempest (Shakespeare)",
+     "choose": true,
+     "elements": [
+      {
+       "label": "The Tempest: plot and key moments",
+       "detail": "Shipwreck; Prospero's island; Miranda and Ferdinand; plot against Alonso; Prospero forgives and gives up magic"
+      },
+      {
+       "label": "The Tempest: character Prospero",
+       "detail": "wronged duke who seeks revenge and then forgives"
+      },
+      {
+       "label": "The Tempest: character Miranda",
+       "detail": "innocent, raised on the island"
+      },
+      {
+       "label": "The Tempest: character Caliban",
+       "detail": "the colonised other whom Prospero treats cruelly"
+      },
+      {
+       "label": "The Tempest: theme of power and control",
+       "detail": "Prospero's magic and authority"
+      },
+      {
+       "label": "The Tempest: theme of forgiveness",
+       "detail": "his choice at the end"
+      },
+      {
+       "label": "The Tempest: theme of colonialism",
+       "detail": "Caliban and the island"
+      },
+      {
+       "label": "The Tempest: context",
+       "detail": "colonial expansion; the New World; Jacobean ideas of kingship and magic"
+      },
+      {
+       "label": "The Tempest: writer's methods",
+       "detail": "masque; magic and illusion; dramatic tempest; verse versus prose"
+      },
+      {
+       "label": "The Tempest: key quotations",
+       "detail": "\"We are such stuff as dreams are made on\"; \"Hell is empty\"; \"This thing of darkness I acknowledge mine\""
+      }
+     ]
+    },
+    {
+     "unit": "The Merchant of Venice (Shakespeare)",
+     "choose": true,
+     "elements": [
+      {
+       "label": "The Merchant of Venice: plot and key moments",
+       "detail": "Bassanio borrows from Shylock; the bond; Portia's trial; the rings; Shylock's loss"
+      },
+      {
+       "label": "The Merchant of Venice: character Shylock",
+       "detail": "wronged, vengeful, humanised by his speech"
+      },
+      {
+       "label": "The Merchant of Venice: character Portia",
+       "detail": "wise and resourceful, with the quality of mercy"
+      },
+      {
+       "label": "The Merchant of Venice: character Antonio",
+       "detail": "the merchant bound to the bond"
+      },
+      {
+       "label": "The Merchant of Venice: theme of mercy and justice",
+       "detail": "Portia's speech and the trial"
+      },
+      {
+       "label": "The Merchant of Venice: theme of prejudice",
+       "detail": "anti-Semitism and how Shylock is treated"
+      },
+      {
+       "label": "The Merchant of Venice: theme of friendship",
+       "detail": "Antonio and Bassanio"
+      },
+      {
+       "label": "The Merchant of Venice: context",
+       "detail": "Elizabethan attitudes to Jews; usury; Venice as a trading centre"
+      },
+      {
+       "label": "The Merchant of Venice: writer's methods",
+       "detail": "trial scene; contrast of Belmont and Venice; prose and verse; irony"
+      },
+      {
+       "label": "The Merchant of Venice: key quotations",
+       "detail": "\"The quality of mercy is not strained\"; \"If you prick us, do we not bleed?\"; \"Hath not a Jew eyes?\""
+      }
+     ]
+    },
+    {
+     "unit": "Much Ado About Nothing (Shakespeare)",
+     "choose": true,
+     "elements": [
+      {
+       "label": "Much Ado About Nothing: plot and key moments",
+       "detail": "Beatrice and Benedick's wit; Hero's false accusation; Claudio's rejection; the trick; Benedick challenged"
+      },
+      {
+       "label": "Much Ado About Nothing: character Beatrice",
+       "detail": "witty and independent, wants justice"
+      },
+      {
+       "label": "Much Ado About Nothing: character Benedick",
+       "detail": "wit that hides feeling; changes his mind"
+      },
+      {
+       "label": "Much Ado About Nothing: character Hero",
+       "detail": "virtuous and silenced"
+      },
+      {
+       "label": "Much Ado About Nothing: theme of love and courtship",
+       "detail": "the mocking courtship of Beatrice and Benedick"
+      },
+      {
+       "label": "Much Ado About Nothing: theme of deception",
+       "detail": "the trick, eavesdropping and false accusations"
+      },
+      {
+       "label": "Much Ado About Nothing: theme of honour and reputation",
+       "detail": "Hero's shame"
+      },
+      {
+       "label": "Much Ado About Nothing: context",
+       "detail": "Messina and the comedies; honour and marriage in Elizabethan society"
+      },
+      {
+       "label": "Much Ado About Nothing: writer's methods",
+       "detail": "comic prose and verse; eavesdropping scenes; wordplay; dramatic irony"
+      },
+      {
+       "label": "Much Ado About Nothing: key quotations",
+       "detail": "\"Kill Claudio\"; \"Sigh no more, ladies\"; Beatrice's speech on loyalty to Hero"
+      }
+     ]
+    },
+    {
+     "unit": "Julius Caesar (Shakespeare)",
+     "choose": true,
+     "elements": [
+      {
+       "label": "Julius Caesar: plot and key moments",
+       "detail": "Caesar's assassination; Brutus's speech; Antony's funeral speech; civil war; Brutus's death"
+      },
+      {
+       "label": "Julius Caesar: character Brutus",
+       "detail": "honourable but misguided, the tragic hero"
+      },
+      {
+       "label": "Julius Caesar: character Cassius",
+       "detail": "manipulative, drives the plot"
+      },
+      {
+       "label": "Julius Caesar: character Mark Antony",
+       "detail": "skilful orator who turns the crowd"
+      },
+      {
+       "label": "Julius Caesar: theme of power and politics",
+       "detail": "rule of Rome and the cost of tyranny"
+      },
+      {
+       "label": "Julius Caesar: theme of honour",
+       "detail": "what makes a noble man"
+      },
+      {
+       "label": "Julius Caesar: theme of fate and free will",
+       "detail": "\"the fault … is not in our stars\""
+      },
+      {
+       "label": "Julius Caesar: context",
+       "detail": "Roman history; Elizabethan ideas of order and rebellion"
+      },
+      {
+       "label": "Julius Caesar: writer's methods",
+       "detail": "rhetoric and oratory; dramatic irony; soliloquy; omens"
+      },
+      {
+       "label": "Julius Caesar: key quotations",
+       "detail": "\"Et tu, Brute?\"; \"Friends, Romans, countrymen\"; \"Cowards die many times before their deaths\""
+      }
+     ]
+    },
+    {
+     "unit": "Dr Jekyll and Mr Hyde (19th-century novel)",
+     "choose": true,
+     "elements": [
+      {
+       "label": "Dr Jekyll and Mr Hyde: plot and key moments",
+       "detail": "Utterson investigates; Carew murdered; Hyde's identity revealed; Jekyll's confession"
+      },
+      {
+       "label": "Dr Jekyll and Mr Hyde: character Jekyll",
+       "detail": "respectable doctor whose double life is his downfall"
+      },
+      {
+       "label": "Dr Jekyll and Mr Hyde: character Hyde",
+       "detail": "the embodiment of repressed desire"
+      },
+      {
+       "label": "Dr Jekyll and Mr Hyde: character Utterson",
+       "detail": "the rational lawyer who investigates"
+      },
+      {
+       "label": "Dr Jekyll and Mr Hyde: theme of duality",
+       "detail": "good and evil within one person"
+      },
+      {
+       "label": "Dr Jekyll and Mr Hyde: theme of respectability",
+       "detail": "Victorian hypocrisy"
+      },
+      {
+       "label": "Dr Jekyll and Mr Hyde: theme of science",
+       "detail": "the limits of scientific experiment"
+      },
+      {
+       "label": "Dr Jekyll and Mr Hyde: context",
+       "detail": "Victorian morality; Darwinism; fear of degeneration"
+      },
+      {
+       "label": "Dr Jekyll and Mr Hyde: writer's methods",
+       "detail": "gothic setting; multiple narrators; letters and documents; the fog and the city"
+      },
+      {
+       "label": "Dr Jekyll and Mr Hyde: key quotations",
+       "detail": "\"man is not truly one, but truly two\""
       }
      ],
-     "choose": true
+     "note": "Choose one 19th-century novel."
+    },
+    {
+     "unit": "A Christmas Carol (19th-century novel)",
+     "choose": true,
+     "elements": [
+      {
+       "label": "A Christmas Carol: plot and key moments",
+       "detail": "Scrooge visited by three spirits; redemption; Tiny Tim and the Cratchits"
+      },
+      {
+       "label": "A Christmas Carol: character Scrooge",
+       "detail": "miser who changes through the visions"
+      },
+      {
+       "label": "A Christmas Carol: character Bob Cratchit",
+       "detail": "poor, loyal and generous"
+      },
+      {
+       "label": "A Christmas Carol: character Tiny Tim",
+       "detail": "symbol of innocence and hope"
+      },
+      {
+       "label": "A Christmas Carol: theme of redemption",
+       "detail": "Scrooge's change"
+      },
+      {
+       "label": "A Christmas Carol: theme of poverty and charity",
+       "detail": "the Cratchits and the Victorian poor"
+      },
+      {
+       "label": "A Christmas Carol: theme of Christmas and family",
+       "detail": "community and goodwill"
+      },
+      {
+       "label": "A Christmas Carol: context",
+       "detail": "Victorian poverty; Poor Law; the Industrial Revolution"
+      },
+      {
+       "label": "A Christmas Carol: writer's methods",
+       "detail": "staves; ghosts and symbolism; repetition; direct address"
+      },
+      {
+       "label": "A Christmas Carol: key quotations",
+       "detail": "\"Bah! Humbug!\"; \"God bless us, every one!\""
+      }
+     ]
+    },
+    {
+     "unit": "Great Expectations (19th-century novel)",
+     "choose": true,
+     "elements": [
+      {
+       "label": "Great Expectations: plot and key moments",
+       "detail": "Pip meets Magwitch; becomes a gentleman; Estella; Magwitch returns; Pip's ruin and redemption"
+      },
+      {
+       "label": "Great Expectations: character Pip",
+       "detail": "ambitious, learns humility and self-knowledge"
+      },
+      {
+       "label": "Great Expectations: character Miss Havisham",
+       "detail": "bitter, guilt-ridden, shaped by betrayal"
+      },
+      {
+       "label": "Great Expectations: character Estella",
+       "detail": "beautiful but cold, shaped by Havisham"
+      },
+      {
+       "label": "Great Expectations: theme of class and social mobility",
+       "detail": "Pip's ambitions and the cost of class"
+      },
+      {
+       "label": "Great Expectations: theme of guilt and crime",
+       "detail": "Magwitch and the convict"
+      },
+      {
+       "label": "Great Expectations: theme of love and expectation",
+       "detail": "Pip and Estella"
+      },
+      {
+       "label": "Great Expectations: context",
+       "detail": "Victorian class; the Poor Law; the Industrial Revolution"
+      },
+      {
+       "label": "Great Expectations: writer's methods",
+       "detail": "first-person retrospective narration; symbolism of the forge and Satis House; coincidence"
+      },
+      {
+       "label": "Great Expectations: key quotations",
+       "detail": "Teach your edition's key lines for the first meeting with Magwitch, Satis House and the ending"
+      }
+     ]
+    },
+    {
+     "unit": "Jane Eyre (19th-century novel)",
+     "choose": true,
+     "elements": [
+      {
+       "label": "Jane Eyre: plot and key moments",
+       "detail": "Jane's childhood at Gateshead and Lowood; Thornfield; Rochester's secret; the wedding interrupted; Jane leaves; Jane returns"
+      },
+      {
+       "label": "Jane Eyre: character Jane",
+       "detail": "independent, morally strong, seeks equality"
+      },
+      {
+       "label": "Jane Eyre: character Rochester",
+       "detail": "passionate but hides a secret"
+      },
+      {
+       "label": "Jane Eyre: character Bertha Mason",
+       "detail": "the hidden wife, a dark double of Jane"
+      },
+      {
+       "label": "Jane Eyre: theme of independence",
+       "detail": "Jane's search for freedom"
+      },
+      {
+       "label": "Jane Eyre: theme of religion and morality",
+       "detail": "St John and Jane's choice"
+      },
+      {
+       "label": "Jane Eyre: theme of class and gender",
+       "detail": "Victorian expectations for women"
+      },
+      {
+       "label": "Jane Eyre: context",
+       "detail": "Victorian gender roles; Gothic fiction; the position of governesses"
+      },
+      {
+       "label": "Jane Eyre: writer's methods",
+       "detail": "first-person narration; Gothic setting; Bible and nature imagery; key symbolic moments"
+      },
+      {
+       "label": "Jane Eyre: key quotations",
+       "detail": "\"I am no bird; and no net ensnares me\""
+      }
+     ]
+    },
+    {
+     "unit": "Frankenstein (19th-century novel)",
+     "choose": true,
+     "elements": [
+      {
+       "label": "Frankenstein: plot and key moments",
+       "detail": "Victor creates the creature; creature rejected; creature's education and revenge; Victor's chase"
+      },
+      {
+       "label": "Frankenstein: character Victor Frankenstein",
+       "detail": "ambitious scientist who abandons responsibility"
+      },
+      {
+       "label": "Frankenstein: character the creature",
+       "detail": "sympathetic, then monstrous through rejection"
+      },
+      {
+       "label": "Frankenstein: character Elizabeth",
+       "detail": "innocent, murdered"
+      },
+      {
+       "label": "Frankenstein: theme of ambition and responsibility",
+       "detail": "Victor's obsession and his failure to care"
+      },
+      {
+       "label": "Frankenstein: theme of nature and science",
+       "detail": "the limits of creation"
+      },
+      {
+       "label": "Frankenstein: theme of isolation",
+       "detail": "the creature's loneliness"
+      },
+      {
+       "label": "Frankenstein: context",
+       "detail": "Romanticism; scientific discovery; Mary Shelley's gothic tradition"
+      },
+      {
+       "label": "Frankenstein: writer's methods",
+       "detail": "frame narrative; letters; Gothic and sublime nature; the creature's speeches"
+      },
+      {
+       "label": "Frankenstein: key quotations",
+       "detail": "\"Beware; for I am fearless, and therefore powerful\""
+      }
+     ]
+    },
+    {
+     "unit": "Pride and Prejudice (19th-century novel)",
+     "choose": true,
+     "elements": [
+      {
+       "label": "Pride and Prejudice: plot and key moments",
+       "detail": "Bennet sisters and marriage; Darcy's first proposal; Wickham; Lydia's elopement; Darcy and Elizabeth reconcile"
+      },
+      {
+       "label": "Pride and Prejudice: character Elizabeth Bennet",
+       "detail": "witty and judgemental, learns to see clearly"
+      },
+      {
+       "label": "Pride and Prejudice: character Mr Darcy",
+       "detail": "proud, changes through self-knowledge"
+      },
+      {
+       "label": "Pride and Prejudice: character Mrs Bennet",
+       "detail": "anxious for her daughters' marriages"
+      },
+      {
+       "label": "Pride and Prejudice: theme of marriage and class",
+       "detail": "marriage for money and status"
+      },
+      {
+       "label": "Pride and Prejudice: theme of pride and prejudice",
+       "detail": "how first impressions mislead"
+      },
+      {
+       "label": "Pride and Prejudice: theme of gender and independence",
+       "detail": "women's limited choices"
+      },
+      {
+       "label": "Pride and Prejudice: context",
+       "detail": "Regency society; entail and inheritance; the marriage market"
+      },
+      {
+       "label": "Pride and Prejudice: writer's methods",
+       "detail": "irony and free indirect speech; social comedy; letters; dialogue"
+      },
+      {
+       "label": "Pride and Prejudice: key quotations",
+       "detail": "\"It is a truth universally acknowledged\""
+      }
+     ]
+    },
+    {
+     "unit": "The Sign of Four (19th-century novel)",
+     "choose": true,
+     "elements": [
+      {
+       "label": "The Sign of Four: plot and key moments",
+       "detail": "Holmes and Watson take on Mary Morstan's case; the treasure of Agra; the chase on the Thames; the solution"
+      },
+      {
+       "label": "The Sign of Four: character Holmes",
+       "detail": "logical, observant and unconventional"
+      },
+      {
+       "label": "The Sign of Four: character Watson",
+       "detail": "narrator, loyal and practical"
+      },
+      {
+       "label": "The Sign of Four: character Jonathan Small",
+       "detail": "the vengeful villain"
+      },
+      {
+       "label": "The Sign of Four: theme of logic and deduction",
+       "detail": "Holmes's method and how it solves the case"
+      },
+      {
+       "label": "The Sign of Four: theme of empire and colonial guilt",
+       "detail": "the Indian treasure and British greed"
+      },
+      {
+       "label": "The Sign of Four: theme of crime and justice",
+       "detail": "revenge and the law"
+      },
+      {
+       "label": "The Sign of Four: context",
+       "detail": "Victorian detective fiction; British imperialism; forensic science"
+      },
+      {
+       "label": "The Sign of Four: writer's methods",
+       "detail": "first-person narration; deduction scenes; the Thames chase; dialogue"
+      },
+      {
+       "label": "The Sign of Four: key quotations",
+       "detail": "\"when you have eliminated the impossible\""
+      }
+     ]
     },
     {
      "unit": "Paper 2 Sec A — Modern Prose/Drama (choose 1)",
@@ -3522,20 +4058,77 @@
        "detail": ""
       },
       {
-       "label": "Henry V",
+       "label": "Twelfth Night",
        "detail": ""
       }
      ],
      "choose": true
     },
     {
-     "unit": "Component 1 Sec B — Poetry Anthology",
+     "unit": "Component 1 Sec B — Poetry Anthology (all 15 poems)",
      "elements": [
       {
-       "label": "Compulsory WJEC Eduqas Poetry Anthology",
-       "detail": "18 poems, 1789 to present — no cluster choice"
+       "label": "The Schoolboy (William Blake)",
+       "detail": ""
+      },
+      {
+       "label": "I Wandered Lonely as a Cloud (William Wordsworth)",
+       "detail": ""
+      },
+      {
+       "label": "Sonnet 29 (Elizabeth Barrett Browning)",
+       "detail": ""
+      },
+      {
+       "label": "Cousin Kate (Christina Rossetti)",
+       "detail": ""
+      },
+      {
+       "label": "Drummer Hodge (Thomas Hardy)",
+       "detail": ""
+      },
+      {
+       "label": "I Shall Return (Claude McKay)",
+       "detail": ""
+      },
+      {
+       "label": "Disabled (Wilfred Owen)",
+       "detail": ""
+      },
+      {
+       "label": "Decomposition (Zulfikar Ghose)",
+       "detail": ""
+      },
+      {
+       "label": "Catrin (Gillian Clarke)",
+       "detail": ""
+      },
+      {
+       "label": "Kamikaze (Beatrice Garland)",
+       "detail": ""
+      },
+      {
+       "label": "Blackberry Picking (Seamus Heaney)",
+       "detail": ""
+      },
+      {
+       "label": "War Photographer (Carol Ann Duffy)",
+       "detail": ""
+      },
+      {
+       "label": "Dusting the Phone (Jackie Kay)",
+       "detail": ""
+      },
+      {
+       "label": "Remains (Simon Armitage)",
+       "detail": ""
+      },
+      {
+       "label": "Origin Story (Eve L Ewing)",
+       "detail": ""
       }
-     ]
+     ],
+     "note": "The anthology is studied in full. It is examined for the last time in summer 2026 and replaced in summer 2027."
     },
     {
      "unit": "Component 2 Sec A — Post-1914 Prose/Drama (choose 1)",
@@ -3549,7 +4142,7 @@
        "detail": ""
       },
       {
-       "label": "A Taste of Honey",
+       "label": "Leave Taking — Component 2 Sec A — Post-1914 Prose/Drama",
        "detail": ""
       },
       {
@@ -3561,7 +4154,7 @@
        "detail": ""
       },
       {
-       "label": "Leave Taking",
+       "label": "Leave Taking — Component 2 Sec A — Post-1914 Prose/Drama",
        "detail": ""
       },
       {
@@ -3573,7 +4166,7 @@
        "detail": ""
       },
       {
-       "label": "Never Let Me Go",
+       "label": "Boys Don't Cry",
        "detail": ""
       },
       {

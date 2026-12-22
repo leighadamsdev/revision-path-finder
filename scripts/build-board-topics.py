@@ -305,6 +305,27 @@ def build(md):
     for b, code in zip(BOARD_ORDER, ("8271", "1MU0", "J536", "C660QS")):
         put("Music", b, code, info(bullets), [unit("Areas of study", [element(a) for a in split(areas[b], [","])]), theory])
 
+    # English Literature: one unit per set text (see english_literature_detail.py), and the
+    # Eduqas texts and anthology updated for summer 2025 onwards.
+    import english_literature_detail as eng
+    if "English Literature" in data:
+        if "AQA" in data["English Literature"]:
+            units = data["English Literature"]["AQA"]["units"]
+            rest = [u for u in units if not u["unit"].startswith("Paper 1")]
+            data["English Literature"]["AQA"]["units"] = eng.aqa_paper1_units() + rest
+        if "Eduqas" in data["English Literature"]:
+            entry = data["English Literature"]["Eduqas"]
+            swaps = {"Henry V": "Twelfth Night", "Never Let Me Go": "Boys Don't Cry", "A Taste of Honey": "Leave Taking"}
+            text = json.dumps(entry, ensure_ascii=False)
+            for old, new in swaps.items():
+                text = text.replace(old, new)
+            entry.clear(); entry.update(json.loads(text))
+            for u in entry["units"]:
+                if u["unit"].startswith("Component 1 Sec B"):
+                    u["unit"] = "Component 1 Sec B — Poetry Anthology (all 15 poems)"
+                    u["elements"] = [{"label": t, "detail": ""} for t in eng.EDUQAS_ANTHOLOGY]
+                    u["note"] = "The anthology is studied in full. It is examined for the last time in summer 2026 and replaced in summer 2027."
+
     # Lines must be unique within a list: ratings are saved against the line's text.
     for boards in data.values():
         for entry in boards.values():

@@ -14,6 +14,7 @@ const MY_REVISION: readonly NavItem[] = [
   { to: "/library", label: "My Subjects" },
   { to: "/topics", label: "My Topics" },
   { to: "/rate-topics", label: "Rate my topics" },
+  { to: "/topic-checker", label: "Topic Checker" },
   { to: "/knowledge-checker", label: "Knowledge Checker", premium: true },
   { to: "/exams", label: "Exam timetable", premium: true },
   { to: "/plan", label: "Revision Planner", premium: true },

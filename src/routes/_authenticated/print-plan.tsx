@@ -6,7 +6,7 @@ import { useEffect, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { printFileName, usePrintTitle } from "@/hooks/usePrintTitle";
 import { useActivePlan, usePlanSessions, usePlanSubjects } from "@/hooks/useActivePlan";
-import { detailedTopicText } from "@/lib/gcse-topics";
+import { detailedTopicText } from "@/lib/board-topics";
 import { planDayLabel, sortPlanDays } from "@/lib/plan-dates";
 
 export const Route = createFileRoute("/_authenticated/print-plan")({

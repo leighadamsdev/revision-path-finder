@@ -23,8 +23,7 @@ import {
 } from "@/lib/plan";
 import { SESSION_LENGTHS, WEEK_DAYS } from "@/lib/subjects";
 import { GCSE_SUBJECTS, SUBJECT_GROUPS, isTiered, type Tier } from "@/lib/gcse-subjects";
-import { detailedTopicText, subjectUnits } from "@/lib/gcse-topics";
-import { specSource, specUnits } from "@/lib/spec-topics";
+import { BOARD_INFO, boardsFor, specSource, specUnits } from "@/lib/board-topics";
 import { extractTopicsFromDocument } from "@/lib/revision.functions";
 import { DatePicker } from "@/components/DatePicker";
 import { ExamDatesField } from "@/components/ExamDatesField";
@@ -96,7 +95,7 @@ const FIRST_STAGE = [
   { step: 7, label: "Review" },
 ] as const;
 
-type TopicSource = "spec" | "dfe" | "manual" | "upload" | "library" | "edited";
+type TopicSource = "spec" | "manual" | "upload" | "library" | "edited";
 
 const OTHER_BOARD = "Other board";
 /** Exam boards offered when picking a subject; the first three fill exam dates automatically. */
@@ -108,9 +107,16 @@ const BOARD_CHOICES: Array<{ value: string; label: string }> = [
   { value: OTHER_BOARD, label: "Other" },
 ];
 
-/** New subjects start on the exam-board list when there is one, otherwise the DfE list. */
+/** New subjects start on the exam-board list when there is one, otherwise they're typed in. */
 function defaultSource(subjectName: string): TopicSource {
-  return specUnits(subjectName).length ? "spec" : "dfe";
+  return specUnits(subjectName).length ? "spec" : "manual";
+}
+
+/** Drafts saved before the DfE list was retired point at it; they now use the exam-board list. */
+function savedSource(source: Record<string, TopicSource>, subjectName: string): TopicSource {
+  const mode = source[subjectName];
+  if (mode && (mode as string) !== "dfe") return mode;
+  return defaultSource(subjectName);
 }
 
 function lengthLabel(n: number) {
@@ -514,11 +520,17 @@ function SetupPage() {
 
   /** The final topic list for a subject, whatever source the student chose. */
   function topicsFor(subjectName: string): string[] {
-    const mode = source[subjectName] ?? defaultSource(subjectName);
+    const mode = savedSource(source, subjectName);
     if (mode === "manual") return manualLines(manualText[subjectName]);
     if (mode === "edited") return chosen[subjectName] ?? [];
     const topics = chosen[subjectName] ?? [];
-    return mode === "dfe" ? topics.map((topic) => detailedTopicText(subjectName, topic)) : topics;
+    if (mode !== "spec") return topics;
+    // Lines ticked from another board's list are dropped after a change of board.
+    const labelsOf = (board?: string) =>
+      specUnits(subjectName, board).flatMap((u) => u.elements.map((e) => e.label));
+    const current = new Set(labelsOf(boards[subjectName]));
+    const other = new Set(boardsFor(subjectName).flatMap((b) => labelsOf(BOARD_INFO[b].value)));
+    return topics.filter((t) => current.has(t) || !other.has(t));
   }
 
   /** Knowledge Checker gaps found on this device, offered once the student reaches the topic step. */
@@ -631,8 +643,8 @@ function SetupPage() {
     if (!saveToLibrary) return;
     try {
       for (const pick of list) {
-        const mode = source[pick.name] ?? defaultSource(pick.name);
-        if (mode === "dfe" || mode === "spec" || mode === "library") continue;
+        const mode = savedSource(source, pick.name);
+        if (mode === "spec" || mode === "library") continue;
         const topics = topicsFor(pick.name);
         if (!topics.length) continue;
         const lib = library.subjects.find((x) => x.name.trim().toLowerCase() === pick.name.trim().toLowerCase());
@@ -1192,9 +1204,9 @@ function SetupPage() {
 
               <div className="mt-4 space-y-2">
                 {picks.map((pick) => {
-                  const mode = source[pick.name] ?? defaultSource(pick.name);
-                  const hasSpec = specUnits(pick.name).length > 0;
-                  const units = mode === "spec" ? specUnits(pick.name) : subjectUnits(pick.name);
+                  const mode = savedSource(source, pick.name);
+                  const units = specUnits(pick.name, boards[pick.name], pick.tier);
+                  const hasSpec = units.length > 0;
                   const ticked = chosen[pick.name] ?? [];
                   const open = openSubject === pick.name;
                   const options =
@@ -1231,7 +1243,6 @@ function SetupPage() {
                               [
                                 ...(hasSpec ? [["spec", "Exam board list"] as const] : []),
                                 ["library", "My Topic Library"],
-                                ["dfe", "DfE content list"],
                                 ["manual", "Type my own"],
                                 ["upload", "Upload a list or photo"],
                                 ...(mode === "edited" ? [["edited", "My edited list"] as const] : []),
@@ -1253,7 +1264,7 @@ function SetupPage() {
 
                           {mode === "spec" ? (
                             <p className="mt-3 text-[12px] font-medium text-muted-foreground">
-                              {specSource(pick.name)} Tick the topics you study, then rate each one below.
+                              {specSource(pick.name, boards[pick.name])} Change the board in the exams step. Tick the topics you study, then rate each one below.
                             </p>
                           ) : null}
 
@@ -1320,7 +1331,7 @@ function SetupPage() {
                                 {ticked.length === options.length ? "Clear all" : "Select all"}
                               </button>
 
-                              {mode === "dfe" || mode === "spec" ? (
+                              {mode === "spec" ? (
                                 <div className="mt-3 space-y-3">
                                   {units.map((unit) => (
                                     <div key={unit.unit}>
@@ -1357,11 +1368,6 @@ function SetupPage() {
                             </>
                           ) : null}
 
-                          {mode === "dfe" && options.length === 0 ? (
-                            <p className="mt-3 text-[12px] font-bold text-muted-foreground">
-                              No DfE list for this subject yet — type your own or upload a document.
-                            </p>
-                          ) : null}
 
                           <div className="mt-4 border-t border-border pt-3">
                             <p className="text-[11px] font-extrabold uppercase tracking-wide text-muted-foreground">

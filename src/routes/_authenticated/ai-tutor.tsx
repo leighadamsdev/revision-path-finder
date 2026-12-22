@@ -16,9 +16,8 @@ import { toast } from "sonner";
 import { AppShell } from "@/components/AppShell";
 import { Button } from "@/components/ui/button";
 import { GCSE_SUBJECTS, SUBJECT_GROUPS, isTiered } from "@/lib/gcse-subjects";
-import { subjectUnits } from "@/lib/gcse-topics";
 import { timetableBoard, timetableExams } from "@/lib/exam-timetable";
-import { specUnits } from "@/lib/spec-topics";
+import { specUnits } from "@/lib/board-topics";
 import {
   ACTIVITIES,
   APPROACHES,
@@ -143,15 +142,14 @@ function AiTutorPage() {
     }
   }, [style]);
 
-  /** Topics to choose from: the exam-board list, otherwise the DfE list. */
+  /** Topics to choose from: the list for the chosen exam board and tier. */
   const topicOptions: TopicOption[] = useMemo(() => {
     if (!subject) return [];
-    const spec = specUnits(subject);
-    const units = spec.length ? spec : subjectUnits(subject);
+    const units = specUnits(subject, board, tier);
     return units.flatMap((u) =>
       u.elements.map((e) => ({ key: `${u.unit}|${e.label}`, label: e.label })),
     );
-  }, [subject]);
+  }, [subject, board, tier]);
 
   function chooseSubject(name: string) {
     setSubject(name);

@@ -29,7 +29,7 @@ import { ImportPanel } from "./ImportPanel";
 import { GCSE_SUBJECTS, SUBJECT_GROUPS, catalogueSubject, isTiered } from "@/lib/gcse-subjects";
 import { TopicDraftEditor } from "./TopicDraftEditor";
 import { ReadyListDialog } from "./ReadyListDialog";
-import { readyListFor } from "@/lib/spec-topics";
+import { boardsFor } from "@/lib/board-topics";
 import { OTHER_CATEGORY, groupByDfeCategory } from "@/lib/dfe-categories";
 import { BandLegend } from "@/components/BandChip";
 import { ConfidencePicker } from "@/components/ConfidencePicker";
@@ -223,7 +223,7 @@ export function LibraryManager({ subjects, refresh, showTopics = true, mode = "a
                 onChange={(e) => setSelectedTopicId(e.target.value)}
               >
                 {topicChoices.length === 0 ? <option value="">No topics match the selected ratings</option> : null}
-                {groupByDfeCategory(activeSubject.name, topicChoices).map((group) => (
+                {groupByDfeCategory(activeSubject.name, topicChoices, activeSubject.exam_board).map((group) => (
                   <optgroup key={group.category} label={group.category}>
                     {group.topics.map((topic) => <option key={topic.id} value={topic.id}>{topic.title}</option>)}
                   </optgroup>
@@ -260,12 +260,12 @@ export function LibraryManager({ subjects, refresh, showTopics = true, mode = "a
               </div>
             </div>
             <div className="mt-3 flex flex-wrap gap-2">
-              {mode !== "subjects" && readyListFor(s.name).units.length ? (
+              {mode !== "subjects" && boardsFor(s.name).length ? (
                 <Button size="sm" onClick={() => setReadyFor(s)}>
-                  <ListChecks /> {readyListFor(s.name).kind === "spec" ? "Choose from Exam Board List" : "Choose from Ready-made List"}
+                  <ListChecks /> Choose from Exam Board List
                 </Button>
               ) : null}
-              {mode !== "subjects" ? <Button size="sm" variant={readyListFor(s.name).units.length ? "outline" : "default"} onClick={() => setImportFor(s)}><Upload /> Import from a Contents Page or Photo</Button> : null}
+              {mode !== "subjects" ? <Button size="sm" variant={boardsFor(s.name).length ? "outline" : "default"} onClick={() => setImportFor(s)}><Upload /> Import from a Contents Page or Photo</Button> : null}
               {mode !== "subjects" ? <Button size="sm" variant="outline" onClick={() => { setManualCategory(null); setManualFor(s); }}><Plus /> Add Topic Manually</Button> : null}
               {mode !== "topics" ? <Button size="sm" variant="outline" onClick={() => setEditSubject(s)}><Pencil /> Edit Subject</Button> : null}
               {mode !== "topics" ? <Button
@@ -284,7 +284,7 @@ export function LibraryManager({ subjects, refresh, showTopics = true, mode = "a
               <ul className="mt-3 space-y-2">
                 {s.topics.length === 0 ? <li className="text-[12px] font-medium text-muted-foreground">No Topics yet.</li> : null}
                 {s.topics.length > 0 && visibleTopics.length === 0 ? <li className="text-[12px] font-medium text-muted-foreground">No topics in this subject match the colours you've chosen.</li> : null}
-                {(mode === "topics" ? groupByDfeCategory(s.name, visibleTopics) : [{ category: "", topics: s.topics }]).map((g) => (
+                {(mode === "topics" ? groupByDfeCategory(s.name, visibleTopics, s.exam_board) : [{ category: "", topics: s.topics }]).map((g) => (
                   <li key={g.category || "all"} className="space-y-2">
                     {g.category ? (
                       <div className="flex items-center gap-2 pt-1">

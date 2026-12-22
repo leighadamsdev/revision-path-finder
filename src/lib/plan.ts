@@ -3,7 +3,7 @@ import { differenceInCalendarDays, format, parseISO } from "date-fns";
 import { supabase } from "@/integrations/supabase/client";
 import { generateTopics } from "@/lib/revision.functions";
 import { catalogueSubject } from "@/lib/gcse-subjects";
-import { defaultUnits } from "@/lib/gcse-topics";
+import { specUnits, topicText } from "@/lib/board-topics";
 import { examDateColumns, examDateList } from "@/lib/exam-dates";
 import { syncExamsFromColumns } from "@/lib/exams";
 import { fetchSubtopics } from "@/lib/leitner";
@@ -640,16 +640,15 @@ async function buildTopics(draft: PlanDraft, slots: Slot[]) {
   if (draft.contentMode === "manual") return result;
 
   const subjects = await fetchSubjects();
+  const boards = await fetchBoards();
   for (const subjectId of draft.subjectIds) {
     if (result[subjectId]?.length) continue;
     const count = slots.filter((s) => s.subjectId === subjectId).length;
     const subject = subjects.find((s) => s.id === subjectId);
     if (!subject || count === 0) continue;
 
-    const documentTopics = defaultUnits(subject.name).flatMap((unit) =>
-      unit.elements.map((element) =>
-        element.detail ? `${element.label}: ${element.detail}` : element.label,
-      ),
+    const documentTopics = specUnits(subject.name, ...boardAndTier(boards, subject.name)).flatMap((unit) =>
+      unit.elements.map(topicText),
     );
     if (documentTopics.length) {
       result[subjectId] = documentTopics;
@@ -847,12 +846,11 @@ export async function regeneratePlanSessions(
   }
 
   // Subjects newly added to the plan need a topic pool of their own.
+  const boards = await fetchBoards();
   for (const subject of settings.subjects) {
     if (topicsBySubject[subject.subjectId]?.length) continue;
-    const units = defaultUnits(subject.name).flatMap((unit) =>
-      unit.elements.map((element) =>
-        element.detail ? `${element.label}: ${element.detail}` : element.label,
-      ),
+    const units = specUnits(subject.name, ...boardAndTier(boards, subject.name)).flatMap((unit) =>
+      unit.elements.map(topicText),
     );
     topicsBySubject[subject.subjectId] = units.length
       ? units
@@ -1011,4 +1009,18 @@ export async function addExtraSession(
     kind: "extra",
   });
   if (error) throw error;
+}
+
+/** The exam board and tier saved against each of the student's subjects. */
+async function fetchBoards() {
+  const { data } = await supabase.from("library_subjects").select("name, exam_board, qualification_level");
+  return data ?? [];
+}
+
+function boardAndTier(
+  rows: Awaited<ReturnType<typeof fetchBoards>>,
+  name: string,
+): [string | null | undefined, string | null | undefined] {
+  const row = rows.find((r) => r.name.trim().toLowerCase() === name.trim().toLowerCase());
+  return [row?.exam_board, row?.qualification_level];
 }

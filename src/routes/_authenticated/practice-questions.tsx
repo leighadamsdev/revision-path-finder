@@ -20,7 +20,6 @@ import { Button } from "@/components/ui/button";
 import { useLibrary } from "@/hooks/useLibrary";
 import { useTopicRatings } from "@/hooks/useTopicRatings";
 import { GCSE_SUBJECTS, SUBJECT_GROUPS, isTiered } from "@/lib/gcse-subjects";
-import { subjectUnits } from "@/lib/gcse-topics";
 import { TOPIC_SUB_SEP, topicLines, withWholeTopicRatings } from "@/lib/library";
 import {
   DEFAULT_PRACTICE,
@@ -36,7 +35,7 @@ import {
   savePracticeSet,
   type PracticeSet,
 } from "@/lib/practice-sets";
-import { specUnits } from "@/lib/spec-topics";
+import { BOARD_INFO, boardsFor, specUnits } from "@/lib/board-topics";
 import {
   ASSISTANTS,
   defaultQuestionTypes,
@@ -124,7 +123,7 @@ function PracticeQuestionsPage() {
     (s) => s.name.trim().toLowerCase() === subject.trim().toLowerCase(),
   );
 
-  /** My Topics first (with ratings), otherwise the exam board list, otherwise the DfE list. */
+  /** My Topics first (with ratings), otherwise the exam board list. */
   const topicOptions: TopicOption[] = useMemo(() => {
     if (!subject) return [];
     if (libSubject?.topics.length) {
@@ -141,18 +140,17 @@ function PracticeQuestionsPage() {
         })),
       );
     }
-    const spec = specUnits(subject);
-    const units = spec.length ? spec : subjectUnits(subject);
+    const units = specUnits(subject, board, tier);
     return units.flatMap((u) =>
       u.elements.map((e) => ({
         key: e.label,
         label: e.label,
         group: u.unit,
-        rating: spec.length ? (ratings[subject]?.[e.label] ?? null) : null,
-        rateable: spec.length > 0,
+        rating: ratings[subject]?.[e.label] ?? null,
+        rateable: true,
       })),
     );
-  }, [subject, libSubject, ratings]);
+  }, [subject, libSubject, ratings, board, tier]);
 
   const groups = useMemo(() => {
     const out: { name: string; options: TopicOption[] }[] = [];
@@ -293,9 +291,11 @@ function PracticeQuestionsPage() {
       (x) => x.name.trim().toLowerCase() === name.trim().toLowerCase(),
     );
     if (lib?.topics.length) return new Set(lib.topics.flatMap(topicLines));
-    const spec = specUnits(name);
+    // Saved sets may name lines from any board's list.
     return new Set(
-      (spec.length ? spec : subjectUnits(name)).flatMap((u) => u.elements.map((e) => e.label)),
+      [null, ...boardsFor(name).map((b) => BOARD_INFO[b].value)].flatMap((b) =>
+        specUnits(name, b).flatMap((u) => u.elements.map((e) => e.label)),
+      ),
     );
   }
 

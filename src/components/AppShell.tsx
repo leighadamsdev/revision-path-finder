@@ -19,8 +19,7 @@ import {
   Wrench,
   ChevronDown,
   Menu,
-  X,
-} from "lucide-react";
+  X, Printer } from "lucide-react";
 
 import { supabase } from "@/integrations/supabase/client";
 import { useActivePlan } from "@/hooks/useActivePlan";
@@ -35,6 +34,7 @@ const MY_REVISION_TABS: readonly NavTab[] = [
   { to: "/library", label: "My Subjects", icon: BookOpen },
   { to: "/topics", label: "My Topics", icon: FolderOpen },
   { to: "/rate-topics", label: "Rate my topics", icon: Gauge },
+  { to: "/topic-checker", label: "Topic Checker", icon: Printer },
   { to: "/knowledge-checker", label: "Knowledge Checker", icon: ClipboardCheck, premium: true },
   { to: "/exams", label: "Exam timetable", icon: CalendarDays, premium: true },
   { to: "/plan", label: "Revision Planner", icon: CalendarDays, premium: true },

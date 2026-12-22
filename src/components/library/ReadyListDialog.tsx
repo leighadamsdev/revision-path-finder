@@ -10,9 +10,8 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-import type { SubjectUnit } from "@/lib/gcse-topics";
+import { topicList, type SubjectUnit } from "@/lib/board-topics";
 import { newKey, saveTopics, type DraftTopic, type LibSubject } from "@/lib/library";
-import { readyListFor } from "@/lib/spec-topics";
 
 /**
  * Pick topics from the ready-made list and add them to the Topic Library.
@@ -30,7 +29,10 @@ export function ReadyListDialog({
   const [ticked, setTicked] = useState<Set<string>>(new Set());
   const [busy, setBusy] = useState(false);
 
-  const list = useMemo(() => (subject ? readyListFor(subject.name) : null), [subject]);
+  const list = useMemo(
+    () => (subject ? topicList(subject.name, subject.exam_board, subject.qualification_level) : null),
+    [subject],
+  );
   const existing = useMemo(
     () => new Set((subject?.topics ?? []).map((t) => t.title.trim().toLowerCase())),
     [subject],

@@ -12,8 +12,8 @@
        "detail": ""
       },
       {
-       "label": "559–465 BC",
-       "detail": "Cyrus, Cambyses II, Darius I, Xerxes I, satrapies, Ionian Revolt, Persian Wars"
+       "label": "559–465 BC (Cyrus, Cambyses II, Darius I, Xerxes I, satrapies, Ionian Revolt, Persian Wars)",
+       "detail": ""
       }
      ]
     },
@@ -43,8 +43,8 @@
        "detail": ""
       },
       {
-       "label": "753–440 BC",
-       "detail": "Romulus to Tarquinius Superbus, creation of the Republic, Conflict of the Orders"
+       "label": "753–440 BC (Romulus to Tarquinius Superbus, creation of the Republic, Conflict of the Orders)",
+       "detail": ""
       }
      ]
     },
@@ -115,8 +115,8 @@
      "unit": "Literature (25% prose, 25% verse)",
      "elements": [
       {
-       "label": "Prose Literature",
-       "detail": "set texts e.g. Tacitus, Pliny, Caesar"
+       "label": "Prose Literature (set texts e.g. Tacitus, Pliny, Caesar)",
+       "detail": ""
       },
       {
        "label": "Verse Literature (set texts e.g. Virgil, Ovid, Catullus) or Literature & Culture",
@@ -174,20 +174,20 @@
      "unit": "4 Assessment Objectives (25% each)",
      "elements": [
       {
-       "label": "AO1 Develop",
-       "detail": "contextual/artist sources"
+       "label": "AO1 Develop (contextual/artist sources)",
+       "detail": ""
       },
       {
-       "label": "AO2 Refine",
-       "detail": "media/materials/techniques"
+       "label": "AO2 Refine (media/materials/techniques)",
+       "detail": ""
       },
       {
-       "label": "AO3 Record",
-       "detail": "observations/annotations"
+       "label": "AO3 Record (observations/annotations)",
+       "detail": ""
       },
       {
-       "label": "AO4 Present",
-       "detail": "personal/meaningful response"
+       "label": "AO4 Present (personal/meaningful response)",
+       "detail": ""
       }
      ]
     }
@@ -218,32 +218,32 @@
      "unit": "Paper 1 — Naked-eye Astronomy",
      "elements": [
       {
-       "label": "Planet Earth",
-       "detail": "shape/dimensions, Eratosthenes, latitude/longitude, seasons, right ascension, declination"
+       "label": "Planet Earth (shape/dimensions, Eratosthenes, latitude/longitude, seasons, right ascension, declination)",
+       "detail": ""
       },
       {
-       "label": "The Lunar Disc",
-       "detail": "maria, craters, synchronous rotation, libration, giant impact hypothesis"
+       "label": "The Lunar Disc (maria, craters, synchronous rotation, libration, giant impact hypothesis)",
+       "detail": ""
       },
       {
-       "label": "Earth–Moon–Sun System",
-       "detail": "solar/lunar eclipses, phases, spring/neap tides, precession"
+       "label": "Earth–Moon–Sun System (solar/lunar eclipses, phases, spring/neap tides, precession)",
+       "detail": ""
       },
       {
-       "label": "Time & Cycles",
-       "detail": "solar vs. sidereal day, equation of time, sundials, synodic vs. sidereal month"
+       "label": "Time & Cycles (solar vs. sidereal day, equation of time, sundials, synodic vs. sidereal month)",
+       "detail": ""
       },
       {
-       "label": "Solar System Observation",
-       "detail": "retrograde motion, conjunction/opposition/elongation/transit/occultation, meteor showers"
+       "label": "Solar System Observation (retrograde motion, conjunction/opposition/elongation/transit/occultation, meteor showers)",
+       "detail": ""
       },
       {
-       "label": "Celestial Observation",
-       "detail": "constellations, circumpolar stars, star trails, altitude/azimuth, light pollution"
+       "label": "Celestial Observation (constellations, circumpolar stars, star trails, altitude/azimuth, light pollution)",
+       "detail": ""
       },
       {
-       "label": "Early Models & Planetary Motion",
-       "detail": "geocentric/heliocentric, Kepler's 3 laws, Newton's law of universal gravitation"
+       "label": "Early Models & Planetary Motion (geocentric/heliocentric, Kepler's 3 laws, Newton's law of universal gravitation)",
+       "detail": ""
       }
      ]
     },
@@ -251,36 +251,36 @@
      "unit": "Paper 2 — Telescopic Astronomy",
      "elements": [
       {
-       "label": "Exploring the Moon",
-       "detail": "internal structure, Apollo missions, probes"
+       "label": "Exploring the Moon (internal structure, Apollo missions, probes)",
+       "detail": ""
       },
       {
-       "label": "Solar Astronomy",
-       "detail": "photosphere, chromosphere, corona, sunspots, flares, prominences, solar wind, safe solar observation"
+       "label": "Solar Astronomy (photosphere, chromosphere, corona, sunspots, flares, prominences, solar wind, safe solar observation)",
+       "detail": ""
       },
       {
-       "label": "Exploring the Solar System",
-       "detail": "rocky vs. gas/ice giants, dwarf planets, Kuiper Belt, Oort Cloud, asteroids, comets, meteors"
+       "label": "Exploring the Solar System (rocky vs. gas/ice giants, dwarf planets, Kuiper Belt, Oort Cloud, asteroids, comets, meteors)",
+       "detail": ""
       },
       {
-       "label": "Formation of Planetary Systems",
-       "detail": "accretion, exoplanets: transit/radial velocity/direct imaging, habitable zone, Drake equation"
+       "label": "Formation of Planetary Systems (accretion, exoplanets: transit/radial velocity/direct imaging, habitable zone, Drake equation)",
+       "detail": ""
       },
       {
-       "label": "Exploring Starlight",
-       "detail": "apparent/absolute magnitude, distance modulus, inverse square law, spectral classes OBAFGKM, H–R diagram, Cepheid variables"
+       "label": "Exploring Starlight (apparent/absolute magnitude, distance modulus, inverse square law, spectral classes OBAFGKM, H–R diagram, Cepheid variables)",
+       "detail": ""
       },
       {
-       "label": "Stellar Evolution",
-       "detail": "nebula to white dwarf / supernova to neutron star / black hole, Chandrasekhar limit"
+       "label": "Stellar Evolution (nebula to white dwarf / supernova to neutron star / black hole, Chandrasekhar limit)",
+       "detail": ""
       },
       {
-       "label": "Our Place in the Galaxy",
-       "detail": "Milky Way, Local Group, Hubble tuning fork, quasars"
+       "label": "Our Place in the Galaxy (Milky Way, Local Group, Hubble tuning fork, quasars)",
+       "detail": ""
       },
       {
-       "label": "Cosmology",
-       "detail": "red-shift, Hubble's law, CMB, Big Bang, dark matter/energy"
+       "label": "Cosmology (red-shift, Hubble's law, CMB, Big Bang, dark matter/energy)",
+       "detail": ""
       }
      ]
     }
@@ -605,16 +605,16 @@
        "detail": ""
       },
       {
-       "label": "Ownership",
-       "detail": "sole trader, partnership, Ltd, PLC, not-for-profit, unlimited/limited liability"
+       "label": "Ownership (sole trader, partnership, Ltd, PLC, not-for-profit, unlimited/limited liability)",
+       "detail": ""
       },
       {
-       "label": "Aims & objectives",
-       "detail": "survival, profit, sales, market share, growth, social"
+       "label": "Aims & objectives (survival, profit, sales, market share, growth, social)",
+       "detail": ""
       },
       {
-       "label": "Stakeholders",
-       "detail": "objectives & conflicts"
+       "label": "Stakeholders (objectives & conflicts)",
+       "detail": ""
       },
       {
        "label": "Location factors",
@@ -634,28 +634,28 @@
      "unit": "Influences on Business (P1 & P2)",
      "elements": [
       {
-       "label": "Technology",
-       "detail": "e-commerce, social media, digital comms, payment systems"
+       "label": "Technology (e-commerce, social media, digital comms, payment systems)",
+       "detail": ""
       },
       {
-       "label": "Ethical & environmental considerations",
-       "detail": "Fairtrade, sustainability, pollution, recycling"
+       "label": "Ethical & environmental considerations (Fairtrade, sustainability, pollution, recycling)",
+       "detail": ""
       },
       {
-       "label": "Economic climate",
-       "detail": "interest rates, consumer spending, employment, exchange rates"
+       "label": "Economic climate (interest rates, consumer spending, employment, exchange rates)",
+       "detail": ""
       },
       {
-       "label": "Globalisation",
-       "detail": "exports/imports, MNCs, tariffs"
+       "label": "Globalisation (exports/imports, MNCs, tariffs)",
+       "detail": ""
       },
       {
-       "label": "Legislation",
-       "detail": "employment & consumer law"
+       "label": "Legislation (employment & consumer law)",
+       "detail": ""
       },
       {
-       "label": "Competitive environment",
-       "detail": "uncertainty, barriers to entry, risk/reward"
+       "label": "Competitive environment (uncertainty, barriers to entry, risk/reward)",
+       "detail": ""
       }
      ]
     },
@@ -663,24 +663,24 @@
      "unit": "Business Operations (P1)",
      "elements": [
       {
-       "label": "Production processes",
-       "detail": "job vs. flow production"
+       "label": "Production processes (job vs. flow production)",
+       "detail": ""
       },
       {
        "label": "Efficiency, lean production, JIT, Kaizen",
        "detail": ""
       },
       {
-       "label": "Procurement & stock control",
-       "detail": "JIT vs. JIC/buffer stock, choosing suppliers, logistics"
+       "label": "Procurement & stock control (JIT vs. JIC/buffer stock, choosing suppliers, logistics)",
+       "detail": ""
       },
       {
        "label": "Quality control vs. quality assurance, TQM",
        "detail": ""
       },
       {
-       "label": "Customer service",
-       "detail": "product knowledge, post-sales, ICT/databases, loyalty"
+       "label": "Customer service (product knowledge, post-sales, ICT/databases, loyalty)",
+       "detail": ""
       }
      ]
     },
@@ -692,12 +692,12 @@
        "detail": ""
       },
       {
-       "label": "Recruitment & selection",
-       "detail": "internal/external, job description, person spec, CVs, assessment centres"
+       "label": "Recruitment & selection (internal/external, job description, person spec, CVs, assessment centres)",
+       "detail": ""
       },
       {
-       "label": "Contracts",
-       "detail": "full/part-time, job share, zero-hours"
+       "label": "Contracts (full/part-time, job share, zero-hours)",
+       "detail": ""
       },
       {
        "label": "Financial & non-financial motivation",
@@ -717,12 +717,12 @@
        "detail": ""
       },
       {
-       "label": "Segmentation",
-       "detail": "age, gender, income, location, lifestyle"
+       "label": "Segmentation (age, gender, income, location, lifestyle)",
+       "detail": ""
       },
       {
-       "label": "Primary vs. secondary research",
-       "detail": "qualitative/quantitative, market size & share"
+       "label": "Primary vs. secondary research (qualitative/quantitative, market size & share)",
+       "detail": ""
       },
       {
        "label": "4Ps — Product (design mix, PLC, Boston Matrix), Price (penetration, skimming, competitive, cost-plus, loss leaders), Promotion (ads, PR, sales promo, sponsorship, social media), Place (distribution channels, e-commerce)",
@@ -734,16 +734,16 @@
      "unit": "Finance (P2)",
      "elements": [
       {
-       "label": "Internal/external finance sources",
-       "detail": "savings, retained profit, asset sales, overdrafts, trade credit, loans, mortgages, share issue, hire purchase, grants"
+       "label": "Internal/external finance sources (savings, retained profit, asset sales, overdrafts, trade credit, loans, mortgages, share issue, hire purchase, grants)",
+       "detail": ""
       },
       {
-       "label": "Cash-flow forecasts",
-       "detail": "cash vs. profit, solving shortfalls"
+       "label": "Cash-flow forecasts (cash vs. profit, solving shortfalls)",
+       "detail": ""
       },
       {
-       "label": "Revenue, costs, profit, break-even charts & margin of safety, Average Rate of Return",
-       "detail": "ARR %"
+       "label": "Revenue, costs, profit, break-even charts & margin of safety, Average Rate of Return (ARR %)",
+       "detail": ""
       },
       {
        "label": "Interpreting Income Statements (Gross/Net Profit Margins) and Statements of Financial Position / Balance Sheets (assets, liabilities, working capital)",
@@ -761,8 +761,8 @@
      "unit": "Theme 1.1–1.2 (P1)",
      "elements": [
       {
-       "label": "Dynamic nature of business",
-       "detail": "tech, consumer needs, obsolescence"
+       "label": "Dynamic nature of business (tech, consumer needs, obsolescence)",
+       "detail": ""
       },
       {
        "label": "Risk vs. reward",
@@ -773,12 +773,12 @@
        "detail": ""
       },
       {
-       "label": "Customer needs",
-       "detail": "price, quality, choice, convenience"
+       "label": "Customer needs (price, quality, choice, convenience)",
+       "detail": ""
       },
       {
-       "label": "Primary/secondary research",
-       "detail": "qualitative/quantitative, reliability"
+       "label": "Primary/secondary research (qualitative/quantitative, reliability)",
+       "detail": ""
       },
       {
        "label": "Market segmentation",
@@ -822,8 +822,8 @@
        "detail": ""
       },
       {
-       "label": "Ownership",
-       "detail": "sole trader, partnership, Ltd, franchising, liability"
+       "label": "Ownership (sole trader, partnership, Ltd, franchising, liability)",
+       "detail": ""
       },
       {
        "label": "Location factors",
@@ -863,8 +863,8 @@
        "detail": ""
       },
       {
-       "label": "Globalisation",
-       "detail": "imports/exports, tariffs, trade blocs, MNCs"
+       "label": "Globalisation (imports/exports, tariffs, trade blocs, MNCs)",
+       "detail": ""
       },
       {
        "label": "Ethics/environment trade-offs",
@@ -904,16 +904,16 @@
        "detail": ""
       },
       {
-       "label": "HR structures",
-       "detail": "hierarchical/flat, centralisation/decentralisation, communication barriers"
+       "label": "HR structures (hierarchical/flat, centralisation/decentralisation, communication barriers)",
+       "detail": ""
       },
       {
-       "label": "Ways of working",
-       "detail": "full/part-time, flexible, freelance, remote"
+       "label": "Ways of working (full/part-time, flexible, freelance, remote)",
+       "detail": ""
       },
       {
-       "label": "Recruitment",
-       "detail": "job description, person spec, CV, interview"
+       "label": "Recruitment (job description, person spec, CV, interview)",
+       "detail": ""
       },
       {
        "label": "Formal/informal training & performance reviews",
@@ -929,16 +929,16 @@
      "unit": "Theme 2.4 Finance (P2)",
      "elements": [
       {
-       "label": "Gross Profit & Gross Profit Margin",
-       "detail": "%"
+       "label": "Gross Profit & Gross Profit Margin (%)",
+       "detail": ""
       },
       {
-       "label": "Net Profit & Net Profit Margin",
-       "detail": "%"
+       "label": "Net Profit & Net Profit Margin (%)",
+       "detail": ""
       },
       {
-       "label": "Average Rate of Return",
-       "detail": "ARR %"
+       "label": "Average Rate of Return (ARR %)",
+       "detail": ""
       },
       {
        "label": "Interpreting quantitative business data/charts",
@@ -961,24 +961,24 @@
        "detail": ""
       },
       {
-       "label": "Business planning",
-       "detail": "purpose/components"
+       "label": "Business planning (purpose/components)",
+       "detail": ""
       },
       {
-       "label": "Ownership",
-       "detail": "sole traders, partnerships, Ltd, PLC, limited/unlimited liability"
+       "label": "Ownership (sole traders, partnerships, Ltd, PLC, limited/unlimited liability)",
+       "detail": ""
       },
       {
-       "label": "Aims & objectives",
-       "detail": "survival, profit, growth, service"
+       "label": "Aims & objectives (survival, profit, growth, service)",
+       "detail": ""
       },
       {
-       "label": "Stakeholders",
-       "detail": "objectives & conflicts"
+       "label": "Stakeholders (objectives & conflicts)",
+       "detail": ""
       },
       {
-       "label": "Organic vs. external growth",
-       "detail": "mergers, takeovers — horizontal, vertical, diversification"
+       "label": "Organic vs. external growth (mergers, takeovers — horizontal, vertical, diversification)",
+       "detail": ""
       }
      ]
     },
@@ -990,12 +990,12 @@
        "detail": ""
       },
       {
-       "label": "Primary vs. secondary research",
-       "detail": "qualitative/quantitative, reliability/bias"
+       "label": "Primary vs. secondary research (qualitative/quantitative, reliability/bias)",
+       "detail": ""
       },
       {
-       "label": "Segmentation",
-       "detail": "age, gender, income, location, lifestyle"
+       "label": "Segmentation (age, gender, income, location, lifestyle)",
+       "detail": ""
       },
       {
        "label": "4Ps — Product (PLC, extension strategies, design), Price (skimming, penetration, competitive, cost-plus, psychological), Promotion (point of sale, ads, PR, digital), Place (distribution channels, physical vs. digital)",
@@ -1011,16 +1011,16 @@
        "detail": ""
       },
       {
-       "label": "Ways of working",
-       "detail": "full/part-time, flexible, zero-hours, remote, self-employed"
+       "label": "Ways of working (full/part-time, flexible, zero-hours, remote, self-employed)",
+       "detail": ""
       },
       {
-       "label": "Communication",
-       "detail": "written, verbal, digital, formal/informal, barriers"
+       "label": "Communication (written, verbal, digital, formal/informal, barriers)",
+       "detail": ""
       },
       {
-       "label": "Recruitment & selection",
-       "detail": "internal/external, job description, person spec, shortlist, interview"
+       "label": "Recruitment & selection (internal/external, job description, person spec, shortlist, interview)",
+       "detail": ""
       },
       {
        "label": "Financial & non-financial motivation/retention",
@@ -1031,8 +1031,8 @@
        "detail": ""
       },
       {
-       "label": "Employment law",
-       "detail": "discrimination, working hours, holidays, H&S, contracts"
+       "label": "Employment law (discrimination, working hours, holidays, H&S, contracts)",
+       "detail": ""
       }
      ]
     },
@@ -1052,20 +1052,20 @@
        "detail": ""
       },
       {
-       "label": "Sales process & customer service",
-       "detail": "product knowledge, speed, engagement, post-sales"
+       "label": "Sales process & customer service (product knowledge, speed, engagement, post-sales)",
+       "detail": ""
       },
       {
-       "label": "Consumer law",
-       "detail": "satisfactory quality, fit for purpose, as described"
+       "label": "Consumer law (satisfactory quality, fit for purpose, as described)",
+       "detail": ""
       },
       {
        "label": "Business location",
        "detail": ""
       },
       {
-       "label": "Procurement",
-       "detail": "buffer stock / logistics, supplier selection"
+       "label": "Procurement (buffer stock / logistics, supplier selection)",
+       "detail": ""
       }
      ]
     },
@@ -1077,8 +1077,8 @@
        "detail": ""
       },
       {
-       "label": "Sources of finance",
-       "detail": "owners' capital, retained profit, asset sales, overdrafts, trade credit, loans, share issue, crowdfunding"
+       "label": "Sources of finance (owners' capital, retained profit, asset sales, overdrafts, trade credit, loans, share issue, crowdfunding)",
+       "detail": ""
       },
       {
        "label": "Revenue, fixed/variable/total costs, Gross & Net Profit, Gross & Net Profit Margins",
@@ -1099,16 +1099,16 @@
      "unit": "Influences & Synoptic (C02)",
      "elements": [
       {
-       "label": "Ethics & environment",
-       "detail": "Fairtrade, sustainability, recycling, pollution, waste"
+       "label": "Ethics & environment (Fairtrade, sustainability, recycling, pollution, waste)",
+       "detail": ""
       },
       {
-       "label": "Economic climate",
-       "detail": "unemployment, incomes, inflation, interest rates, exchange rates"
+       "label": "Economic climate (unemployment, incomes, inflation, interest rates, exchange rates)",
+       "detail": ""
       },
       {
-       "label": "Globalisation",
-       "detail": "imports/exports, MNCs"
+       "label": "Globalisation (imports/exports, MNCs)",
+       "detail": ""
       },
       {
        "label": "Interdependent nature of business",
@@ -1142,24 +1142,24 @@
        "detail": ""
       },
       {
-       "label": "Entrepreneurs",
-       "detail": "characteristics, motives, risks/rewards"
+       "label": "Entrepreneurs (characteristics, motives, risks/rewards)",
+       "detail": ""
       },
       {
-       "label": "Business plans",
-       "detail": "purpose/contents"
+       "label": "Business plans (purpose/contents)",
+       "detail": ""
       },
       {
        "label": "Financial vs. non-financial & SMART aims/objectives",
        "detail": ""
       },
       {
-       "label": "Ownership",
-       "detail": "sole trader, partnership, Ltd, PLC, co-operatives, charities, unlimited vs. limited liability, franchising"
+       "label": "Ownership (sole trader, partnership, Ltd, PLC, co-operatives, charities, unlimited vs. limited liability, franchising)",
+       "detail": ""
       },
       {
-       "label": "Organic vs. external growth",
-       "detail": "mergers/takeovers, economies/diseconomies of scale"
+       "label": "Organic vs. external growth (mergers/takeovers, economies/diseconomies of scale)",
+       "detail": ""
       },
       {
        "label": "Location & site factors",
@@ -1171,28 +1171,28 @@
      "unit": "Influences on Business",
      "elements": [
       {
-       "label": "Technology",
-       "detail": "e-commerce, m-commerce, social media, CAD/CAM, robotics, remote working"
+       "label": "Technology (e-commerce, m-commerce, social media, CAD/CAM, robotics, remote working)",
+       "detail": ""
       },
       {
-       "label": "Ethics vs. profit",
-       "detail": "Fairtrade, supply chains"
+       "label": "Ethics vs. profit (Fairtrade, supply chains)",
+       "detail": ""
       },
       {
-       "label": "Environment",
-       "detail": "sustainability, carbon footprint, recycling, pollution"
+       "label": "Environment (sustainability, carbon footprint, recycling, pollution)",
+       "detail": ""
       },
       {
-       "label": "Economic climate",
-       "detail": "incomes, unemployment, inflation, interest rates, exchange rates, tax"
+       "label": "Economic climate (incomes, unemployment, inflation, interest rates, exchange rates, tax)",
+       "detail": ""
       },
       {
-       "label": "Globalisation",
-       "detail": "imports/exports, tariffs, MNCs"
+       "label": "Globalisation (imports/exports, tariffs, MNCs)",
+       "detail": ""
       },
       {
-       "label": "Legislation",
-       "detail": "employment: NMW/NLW, Equality Act, H&S; consumer: Consumer Rights Act"
+       "label": "Legislation (employment: NMW/NLW, Equality Act, H&S; consumer: Consumer Rights Act)",
+       "detail": ""
       }
      ]
     },
@@ -1204,20 +1204,20 @@
        "detail": ""
       },
       {
-       "label": "Automation & lean production",
-       "detail": "JIT"
+       "label": "Automation & lean production (JIT)",
+       "detail": ""
       },
       {
        "label": "Quality control vs. quality assurance & TQM",
        "detail": ""
       },
       {
-       "label": "Supply chain/procurement",
-       "detail": "choosing suppliers, buffer stock, lead time, re-order level, logistics"
+       "label": "Supply chain/procurement (choosing suppliers, buffer stock, lead time, re-order level, logistics)",
+       "detail": ""
       },
       {
-       "label": "Sales process & customer service",
-       "detail": "product knowledge, speed/efficiency, post-sales, online vs. in-store"
+       "label": "Sales process & customer service (product knowledge, speed/efficiency, post-sales, online vs. in-store)",
+       "detail": ""
       }
      ]
     },
@@ -1245,8 +1245,8 @@
        "detail": ""
       },
       {
-       "label": "Cash-flow forecasts",
-       "detail": "inflows, outflows, net, opening/closing balance, cash vs. profit"
+       "label": "Cash-flow forecasts (inflows, outflows, net, opening/closing balance, cash vs. profit)",
+       "detail": ""
       }
      ],
      "note": "ARR is NOT required."
@@ -1255,12 +1255,12 @@
      "unit": "Marketing",
      "elements": [
       {
-       "label": "Identifying customers & segmentation",
-       "detail": "age, gender, income, location, lifestyle, socio-economic"
+       "label": "Identifying customers & segmentation (age, gender, income, location, lifestyle, socio-economic)",
+       "detail": ""
       },
       {
-       "label": "Primary vs. secondary research",
-       "detail": "qualitative/quantitative, reliability"
+       "label": "Primary vs. secondary research (qualitative/quantitative, reliability)",
+       "detail": ""
       },
       {
        "label": "4Ps — Product (design mix, PLC, extension strategies, branding), Price (skimming, penetration, competitive, cost-plus, psychological, loss leaders), Promotion (ads, sales promo, PR, digital), Place (distribution channels, retail vs. e-commerce)",
@@ -1272,12 +1272,12 @@
      "unit": "Human Resources",
      "elements": [
       {
-       "label": "Recruitment",
-       "detail": "job description, person spec, internal vs. external, CVs, interviews, testing"
+       "label": "Recruitment (job description, person spec, internal vs. external, CVs, interviews, testing)",
+       "detail": ""
       },
       {
-       "label": "Training",
-       "detail": "induction, on-the-job, off-the-job"
+       "label": "Training (induction, on-the-job, off-the-job)",
+       "detail": ""
       },
       {
        "label": "Financial (wages, salary, commission, bonus, profit-sharing, fringe benefits) & non-financial motivation (job rotation, enrichment, empowerment, praise)",
@@ -1288,8 +1288,8 @@
        "detail": ""
       },
       {
-       "label": "Interdependent nature of business",
-       "detail": "synoptic focus across all 6 areas"
+       "label": "Interdependent nature of business (synoptic focus across all 6 areas)",
+       "detail": ""
       }
      ]
     }
@@ -1619,16 +1619,16 @@
        "detail": ""
       },
       {
-       "label": "Human rights",
-       "detail": "UDHR, ECHR, Human Rights Act 1998"
+       "label": "Human rights (UDHR, ECHR, Human Rights Act 1998)",
+       "detail": ""
       },
       {
-       "label": "Media",
-       "detail": "press freedom, regulation, social media"
+       "label": "Media (press freedom, regulation, social media)",
+       "detail": ""
       },
       {
-       "label": "International organisations",
-       "detail": "UN, NATO, Commonwealth, WTO, EU"
+       "label": "International organisations (UN, NATO, Commonwealth, WTO, EU)",
+       "detail": ""
       }
      ]
     },
@@ -1644,8 +1644,8 @@
        "detail": ""
       },
       {
-       "label": "Courts",
-       "detail": "Magistrates, Crown, Supreme Court"
+       "label": "Courts (Magistrates, Crown, Supreme Court)",
+       "detail": ""
       },
       {
        "label": "Police, CPS, juries, sentencing",
@@ -1665,12 +1665,12 @@
        "detail": ""
       },
       {
-       "label": "Parliament",
-       "detail": "Commons, Lords, Monarch"
+       "label": "Parliament (Commons, Lords, Monarch)",
+       "detail": ""
       },
       {
-       "label": "Voting systems",
-       "detail": "FPTP, PR, AMS, STV"
+       "label": "Voting systems (FPTP, PR, AMS, STV)",
+       "detail": ""
       },
       {
        "label": "Devolution",
@@ -1702,8 +1702,8 @@
        "detail": ""
       },
       {
-       "label": "Evaluating a real-world citizenship campaign",
-       "detail": "assessed in exam"
+       "label": "Evaluating a real-world citizenship campaign (assessed in exam)",
+       "detail": ""
       }
      ]
     }
@@ -1729,12 +1729,12 @@
      "unit": "Component 1 (choose 1)",
      "elements": [
       {
-       "label": "Myth and Religion",
-       "detail": "Olympian gods, universal heroes, temples, sacrifices, festivals, death/burial & Underworld"
+       "label": "Myth and Religion (Olympian gods, universal heroes, temples, sacrifices, festivals, death/burial & Underworld)",
+       "detail": ""
       },
       {
-       "label": "Women in the Ancient World",
-       "detail": "Helen, Pandora, Medea, domestic/public life, Aspasia, Vestal Virgins, Cleopatra, Agrippina, Amazons"
+       "label": "Women in the Ancient World (Helen, Pandora, Medea, domestic/public life, Aspasia, Vestal Virgins, Cleopatra, Agrippina, Amazons)",
+       "detail": ""
       }
      ],
      "choose": true
@@ -1743,16 +1743,16 @@
      "unit": "Component 2 (choose 1)",
      "elements": [
       {
-       "label": "The Homeric World",
-       "detail": "Mycenae, Tiryns, Troy, Linear B, tombs + Homer's Odyssey Bks 9, 10, 19, 21, 22"
+       "label": "The Homeric World (Mycenae, Tiryns, Troy, Linear B, tombs + Homer's Odyssey Bks 9, 10, 19, 21, 22)",
+       "detail": ""
       },
       {
-       "label": "Roman City Life",
-       "detail": "domus, insulae, slavery, baths, amphitheatre, Pompeii/Herculaneum + set literature"
+       "label": "Roman City Life (domus, insulae, slavery, baths, amphitheatre, Pompeii/Herculaneum + set literature)",
+       "detail": ""
       },
       {
-       "label": "War and Warfare",
-       "detail": "Sparta, Athens, Roman army, Trajan's Column + Iliad/Tyrtaeus/Horace/Aeneid extracts"
+       "label": "War and Warfare (Sparta, Athens, Roman army, Trajan's Column + Iliad/Tyrtaeus/Horace/Aeneid extracts)",
+       "detail": ""
       }
      ],
      "choose": true
@@ -2443,20 +2443,20 @@
      "unit": "Paper 1 — Computer Systems",
      "elements": [
       {
-       "label": "Systems architecture",
-       "detail": "CPU, Von Neumann, FDE cycle, registers, clock/cache/cores, embedded"
+       "label": "Systems architecture (CPU, Von Neumann, FDE cycle, registers, clock/cache/cores, embedded)",
+       "detail": ""
       },
       {
-       "label": "Memory & storage",
-       "detail": "RAM/ROM, virtual memory, magnetic/optical/SSD"
+       "label": "Memory & storage (RAM/ROM, virtual memory, magnetic/optical/SSD)",
+       "detail": ""
       },
       {
-       "label": "Data representation",
-       "detail": "binary/denary/hex, ASCII/Unicode, images, sound, compression"
+       "label": "Data representation (binary/denary/hex, ASCII/Unicode, images, sound, compression)",
+       "detail": ""
       },
       {
-       "label": "Networks & security",
-       "detail": "LAN/WAN, star/mesh, TCP/IP, protocols, packet switching, threats & prevention"
+       "label": "Networks & security (LAN/WAN, star/mesh, TCP/IP, protocols, packet switching, threats & prevention)",
+       "detail": ""
       },
       {
        "label": "Software (OS, utilities) & ethical/legal/environmental impacts (DPA, CMA, Copyright)",
@@ -2468,20 +2468,20 @@
      "unit": "Paper 2 — Computational Thinking & Programming",
      "elements": [
       {
-       "label": "Algorithms",
-       "detail": "abstraction, decomposition, flowcharts, pseudocode, trace tables, linear/binary search, bubble/merge/insertion sort"
+       "label": "Algorithms (abstraction, decomposition, flowcharts, pseudocode, trace tables, linear/binary search, bubble/merge/insertion sort)",
+       "detail": ""
       },
       {
-       "label": "Programming",
-       "detail": "variables, types, selection, iteration, arrays, subroutines, file handling, SQL"
+       "label": "Programming (variables, types, selection, iteration, arrays, subroutines, file handling, SQL)",
+       "detail": ""
       },
       {
-       "label": "Robust programs",
-       "detail": "defensive design, validation, testing"
+       "label": "Robust programs (defensive design, validation, testing)",
+       "detail": ""
       },
       {
-       "label": "Boolean logic",
-       "detail": "AND/OR/NOT, truth tables"
+       "label": "Boolean logic (AND/OR/NOT, truth tables)",
+       "detail": ""
       },
       {
        "label": "Translators & IDEs",
@@ -2514,8 +2514,8 @@
        "detail": ""
       },
       {
-       "label": "Choreographic process",
-       "detail": "stimulus, motif/development, structure, climax, aural setting"
+       "label": "Choreographic process (stimulus, motif/development, structure, climax, aural setting)",
+       "detail": ""
       }
      ]
     },
@@ -2523,28 +2523,28 @@
      "unit": "6 Set Anthology Works",
      "elements": [
       {
-       "label": "Artificial Things",
-       "detail": "Lucy Bennett"
+       "label": "Artificial Things (Lucy Bennett)",
+       "detail": ""
       },
       {
-       "label": "A Linha Curva",
-       "detail": "Itzik Galili"
+       "label": "A Linha Curva (Itzik Galili)",
+       "detail": ""
       },
       {
-       "label": "Infra",
-       "detail": "Wayne McGregor"
+       "label": "Infra (Wayne McGregor)",
+       "detail": ""
       },
       {
-       "label": "Shadows",
-       "detail": "Christopher Bruce"
+       "label": "Shadows (Christopher Bruce)",
+       "detail": ""
       },
       {
-       "label": "Within Her Eyes",
-       "detail": "James Cousins"
+       "label": "Within Her Eyes (James Cousins)",
+       "detail": ""
       },
       {
-       "label": "Emancipation of Expressionism",
-       "detail": "Kenrick H2O Sandy"
+       "label": "Emancipation of Expressionism (Kenrick H2O Sandy)",
+       "detail": ""
       }
      ]
     }
@@ -2560,8 +2560,8 @@
      "unit": "Core Technical Principles",
      "elements": [
       {
-       "label": "New & emerging tech",
-       "detail": "automation, CAD/CAM, sustainability, planned obsolescence"
+       "label": "New & emerging tech (automation, CAD/CAM, sustainability, planned obsolescence)",
+       "detail": ""
       },
       {
        "label": "Energy generation & storage",
@@ -2572,12 +2572,12 @@
        "detail": ""
       },
       {
-       "label": "Systems approach",
-       "detail": "input/process/output"
+       "label": "Systems approach (input/process/output)",
+       "detail": ""
       },
       {
-       "label": "Mechanical devices",
-       "detail": "levers, linkages, cams, pulleys, gears"
+       "label": "Mechanical devices (levers, linkages, cams, pulleys, gears)",
+       "detail": ""
       }
      ]
     },
@@ -2662,8 +2662,8 @@
      "unit": "Core Written Knowledge",
      "elements": [
       {
-       "label": "Staging configurations",
-       "detail": "proscenium, thrust, traverse, in-the-round, promenade, end-on"
+       "label": "Staging configurations (proscenium, thrust, traverse, in-the-round, promenade, end-on)",
+       "detail": ""
       },
       {
        "label": "Set, props, lighting, sound, costume/make-up",
@@ -2706,20 +2706,20 @@
      "unit": "Paper 1 — Microeconomics",
      "elements": [
       {
-       "label": "Economic foundations",
-       "detail": "needs/wants, factors of production, opportunity cost"
+       "label": "Economic foundations (needs/wants, factors of production, opportunity cost)",
+       "detail": ""
       },
       {
-       "label": "Resource allocation",
-       "detail": "sectors, supply & demand, equilibrium, PED & PES"
+       "label": "Resource allocation (sectors, supply & demand, equilibrium, PED & PES)",
+       "detail": ""
       },
       {
        "label": "Production, costs, revenue, profit, economies/diseconomies of scale",
        "detail": ""
       },
       {
-       "label": "Markets & failure",
-       "detail": "monopoly/oligopoly, labour market, externalities, merit/demerit/public goods, intervention"
+       "label": "Markets & failure (monopoly/oligopoly, labour market, externalities, merit/demerit/public goods, intervention)",
+       "detail": ""
       }
      ]
     },
@@ -2727,8 +2727,8 @@
      "unit": "Paper 2 — Macroeconomics",
      "elements": [
       {
-       "label": "Objectives",
-       "detail": "GDP growth, unemployment, CPI inflation, balance of payments"
+       "label": "Objectives (GDP growth, unemployment, CPI inflation, balance of payments)",
+       "detail": ""
       },
       {
        "label": "Fiscal, Monetary, and Supply-side policies",
@@ -2739,8 +2739,8 @@
        "detail": ""
       },
       {
-       "label": "Money & financial markets",
-       "detail": "Bank of England, commercial banks, interest rates"
+       "label": "Money & financial markets (Bank of England, commercial banks, interest rates)",
+       "detail": ""
       }
      ]
     }
@@ -2765,28 +2765,28 @@
        "detail": ""
       },
       {
-       "label": "Circuit concepts",
-       "detail": "Ohm's law, power, series/parallel, potential dividers, diodes/LEDs"
+       "label": "Circuit concepts (Ohm's law, power, series/parallel, potential dividers, diodes/LEDs)",
+       "detail": ""
       },
       {
-       "label": "Resistive sensors",
-       "detail": "LDR, thermistor"
+       "label": "Resistive sensors (LDR, thermistor)",
+       "detail": ""
       },
       {
-       "label": "Switching circuits",
-       "detail": "BJT, MOSFET, thyristors, relays"
+       "label": "Switching circuits (BJT, MOSFET, thyristors, relays)",
+       "detail": ""
       },
       {
        "label": "Logic gates & Boolean algebra",
        "detail": ""
       },
       {
-       "label": "Timing circuits",
-       "detail": "RC, 555 timers"
+       "label": "Timing circuits (RC, 555 timers)",
+       "detail": ""
       },
       {
-       "label": "Sequential systems",
-       "detail": "flip-flops, counters, BCD"
+       "label": "Sequential systems (flip-flops, counters, BCD)",
+       "detail": ""
       },
       {
        "label": "Op-amps",
@@ -2810,24 +2810,24 @@
      "unit": "Core Content",
      "elements": [
       {
-       "label": "Engineering materials",
-       "detail": "ferrous/non-ferrous, alloys, polymers, composites, smart materials"
+       "label": "Engineering materials (ferrous/non-ferrous, alloys, polymers, composites, smart materials)",
+       "detail": ""
       },
       {
-       "label": "Manufacturing processes",
-       "detail": "additive, wasting, shaping, forming, joining, heat treatment"
+       "label": "Manufacturing processes (additive, wasting, shaping, forming, joining, heat treatment)",
+       "detail": ""
       },
       {
-       "label": "Systems",
-       "detail": "mechanical, electrical/electronic, pneumatic, hydraulic"
+       "label": "Systems (mechanical, electrical/electronic, pneumatic, hydraulic)",
+       "detail": ""
       },
       {
-       "label": "Testing & investigation",
-       "detail": "destructive/non-destructive, stress/strain, Ohm's law, gear ratios, efficiency"
+       "label": "Testing & investigation (destructive/non-destructive, stress/strain, Ohm's law, gear ratios, efficiency)",
+       "detail": ""
       },
       {
-       "label": "Modern technologies",
-       "detail": "automation, robotics, CAD/CAM, lean/JIT, sustainability"
+       "label": "Modern technologies (automation, robotics, CAD/CAM, lean/JIT, sustainability)",
+       "detail": ""
       }
      ]
     }
@@ -3004,8 +3004,8 @@
      "unit": "Component 01 Sec B (Transactional Writing — 40m)",
      "elements": [
       {
-       "label": "Choice of 2 tasks — article, speech, letter, blog, guide",
-       "detail": "24m AO5, 16m AO6"
+       "label": "Choice of 2 tasks — article, speech, letter, blog, guide (24m AO5, 16m AO6)",
+       "detail": ""
       }
      ]
     },
@@ -3034,8 +3034,8 @@
      "unit": "Component 02 Sec B (Creative Writing — 40m)",
      "elements": [
       {
-       "label": "Choice of 2 tasks — narrative or descriptive writing",
-       "detail": "24m AO5, 16m AO6"
+       "label": "Choice of 2 tasks — narrative or descriptive writing (24m AO5, 16m AO6)",
+       "detail": ""
       }
      ]
     }
@@ -3074,8 +3074,8 @@
      "unit": "Component 1 Sec B (Creative Prose — 40m)",
      "elements": [
       {
-       "label": "Choice of 4 narrative titles — complete short story",
-       "detail": "24m AO5, 16m AO6"
+       "label": "Choice of 4 narrative titles — complete short story (24m AO5, 16m AO6)",
+       "detail": ""
       }
      ]
     },
@@ -3749,8 +3749,8 @@
        "detail": ""
       },
       {
-       "label": "Telling Tales",
-       "detail": "anthology"
+       "label": "Telling Tales (anthology)",
+       "detail": ""
       },
       {
        "label": "Animal Farm",
@@ -3793,8 +3793,8 @@
      "unit": "Paper 2 Sec C — Unseen Poetry",
      "elements": [
       {
-       "label": "2 unseen poems",
-       "detail": "24m analysis + 8m comparison"
+       "label": "2 unseen poems (24m analysis + 8m comparison)",
+       "detail": ""
       }
      ]
     }
@@ -4214,8 +4214,8 @@
      "unit": "Component 2 Sec C — Unseen Poetry",
      "elements": [
       {
-       "label": "2 unseen poems",
-       "detail": "analysis + comparison"
+       "label": "2 unseen poems (analysis + comparison)",
+       "detail": ""
       }
      ]
     }
@@ -4265,12 +4265,12 @@
      "unit": "Food, Nutrition & Health",
      "elements": [
       {
-       "label": "Macronutrients",
-       "detail": "proteins HBV/LBV, fats, carbs/fibre"
+       "label": "Macronutrients (proteins HBV/LBV, fats, carbs/fibre)",
+       "detail": ""
       },
       {
-       "label": "Micronutrients",
-       "detail": "vitamins A–K, minerals"
+       "label": "Micronutrients (vitamins A–K, minerals)",
+       "detail": ""
       },
       {
        "label": "Water",
@@ -4294,16 +4294,16 @@
      "unit": "Food Science",
      "elements": [
       {
-       "label": "Heat transfer",
-       "detail": "conduction/convection/radiation"
+       "label": "Heat transfer (conduction/convection/radiation)",
+       "detail": ""
       },
       {
        "label": "Cooking methods",
        "detail": ""
       },
       {
-       "label": "Functional/chemical properties",
-       "detail": "denaturation, coagulation, gelatinisation, dextrinisation, caramelisation, shortening, aeration, emulsification, enzymic browning, raising agents"
+       "label": "Functional/chemical properties (denaturation, coagulation, gelatinisation, dextrinisation, caramelisation, shortening, aeration, emulsification, enzymic browning, raising agents)",
+       "detail": ""
       }
      ]
     },
@@ -4323,8 +4323,8 @@
        "detail": ""
       },
       {
-       "label": "Danger zone",
-       "detail": "5–63°C"
+       "label": "Danger zone (5–63°C)",
+       "detail": ""
       },
       {
        "label": "Storage/dates",
@@ -4348,8 +4348,8 @@
        "detail": ""
       },
       {
-       "label": "Ethical/medical",
-       "detail": "allergies/intolerances"
+       "label": "Ethical/medical (allergies/intolerances)",
+       "detail": ""
       },
       {
        "label": "Labelling",
@@ -4420,20 +4420,20 @@
      "unit": "Exam skills",
      "elements": [
       {
-       "label": "Paper 1 Listening",
-       "detail": "incl. dictation on reformed 2026 specs"
+       "label": "Paper 1 Listening (incl. dictation on reformed 2026 specs)",
+       "detail": ""
       },
       {
-       "label": "Paper 2 Speaking",
-       "detail": "read-aloud, role-play, photocard, conversation"
+       "label": "Paper 2 Speaking (read-aloud, role-play, photocard, conversation)",
+       "detail": ""
       },
       {
-       "label": "Paper 3 Reading",
-       "detail": "comprehension + translation to English"
+       "label": "Paper 3 Reading (comprehension + translation to English)",
+       "detail": ""
       },
       {
-       "label": "Paper 4 Writing",
-       "detail": "photo/short message, 90-word, 150-word (Higher), translation to target language"
+       "label": "Paper 4 Writing (photo/short message, 90-word, 150-word (Higher), translation to target language)",
+       "detail": ""
       }
      ]
     },
@@ -4441,16 +4441,16 @@
      "unit": "Core themes",
      "elements": [
       {
-       "label": "People and Lifestyle",
-       "detail": "identity, healthy living, education & work"
+       "label": "People and Lifestyle (identity, healthy living, education & work)",
+       "detail": ""
       },
       {
-       "label": "Popular Culture",
-       "detail": "free-time, customs/festivals, celebrity"
+       "label": "Popular Culture (free-time, customs/festivals, celebrity)",
+       "detail": ""
       },
       {
-       "label": "Communication & the World Around Us",
-       "detail": "travel/tourism, media/tech, environment & home"
+       "label": "Communication & the World Around Us (travel/tourism, media/tech, environment & home)",
+       "detail": ""
       }
      ]
     },
@@ -4535,16 +4535,16 @@
      "unit": "Core Physical Geography",
      "elements": [
       {
-       "label": "Natural Hazards",
-       "detail": "tectonics, LIC vs. HIC case studies, 3 Ps, global atmospheric circulation, tropical storms, extreme UK weather, climate change mitigation/adaptation"
+       "label": "Natural Hazards (tectonics, LIC vs. HIC case studies, 3 Ps, global atmospheric circulation, tropical storms, extreme UK weather, climate change mitigation/adaptation)",
+       "detail": ""
       },
       {
-       "label": "Living World / Ecosystems",
-       "detail": "UK ecosystem, tropical rainforests, hot deserts OR cold environments"
+       "label": "Living World / Ecosystems (UK ecosystem, tropical rainforests, hot deserts OR cold environments)",
+       "detail": ""
       },
       {
-       "label": "Physical Landscapes",
-       "detail": "Coasts, Rivers, optional Glacial"
+       "label": "Physical Landscapes (Coasts, Rivers, optional Glacial)",
+       "detail": ""
       }
      ]
     },
@@ -4552,16 +4552,16 @@
      "unit": "Core Human Geography",
      "elements": [
       {
-       "label": "Urban Issues & Challenges",
-       "detail": "urbanisation, megacities, LIC/NEE city case study, UK city case study, sustainability"
+       "label": "Urban Issues & Challenges (urbanisation, megacities, LIC/NEE city case study, UK city case study, sustainability)",
+       "detail": ""
       },
       {
-       "label": "Changing Economic World",
-       "detail": "GNI, HDI, DTM, reducing the gap, LIC/NEE case study, UK post-industrial economy"
+       "label": "Changing Economic World (GNI, HDI, DTM, reducing the gap, LIC/NEE case study, UK post-industrial economy)",
+       "detail": ""
       },
       {
-       "label": "Resource Management",
-       "detail": "food, water, energy inequalities + 1 deep dive"
+       "label": "Resource Management (food, water, energy inequalities + 1 deep dive)",
+       "detail": ""
       }
      ]
     },
@@ -4573,8 +4573,8 @@
        "detail": ""
       },
       {
-       "label": "2 fieldwork enquiries",
-       "detail": "1 physical, 1 human"
+       "label": "2 fieldwork enquiries (1 physical, 1 human)",
+       "detail": ""
       }
      ]
     }
@@ -4605,20 +4605,20 @@
      "unit": "Minerals & Rocks",
      "elements": [
       {
-       "label": "Diagnostic mineral properties",
-       "detail": "Mohs hardness, cleavage, fracture, lustre, streak, acid test for calcite"
+       "label": "Diagnostic mineral properties (Mohs hardness, cleavage, fracture, lustre, streak, acid test for calcite)",
+       "detail": ""
       },
       {
-       "label": "Igneous",
-       "detail": "intrusive/extrusive, cooling rate vs. crystal size, mafic/silicic, granite, gabbro, basalt, obsidian, dykes/sills/batholiths"
+       "label": "Igneous (intrusive/extrusive, cooling rate vs. crystal size, mafic/silicic, granite, gabbro, basalt, obsidian, dykes/sills/batholiths)",
+       "detail": ""
       },
       {
-       "label": "Sedimentary",
-       "detail": "weathering, erosion, transport, deposition, lithification, bedding planes, graded bedding, ripple marks, cross-bedding, sandstone/shale/limestone/conglomerate"
+       "label": "Sedimentary (weathering, erosion, transport, deposition, lithification, bedding planes, graded bedding, ripple marks, cross-bedding, sandstone/shale/limestone/conglomerate)",
+       "detail": ""
       },
       {
-       "label": "Metamorphic",
-       "detail": "contact vs. regional, heat/pressure, foliation/cleavage, marble, quartzite, slate, schist, gneiss"
+       "label": "Metamorphic (contact vs. regional, heat/pressure, foliation/cleavage, marble, quartzite, slate, schist, gneiss)",
+       "detail": ""
       }
      ]
     },
@@ -4626,20 +4626,20 @@
      "unit": "Fossils & Geological Time",
      "elements": [
       {
-       "label": "Modes of preservation",
-       "detail": "body fossils, moulds/casts, trace fossils, replacement"
+       "label": "Modes of preservation (body fossils, moulds/casts, trace fossils, replacement)",
+       "detail": ""
       },
       {
        "label": "Index fossils & biostratigraphy",
        "detail": ""
       },
       {
-       "label": "Relative dating",
-       "detail": "superposition, cross-cutting, included fragments, unconformities, way-up criteria"
+       "label": "Relative dating (superposition, cross-cutting, included fragments, unconformities, way-up criteria)",
+       "detail": ""
       },
       {
-       "label": "Absolute radiometric dating",
-       "detail": "half-life"
+       "label": "Absolute radiometric dating (half-life)",
+       "detail": ""
       }
      ]
     },
@@ -4647,8 +4647,8 @@
      "unit": "Plate Tectonics",
      "elements": [
       {
-       "label": "Earth's internal structure",
-       "detail": "crust, mantle, outer/inner core, lithosphere/asthenosphere"
+       "label": "Earth's internal structure (crust, mantle, outer/inner core, lithosphere/asthenosphere)",
+       "detail": ""
       },
       {
        "label": "Constructive/divergent, destructive/convergent, conservative/transform boundaries",
@@ -4664,12 +4664,12 @@
      "unit": "Structural Geology",
      "elements": [
       {
-       "label": "Folds",
-       "detail": "anticlines, synclines, axial plane, limbs"
+       "label": "Folds (anticlines, synclines, axial plane, limbs)",
+       "detail": ""
       },
       {
-       "label": "Faults",
-       "detail": "normal, reverse, thrust, strike-slip"
+       "label": "Faults (normal, reverse, thrust, strike-slip)",
+       "detail": ""
       },
       {
        "label": "Joints",
@@ -4685,12 +4685,12 @@
      "unit": "Applied & Environmental Geology",
      "elements": [
       {
-       "label": "Resources",
-       "detail": "coal, oil/gas traps, metallic ores, aggregates, aquifers/groundwater"
+       "label": "Resources (coal, oil/gas traps, metallic ores, aggregates, aquifers/groundwater)",
+       "detail": ""
       },
       {
-       "label": "Engineering geology",
-       "detail": "dam siting, tunnels, landslips"
+       "label": "Engineering geology (dam siting, tunnels, landslips)",
+       "detail": ""
       },
       {
        "label": "Waste disposal, contaminated land, climate change in the rock record",
@@ -4710,20 +4710,20 @@
      "unit": "Exam skills",
      "elements": [
       {
-       "label": "Paper 1 Listening",
-       "detail": "incl. dictation on reformed 2026 specs"
+       "label": "Paper 1 Listening (incl. dictation on reformed 2026 specs)",
+       "detail": ""
       },
       {
-       "label": "Paper 2 Speaking",
-       "detail": "read-aloud, role-play, photocard, conversation"
+       "label": "Paper 2 Speaking (read-aloud, role-play, photocard, conversation)",
+       "detail": ""
       },
       {
-       "label": "Paper 3 Reading",
-       "detail": "comprehension + translation to English"
+       "label": "Paper 3 Reading (comprehension + translation to English)",
+       "detail": ""
       },
       {
-       "label": "Paper 4 Writing",
-       "detail": "photo/short message, 90-word, 150-word (Higher), translation to target language"
+       "label": "Paper 4 Writing (photo/short message, 90-word, 150-word (Higher), translation to target language)",
+       "detail": ""
       }
      ]
     },
@@ -4731,16 +4731,16 @@
      "unit": "Core themes",
      "elements": [
       {
-       "label": "People and Lifestyle",
-       "detail": "identity, healthy living, education & work"
+       "label": "People and Lifestyle (identity, healthy living, education & work)",
+       "detail": ""
       },
       {
-       "label": "Popular Culture",
-       "detail": "free-time, customs/festivals, celebrity"
+       "label": "Popular Culture (free-time, customs/festivals, celebrity)",
+       "detail": ""
       },
       {
-       "label": "Communication & the World Around Us",
-       "detail": "travel/tourism, media/tech, environment & home"
+       "label": "Communication & the World Around Us (travel/tourism, media/tech, environment & home)",
+       "detail": ""
       }
      ]
     },
@@ -4919,20 +4919,20 @@
      "unit": "Paper 1 — Thematic + Historic Environment (choose 1)",
      "elements": [
       {
-       "label": "Medicine c1250–present",
-       "detail": "+ Western Front 1914–18"
+       "label": "Medicine c1250–present (+ Western Front 1914–18)",
+       "detail": ""
       },
       {
-       "label": "Crime & punishment c1000–present",
-       "detail": "+ Whitechapel c1870–c1900"
+       "label": "Crime & punishment c1000–present (+ Whitechapel c1870–c1900)",
+       "detail": ""
       },
       {
-       "label": "Warfare c1250–present",
-       "detail": "+ London WWII"
+       "label": "Warfare c1250–present (+ London WWII)",
+       "detail": ""
       },
       {
-       "label": "Migrants c800–present",
-       "detail": "+ Notting Hill c1948–c1970"
+       "label": "Migrants c800–present (+ Notting Hill c1948–c1970)",
+       "detail": ""
       }
      ],
      "choose": true
@@ -5184,20 +5184,20 @@
      "unit": "Exam skills",
      "elements": [
       {
-       "label": "Paper 1 Listening",
-       "detail": "incl. dictation on reformed 2026 specs"
+       "label": "Paper 1 Listening (incl. dictation on reformed 2026 specs)",
+       "detail": ""
       },
       {
-       "label": "Paper 2 Speaking",
-       "detail": "read-aloud, role-play, photocard, conversation"
+       "label": "Paper 2 Speaking (read-aloud, role-play, photocard, conversation)",
+       "detail": ""
       },
       {
-       "label": "Paper 3 Reading",
-       "detail": "comprehension + translation to English"
+       "label": "Paper 3 Reading (comprehension + translation to English)",
+       "detail": ""
       },
       {
-       "label": "Paper 4 Writing",
-       "detail": "photo/short message, 90-word, 150-word (Higher), translation to target language"
+       "label": "Paper 4 Writing (photo/short message, 90-word, 150-word (Higher), translation to target language)",
+       "detail": ""
       }
      ]
     },
@@ -5205,16 +5205,16 @@
      "unit": "Core themes",
      "elements": [
       {
-       "label": "People and Lifestyle",
-       "detail": "identity, healthy living, education & work"
+       "label": "People and Lifestyle (identity, healthy living, education & work)",
+       "detail": ""
       },
       {
-       "label": "Popular Culture",
-       "detail": "free-time, customs/festivals, celebrity"
+       "label": "Popular Culture (free-time, customs/festivals, celebrity)",
+       "detail": ""
       },
       {
-       "label": "Communication & the World Around Us",
-       "detail": "travel/tourism, media/tech, environment & home"
+       "label": "Communication & the World Around Us (travel/tourism, media/tech, environment & home)",
+       "detail": ""
       }
      ]
     },
@@ -5331,8 +5331,8 @@
      "unit": "Literature (25% prose, 25% verse)",
      "elements": [
       {
-       "label": "Prose Literature",
-       "detail": "set texts e.g. Tacitus, Pliny, Caesar"
+       "label": "Prose Literature (set texts e.g. Tacitus, Pliny, Caesar)",
+       "detail": ""
       },
       {
        "label": "Verse Literature (set texts e.g. Virgil, Ovid, Catullus) or Literature & Culture",
@@ -5409,8 +5409,8 @@
        "detail": ""
       },
       {
-       "label": "Rounding",
-       "detail": "d.p./s.f."
+       "label": "Rounding (d.p./s.f.)",
+       "detail": ""
       },
       {
        "label": "Estimation",
@@ -5547,8 +5547,8 @@
        "higher": true
       },
       {
-       "label": "Functions",
-       "detail": "f^-1, fg",
+       "label": "Functions (f^-1, fg)",
+       "detail": "",
        "higher": true
       },
       {
@@ -5642,8 +5642,8 @@
        "detail": ""
       },
       {
-       "label": "Area/perimeter/volume",
-       "detail": "circles, sectors, prisms, cylinders, spheres, pyramids, cones"
+       "label": "Area/perimeter/volume (circles, sectors, prisms, cylinders, spheres, pyramids, cones)",
+       "detail": ""
       },
       {
        "label": "Transformations",
@@ -5704,8 +5704,8 @@
        "higher": true
       },
       {
-       "label": "Circle Theorems",
-       "detail": "all 7",
+       "label": "Circle Theorems (all 7)",
+       "detail": "",
        "higher": true
       },
       {
@@ -5789,8 +5789,8 @@
        "detail": ""
       },
       {
-       "label": "Mean/median/mode/range",
-       "detail": "lists & grouped"
+       "label": "Mean/median/mode/range (lists & grouped)",
+       "detail": ""
       },
       {
        "label": "Cumulative frequency",
@@ -5803,8 +5803,8 @@
        "higher": true
       },
       {
-       "label": "Histograms",
-       "detail": "frequency density",
+       "label": "Histograms (frequency density)",
+       "detail": "",
        "higher": true
       },
       {
@@ -5841,20 +5841,20 @@
      "unit": "Core Theoretical Framework",
      "elements": [
       {
-       "label": "Media Language",
-       "detail": "semiotics: signifier/signified, denotation/connotation, cinematography, sound, editing, mise-en-scène, layout, genre, narrative"
+       "label": "Media Language (semiotics: signifier/signified, denotation/connotation, cinematography, sound, editing, mise-en-scène, layout, genre, narrative)",
+       "detail": ""
       },
       {
-       "label": "Representation",
-       "detail": "construction, stereotypes vs. countertypes, gender/age/ethnicity/place, contexts"
+       "label": "Representation (construction, stereotypes vs. countertypes, gender/age/ethnicity/place, contexts)",
+       "detail": ""
       },
       {
-       "label": "Industries",
-       "detail": "mainstream vs. indie, conglomerates, PSB vs. commercial, funding, distribution, regulation: BBFC, Ofcom, PEGI, ASA"
+       "label": "Industries (mainstream vs. indie, conglomerates, PSB vs. commercial, funding, distribution, regulation: BBFC, Ofcom, PEGI, ASA)",
+       "detail": ""
       },
       {
-       "label": "Audiences",
-       "detail": "demographics/psychographics, active/passive, targeting, convergence, participatory culture"
+       "label": "Audiences (demographics/psychographics, active/passive, targeting, convergence, participatory culture)",
+       "detail": ""
       }
      ]
     },
@@ -5862,36 +5862,36 @@
      "unit": "Named Theorists",
      "elements": [
       {
-       "label": "Barthes",
-       "detail": "semiotics"
+       "label": "Barthes (semiotics)",
+       "detail": ""
       },
       {
-       "label": "Todorov",
-       "detail": "narrative"
+       "label": "Todorov (narrative)",
+       "detail": ""
       },
       {
-       "label": "Propp",
-       "detail": "characters"
+       "label": "Propp (characters)",
+       "detail": ""
       },
       {
-       "label": "Mulvey",
-       "detail": "male gaze"
+       "label": "Mulvey (male gaze)",
+       "detail": ""
       },
       {
-       "label": "Hall",
-       "detail": "representation/reception"
+       "label": "Hall (representation/reception)",
+       "detail": ""
       },
       {
-       "label": "Gerbner",
-       "detail": "cultivation theory"
+       "label": "Gerbner (cultivation theory)",
+       "detail": ""
       },
       {
-       "label": "Bandura",
-       "detail": "social learning/media effects"
+       "label": "Bandura (social learning/media effects)",
+       "detail": ""
       },
       {
-       "label": "Blumler & Katz",
-       "detail": "Uses & Gratifications"
+       "label": "Blumler & Katz (Uses & Gratifications)",
+       "detail": ""
       }
      ]
     },
@@ -5899,40 +5899,40 @@
      "unit": "9 Media Forms via Close Study Products (CSPs)",
      "elements": [
       {
-       "label": "Television",
-       "detail": "1 episode/extract"
+       "label": "Television (1 episode/extract)",
+       "detail": ""
       },
       {
-       "label": "Film",
-       "detail": "industry/marketing only"
+       "label": "Film (industry/marketing only)",
+       "detail": ""
       },
       {
-       "label": "Radio",
-       "detail": "1 programme"
+       "label": "Radio (1 programme)",
+       "detail": ""
       },
       {
-       "label": "Newspapers",
-       "detail": "2 contrasting"
+       "label": "Newspapers (2 contrasting)",
+       "detail": ""
       },
       {
-       "label": "Magazines",
-       "detail": "2 contrasting"
+       "label": "Magazines (2 contrasting)",
+       "detail": ""
       },
       {
-       "label": "Advertising & Marketing",
-       "detail": "print + TV/digital"
+       "label": "Advertising & Marketing (print + TV/digital)",
+       "detail": ""
       },
       {
        "label": "Online, Social & Participatory Media",
        "detail": ""
       },
       {
-       "label": "Video Games",
-       "detail": "industry/audience"
+       "label": "Video Games (industry/audience)",
+       "detail": ""
       },
       {
-       "label": "Music Video",
-       "detail": "2 set videos"
+       "label": "Music Video (2 set videos)",
+       "detail": ""
       }
      ]
     },
@@ -5959,20 +5959,20 @@
      "unit": "Core Theoretical Framework",
      "elements": [
       {
-       "label": "Media Language",
-       "detail": "camerawork, lighting, sound, editing, mise-en-scène, layout, genre, narrative, semiotics"
+       "label": "Media Language (camerawork, lighting, sound, editing, mise-en-scène, layout, genre, narrative, semiotics)",
+       "detail": ""
       },
       {
-       "label": "Representation",
-       "detail": "re-presentation, stereotypes/countertypes, ideology, contexts"
+       "label": "Representation (re-presentation, stereotypes/countertypes, ideology, contexts)",
+       "detail": ""
       },
       {
-       "label": "Industries",
-       "detail": "ownership, conglomerates, vertical/horizontal integration, PSB vs. commercial, regulation: BBFC, Ofcom, IPSO, PEGI, ASA, convergence"
+       "label": "Industries (ownership, conglomerates, vertical/horizontal integration, PSB vs. commercial, regulation: BBFC, Ofcom, IPSO, PEGI, ASA, convergence)",
+       "detail": ""
       },
       {
-       "label": "Audiences",
-       "detail": "demographics/psychographics, mass vs. niche, active vs. passive, participatory culture"
+       "label": "Audiences (demographics/psychographics, mass vs. niche, active vs. passive, participatory culture)",
+       "detail": ""
       }
      ]
     },
@@ -5980,32 +5980,32 @@
      "unit": "Named Theorists",
      "elements": [
       {
-       "label": "Todorov",
-       "detail": "narrative"
+       "label": "Todorov (narrative)",
+       "detail": ""
       },
       {
-       "label": "Propp",
-       "detail": "characters"
+       "label": "Propp (characters)",
+       "detail": ""
       },
       {
-       "label": "Barthes",
-       "detail": "semiotics/codes"
+       "label": "Barthes (semiotics/codes)",
+       "detail": ""
       },
       {
-       "label": "Lévi-Strauss",
-       "detail": "binary oppositions"
+       "label": "Lévi-Strauss (binary oppositions)",
+       "detail": ""
       },
       {
-       "label": "Mulvey",
-       "detail": "male gaze"
+       "label": "Mulvey (male gaze)",
+       "detail": ""
       },
       {
-       "label": "Hall",
-       "detail": "representation/reception"
+       "label": "Hall (representation/reception)",
+       "detail": ""
       },
       {
-       "label": "Blumler & Katz",
-       "detail": "Uses & Gratifications"
+       "label": "Blumler & Katz (Uses & Gratifications)",
+       "detail": ""
       }
      ]
     },
@@ -6021,12 +6021,12 @@
        "detail": ""
       },
       {
-       "label": "Newspapers — Component 1 Sec A",
+       "label": "Newspapers",
        "detail": ""
       },
       {
-       "label": "Adverts",
-       "detail": "historical vs. contemporary comparison"
+       "label": "Adverts (historical vs. contemporary comparison)",
+       "detail": ""
       }
      ]
     },
@@ -6034,12 +6034,12 @@
      "unit": "Component 1 Sec B (Industries & Audiences)",
      "elements": [
       {
-       "label": "Film",
-       "detail": "marketing/industry"
+       "label": "Film (marketing/industry)",
+       "detail": ""
       },
       {
-       "label": "Newspapers — Component 1 Sec B",
-       "detail": "industry/audience"
+       "label": "Newspapers (industry/audience)",
+       "detail": ""
       },
       {
        "label": "Radio",
@@ -6088,20 +6088,20 @@
      "unit": "Core Theoretical Framework",
      "elements": [
       {
-       "label": "Media Language",
-       "detail": "visual, audio, technical, symbolic codes, genre, narrative, semiotics, intertextuality"
+       "label": "Media Language (visual, audio, technical, symbolic codes, genre, narrative, semiotics, intertextuality)",
+       "detail": ""
       },
       {
-       "label": "Representation",
-       "detail": "mediation, selection, construction, stereotypes/counter-stereotypes, ideology, historical vs. contemporary shifts"
+       "label": "Representation (mediation, selection, construction, stereotypes/counter-stereotypes, ideology, historical vs. contemporary shifts)",
+       "detail": ""
       },
       {
-       "label": "Industries",
-       "detail": "ownership, regulation: Ofcom, IPSO, BBFC, ASA, funding, production/distribution/exhibition, synergy, convergence"
+       "label": "Industries (ownership, regulation: Ofcom, IPSO, BBFC, ASA, funding, production/distribution/exhibition, synergy, convergence)",
+       "detail": ""
       },
       {
-       "label": "Audiences",
-       "detail": "demographics/psychographics, mass vs. niche, active vs. passive, fandom/participatory culture"
+       "label": "Audiences (demographics/psychographics, mass vs. niche, active vs. passive, fandom/participatory culture)",
+       "detail": ""
       }
      ]
     },
@@ -6109,8 +6109,8 @@
      "unit": "Component 01 Sec A (TV)",
      "elements": [
       {
-       "label": "One contemporary and one historic TV drama episode",
-       "detail": "e.g., Cuffs & The Avengers"
+       "label": "One contemporary and one historic TV drama episode (e.g., Cuffs & The Avengers)",
+       "detail": ""
       }
      ]
     },
@@ -6118,8 +6118,8 @@
      "unit": "Component 01 Sec B (Promoting Media)",
      "elements": [
       {
-       "label": "Film promotion campaign",
-       "detail": "e.g., The Lego Movie — poster, trailer, print/social ads, tie-in game"
+       "label": "Film promotion campaign (e.g., The Lego Movie — poster, trailer, print/social ads, tie-in game)",
+       "detail": ""
       }
      ]
     },
@@ -6127,16 +6127,16 @@
      "unit": "Component 02 Sec A (Music)",
      "elements": [
       {
-       "label": "Radio",
-       "detail": "e.g., BBC Radio 1 Live Lounge"
+       "label": "Radio (e.g., BBC Radio 1 Live Lounge)",
+       "detail": ""
       },
       {
        "label": "2 contemporary music videos",
        "detail": ""
       },
       {
-       "label": "1 music magazine",
-       "detail": "e.g., Mojo"
+       "label": "1 music magazine (e.g., Mojo)",
+       "detail": ""
       }
      ]
     },
@@ -6144,8 +6144,8 @@
      "unit": "Component 02 Sec B (News)",
      "elements": [
       {
-       "label": "One UK newspaper",
-       "detail": "e.g., The Observer — print front page/article + online/social presence + historical 1960s front page"
+       "label": "One UK newspaper (e.g., The Observer — print front page/article + online/social presence + historical 1960s front page)",
+       "detail": ""
       }
      ]
     },
@@ -6168,20 +6168,20 @@
      "unit": "Core Theoretical Framework",
      "elements": [
       {
-       "label": "Media Language",
-       "detail": "denotation/connotation, camera, editing, diegetic/non-diegetic sound, mise-en-scène, typography, layout, genre/hybridity, intertextuality, narrative"
+       "label": "Media Language (denotation/connotation, camera, editing, diegetic/non-diegetic sound, mise-en-scène, typography, layout, genre/hybridity, intertextuality, narrative)",
+       "detail": ""
       },
       {
-       "label": "Representation",
-       "detail": "stereotypes, countertypes, archetypes, gender/ethnicity/age, mediation, ideology, contexts"
+       "label": "Representation (stereotypes, countertypes, archetypes, gender/ethnicity/age, mediation, ideology, contexts)",
+       "detail": ""
       },
       {
-       "label": "Industries",
-       "detail": "ownership, conglomerates, vertical/horizontal integration, PSB vs. commercial, funding, regulation: BBFC, Ofcom, IPSO, digital tech"
+       "label": "Industries (ownership, conglomerates, vertical/horizontal integration, PSB vs. commercial, funding, regulation: BBFC, Ofcom, IPSO, digital tech)",
+       "detail": ""
       },
       {
-       "label": "Audiences",
-       "detail": "demographics/psychographics, active/passive, preferred/negotiated/oppositional readings, uses & gratifications"
+       "label": "Audiences (demographics/psychographics, active/passive, preferred/negotiated/oppositional readings, uses & gratifications)",
+       "detail": ""
       }
      ]
     },
@@ -6189,28 +6189,28 @@
      "unit": "Named Theorists",
      "elements": [
       {
-       "label": "Propp",
-       "detail": "character types"
+       "label": "Propp (character types)",
+       "detail": ""
       },
       {
-       "label": "Todorov",
-       "detail": "narrative"
+       "label": "Todorov (narrative)",
+       "detail": ""
       },
       {
-       "label": "Barthes",
-       "detail": "enigma/action codes, semiotics"
+       "label": "Barthes (enigma/action codes, semiotics)",
+       "detail": ""
       },
       {
-       "label": "Mulvey",
-       "detail": "male gaze"
+       "label": "Mulvey (male gaze)",
+       "detail": ""
       },
       {
-       "label": "Hall",
-       "detail": "reception theory"
+       "label": "Hall (reception theory)",
+       "detail": ""
       },
       {
-       "label": "Blumler & Katz",
-       "detail": "Uses & Gratifications"
+       "label": "Blumler & Katz (Uses & Gratifications)",
+       "detail": ""
       }
      ]
     },
@@ -6230,8 +6230,8 @@
        "detail": ""
       },
       {
-       "label": "The Guardian & The Sun set front pages",
-       "detail": "2027/2028 editions"
+       "label": "The Guardian & The Sun set front pages (2027/2028 editions)",
+       "detail": ""
       }
      ]
     },
@@ -6260,12 +6260,12 @@
      "unit": "Component 2 Sec A (TV — choose 1 pairing)",
      "elements": [
       {
-       "label": "Crime Drama",
-       "detail": "Trigger Point S2E1 + The Sweeney extract"
+       "label": "Crime Drama (Trigger Point S2E1 + The Sweeney extract)",
+       "detail": ""
       },
       {
-       "label": "Sitcom",
-       "detail": "Man Like Mobeen / Modern Family + Friends Pilot extract"
+       "label": "Sitcom (Man Like Mobeen / Modern Family + Friends Pilot extract)",
+       "detail": ""
       }
      ],
      "choose": true
@@ -6312,20 +6312,20 @@
      "unit": "Exam skills",
      "elements": [
       {
-       "label": "Paper 1 Listening",
-       "detail": "incl. dictation on reformed 2026 specs"
+       "label": "Paper 1 Listening (incl. dictation on reformed 2026 specs)",
+       "detail": ""
       },
       {
-       "label": "Paper 2 Speaking",
-       "detail": "read-aloud, role-play, photocard, conversation"
+       "label": "Paper 2 Speaking (read-aloud, role-play, photocard, conversation)",
+       "detail": ""
       },
       {
-       "label": "Paper 3 Reading",
-       "detail": "comprehension + translation to English"
+       "label": "Paper 3 Reading (comprehension + translation to English)",
+       "detail": ""
       },
       {
-       "label": "Paper 4 Writing",
-       "detail": "photo/short message, 90-word, 150-word (Higher), translation to target language"
+       "label": "Paper 4 Writing (photo/short message, 90-word, 150-word (Higher), translation to target language)",
+       "detail": ""
       }
      ]
     },
@@ -6333,16 +6333,16 @@
      "unit": "Core themes",
      "elements": [
       {
-       "label": "People and Lifestyle",
-       "detail": "identity, healthy living, education & work"
+       "label": "People and Lifestyle (identity, healthy living, education & work)",
+       "detail": ""
       },
       {
-       "label": "Popular Culture",
-       "detail": "free-time, customs/festivals, celebrity"
+       "label": "Popular Culture (free-time, customs/festivals, celebrity)",
+       "detail": ""
       },
       {
-       "label": "Communication & the World Around Us",
-       "detail": "travel/tourism, media/tech, environment & home"
+       "label": "Communication & the World Around Us (travel/tourism, media/tech, environment & home)",
+       "detail": ""
       }
      ]
     },
@@ -6702,8 +6702,8 @@
      "unit": "Paper 1 — Movement Analysis",
      "elements": [
       {
-       "label": "1st/2nd/3rd-class levers",
-       "detail": "mechanical advantage"
+       "label": "1st/2nd/3rd-class levers (mechanical advantage)",
+       "detail": ""
       },
       {
        "label": "Planes (frontal, transverse, sagittal) & axes (sagittal, longitudinal, transverse)",
@@ -6727,12 +6727,12 @@
        "detail": ""
       },
       {
-       "label": "Training methods",
-       "detail": "circuit, continuous, fartlek, interval/HIIT, static, weight, plyometric"
+       "label": "Training methods (circuit, continuous, fartlek, interval/HIIT, static, weight, plyometric)",
+       "detail": ""
       },
       {
-       "label": "HR max",
-       "detail": "220 - age"
+       "label": "HR max (220 - age)",
+       "detail": ""
       },
       {
        "label": "Warm-up/cool-down",
@@ -6768,8 +6768,8 @@
        "detail": ""
       },
       {
-       "label": "Arousal",
-       "detail": "inverted-U"
+       "label": "Arousal (inverted-U)",
+       "detail": ""
       },
       {
        "label": "Stress management",
@@ -6797,8 +6797,8 @@
        "detail": ""
       },
       {
-       "label": "Commercialisation",
-       "detail": "golden triangle"
+       "label": "Commercialisation (golden triangle)",
+       "detail": ""
       },
       {
        "label": "Etiquette/sportsmanship/gamesmanship",
@@ -6861,8 +6861,8 @@
        "detail": ""
       },
       {
-       "label": "Physiology",
-       "detail": "incl. Type I/IIa/IIx muscle fibres & vascular shunting"
+       "label": "Physiology (incl. Type I/IIa/IIx muscle fibres & vascular shunting)",
+       "detail": ""
       },
       {
        "label": "Levers/planes/axes",
@@ -6873,12 +6873,12 @@
        "detail": ""
       },
       {
-       "label": "Health/diet",
-       "detail": "incl. carb loading"
+       "label": "Health/diet (incl. carb loading)",
+       "detail": ""
       },
       {
-       "label": "Sport psychology",
-       "detail": "incl. practice structures"
+       "label": "Sport psychology (incl. practice structures)",
+       "detail": ""
       },
       {
        "label": "Socio-cultural influences",
@@ -6896,24 +6896,24 @@
      "unit": "Content",
      "elements": [
       {
-       "label": "Full core anatomy & physiology",
-       "detail": "incl. fixators, double circulatory system"
+       "label": "Full core anatomy & physiology (incl. fixators, double circulatory system)",
+       "detail": ""
       },
       {
        "label": "Levers/planes/axes",
        "detail": ""
       },
       {
-       "label": "Physical training",
-       "detail": "SPOR/FITT"
+       "label": "Physical training (SPOR/FITT)",
+       "detail": ""
       },
       {
        "label": "Socio-cultural influences",
        "detail": ""
       },
       {
-       "label": "Sports psychology",
-       "detail": "incl. characteristics of skilful movement & selective attention"
+       "label": "Sports psychology (incl. characteristics of skilful movement & selective attention)",
+       "detail": ""
       },
       {
        "label": "Health/diet/well-being",
@@ -6931,8 +6931,8 @@
      "unit": "Content",
      "elements": [
       {
-       "label": "Health/training/exercise",
-       "detail": "SPORR/FITT, first aid basics"
+       "label": "Health/training/exercise (SPORR/FITT, first aid basics)",
+       "detail": ""
       },
       {
        "label": "Exercise physiology",
@@ -6947,8 +6947,8 @@
        "detail": ""
       },
       {
-       "label": "Socio-cultural issues",
-       "detail": "incl. barriers to participation"
+       "label": "Socio-cultural issues (incl. barriers to participation)",
+       "detail": ""
       }
      ]
     }
@@ -7254,16 +7254,16 @@
        "detail": ""
       },
       {
-       "label": "Multi-Store Model",
-       "detail": "Atkinson & Shiffrin"
+       "label": "Multi-Store Model (Atkinson & Shiffrin)",
+       "detail": ""
       },
       {
        "label": "Murdock's serial position curve",
        "detail": ""
       },
       {
-       "label": "Bartlett's Reconstructive Memory",
-       "detail": "War of the Ghosts"
+       "label": "Bartlett's Reconstructive Memory (War of the Ghosts)",
+       "detail": ""
       },
       {
        "label": "Interference, context, false memories",
@@ -7283,8 +7283,8 @@
        "detail": ""
       },
       {
-       "label": "Visual illusions",
-       "detail": "Müller-Lyer, Ponzo, Necker cube, Rubin's vase"
+       "label": "Visual illusions (Müller-Lyer, Ponzo, Necker cube, Rubin's vase)",
+       "detail": ""
       },
       {
        "label": "Gibson's Direct Theory vs. Gregory's Constructivist Theory",
@@ -7308,8 +7308,8 @@
        "detail": ""
       },
       {
-       "label": "Piaget's stages & conservation/egocentrism",
-       "detail": "Hughes, McGarrigle & Donaldson"
+       "label": "Piaget's stages & conservation/egocentrism (Hughes, McGarrigle & Donaldson)",
+       "detail": ""
       },
       {
        "label": "Dweck's Mindset Theory",
@@ -7374,20 +7374,20 @@
      "unit": "Paper 2 — Social Influence",
      "elements": [
       {
-       "label": "Conformity",
-       "detail": "Asch"
+       "label": "Conformity (Asch)",
+       "detail": ""
       },
       {
-       "label": "Obedience",
-       "detail": "Milgram, agency theory, legitimate authority"
+       "label": "Obedience (Milgram, agency theory, legitimate authority)",
+       "detail": ""
       },
       {
-       "label": "Prosocial behaviour & bystander effect",
-       "detail": "Piliavin"
+       "label": "Prosocial behaviour & bystander effect (Piliavin)",
+       "detail": ""
       },
       {
-       "label": "Crowd & collective behaviour",
-       "detail": "deindividuation"
+       "label": "Crowd & collective behaviour (deindividuation)",
+       "detail": ""
       }
      ]
     },
@@ -7399,8 +7399,8 @@
        "detail": ""
       },
       {
-       "label": "Human vs. animal communication",
-       "detail": "Von Frisch"
+       "label": "Human vs. animal communication (Von Frisch)",
+       "detail": ""
       },
       {
        "label": "Non-verbal communication",
@@ -7453,12 +7453,12 @@
        "detail": ""
       },
       {
-       "label": "Unipolar depression",
-       "detail": "ICD, biological/cognitive theories, Wiles CBT, SSRIs"
+       "label": "Unipolar depression (ICD, biological/cognitive theories, Wiles CBT, SSRIs)",
+       "detail": ""
       },
       {
-       "label": "Addiction",
-       "detail": "ICD, genetic/peer theories, aversion therapy, Griffiths"
+       "label": "Addiction (ICD, genetic/peer theories, aversion therapy, Griffiths)",
+       "detail": ""
       }
      ]
     }
@@ -7472,24 +7472,24 @@
      "unit": "Paper 1",
      "elements": [
       {
-       "label": "Development",
-       "detail": "Piaget, Dweck, Willingham, Gunderson et al."
+       "label": "Development (Piaget, Dweck, Willingham, Gunderson et al.)",
+       "detail": ""
       },
       {
-       "label": "Memory",
-       "detail": "MSM, reconstructive, Bartlett, Peterson & Peterson"
+       "label": "Memory (MSM, reconstructive, Bartlett, Peterson & Peterson)",
+       "detail": ""
       },
       {
-       "label": "Psychological problems",
-       "detail": "depression, addiction, Caspi et al., Young"
+       "label": "Psychological problems (depression, addiction, Caspi et al., Young)",
+       "detail": ""
       },
       {
-       "label": "Brain & neuropsychology",
-       "detail": "structure, synapses, Damasio et al., Sperry"
+       "label": "Brain & neuropsychology (structure, synapses, Damasio et al., Sperry)",
+       "detail": ""
       },
       {
-       "label": "Social influence",
-       "detail": "obedience, conformity, bystander, Piliavin, Haney, Banks & Zimbardo"
+       "label": "Social influence (obedience, conformity, bystander, Piliavin, Haney, Banks & Zimbardo)",
+       "detail": ""
       }
      ]
     },
@@ -7497,8 +7497,8 @@
      "unit": "Paper 2",
      "elements": [
       {
-       "label": "Research methods",
-       "detail": "compulsory"
+       "label": "Research methods (compulsory)",
+       "detail": ""
       }
      ]
     },
@@ -7538,16 +7538,16 @@
      "unit": "Paper 1",
      "elements": [
       {
-       "label": "Criminal psychology",
-       "detail": "social learning, Cooper & Mackie, Eysenck, Heaven, rehab/punishment"
+       "label": "Criminal psychology (social learning, Cooper & Mackie, Eysenck, Heaven, rehab/punishment)",
+       "detail": ""
       },
       {
-       "label": "Development",
-       "detail": "Piaget, Hughes, Dweck, Blackwell, Willingham"
+       "label": "Development (Piaget, Hughes, Dweck, Blackwell, Willingham)",
+       "detail": ""
       },
       {
-       "label": "Psychological problems",
-       "detail": "schizophrenia, clinical depression, Daniel et al., Tandoc et al."
+       "label": "Psychological problems (schizophrenia, clinical depression, Daniel et al., Tandoc et al.)",
+       "detail": ""
       },
       {
        "label": "Research methods",
@@ -7559,16 +7559,16 @@
      "unit": "Paper 2",
      "elements": [
       {
-       "label": "Social influence",
-       "detail": "situational/dispositional, Bickman, NatCen"
+       "label": "Social influence (situational/dispositional, Bickman, NatCen)",
+       "detail": ""
       },
       {
-       "label": "Memory",
-       "detail": "multi-store, Murdock, reconstructive, Wilson et al."
+       "label": "Memory (multi-store, Murdock, reconstructive, Wilson et al.)",
+       "detail": ""
       },
       {
-       "label": "Sleep & dreaming",
-       "detail": "circadian/ultradian, Freud, Hobson & McCarley, Williams et al."
+       "label": "Sleep & dreaming (circadian/ultradian, Freud, Hobson & McCarley, Williams et al.)",
+       "detail": ""
       }
      ]
     }
@@ -7584,16 +7584,16 @@
      "unit": "Component 1 — Study of 2 Religions (Beliefs, Teachings & Practices)",
      "elements": [
       {
-       "label": "Typically Christianity + one other",
-       "detail": "Islam, Judaism, Hinduism, Sikhism, or Buddhism"
+       "label": "Typically Christianity + one other (Islam, Judaism, Hinduism, Sikhism, or Buddhism)",
+       "detail": ""
       },
       {
-       "label": "Christianity",
-       "detail": "Trinity, evil, creation, incarnation, crucifixion, resurrection, salvation, afterlife, worship, prayer, sacraments, pilgrimage, festivals, Church in community"
+       "label": "Christianity (Trinity, evil, creation, incarnation, crucifixion, resurrection, salvation, afterlife, worship, prayer, sacraments, pilgrimage, festivals, Church in community)",
+       "detail": ""
       },
       {
-       "label": "Second religion",
-       "detail": "e.g., Islam: Six Articles / Five Roots, Tawhid, Akhirah, prophethood, Qur'an, Five Pillars, Jihad, festivals"
+       "label": "Second religion (e.g., Islam: Six Articles / Five Roots, Tawhid, Akhirah, prophethood, Qur'an, Five Pillars, Jihad, festivals)",
+       "detail": ""
       }
      ]
     },
@@ -7605,24 +7605,24 @@
        "detail": ""
       },
       {
-       "label": "Religion & life",
-       "detail": "origins, stewardship, abortion, euthanasia, animal rights"
+       "label": "Religion & life (origins, stewardship, abortion, euthanasia, animal rights)",
+       "detail": ""
       },
       {
        "label": "Existence of God & revelation",
        "detail": ""
       },
       {
-       "label": "Peace & conflict",
-       "detail": "pacifism, Just War, Holy War, WMDs, forgiveness"
+       "label": "Peace & conflict (pacifism, Just War, Holy War, WMDs, forgiveness)",
+       "detail": ""
       },
       {
-       "label": "Crime & punishment",
-       "detail": "causes, aims, death penalty"
+       "label": "Crime & punishment (causes, aims, death penalty)",
+       "detail": ""
       },
       {
-       "label": "Human rights & social justice",
-       "detail": "prejudice, wealth/poverty, charity"
+       "label": "Human rights & social justice (prejudice, wealth/poverty, charity)",
+       "detail": ""
       }
      ]
     }
@@ -7653,24 +7653,24 @@
      "unit": "Sociological Approach & Theorists",
      "elements": [
       {
-       "label": "Functionalism",
-       "detail": "Durkheim, Parsons"
+       "label": "Functionalism (Durkheim, Parsons)",
+       "detail": ""
       },
       {
-       "label": "Marxism",
-       "detail": "Marx, Bowles & Gintis"
+       "label": "Marxism (Marx, Bowles & Gintis)",
+       "detail": ""
       },
       {
-       "label": "Feminism",
-       "detail": "Oakley, Delphy & Leonard"
+       "label": "Feminism (Oakley, Delphy & Leonard)",
+       "detail": ""
       },
       {
-       "label": "Interactionism",
-       "detail": "Becker"
+       "label": "Interactionism (Becker)",
+       "detail": ""
       },
       {
-       "label": "New Right",
-       "detail": "Murray"
+       "label": "New Right (Murray)",
+       "detail": ""
       }
      ]
     },
@@ -7723,20 +7723,20 @@
      "unit": "Core Topics",
      "elements": [
       {
-       "label": "Families",
-       "detail": "functions, diversity, conjugal roles, divorce"
+       "label": "Families (functions, diversity, conjugal roles, divorce)",
+       "detail": ""
       },
       {
-       "label": "Education",
-       "detail": "functions, class/gender/ethnicity, internal vs. external factors — Willis, Ball, Halsey"
+       "label": "Education (functions, class/gender/ethnicity, internal vs. external factors — Willis, Ball, Halsey)",
+       "detail": ""
       },
       {
-       "label": "Crime & Deviance",
-       "detail": "social construction, control, Merton, Cohen, Becker, official stats, media"
+       "label": "Crime & Deviance (social construction, control, Merton, Cohen, Becker, official stats, media)",
+       "detail": ""
       },
       {
-       "label": "Social Stratification",
-       "detail": "class, mobility, Weber, Davis & Moore, poverty — Townsend, Murray, welfare, power, inequality"
+       "label": "Social Stratification (class, mobility, Weber, Davis & Moore, poverty — Townsend, Murray, welfare, power, inequality)",
+       "detail": ""
       }
      ]
     }
@@ -7757,20 +7757,20 @@
      "unit": "Exam skills",
      "elements": [
       {
-       "label": "Paper 1 Listening",
-       "detail": "incl. dictation on reformed 2026 specs"
+       "label": "Paper 1 Listening (incl. dictation on reformed 2026 specs)",
+       "detail": ""
       },
       {
-       "label": "Paper 2 Speaking",
-       "detail": "read-aloud, role-play, photocard, conversation"
+       "label": "Paper 2 Speaking (read-aloud, role-play, photocard, conversation)",
+       "detail": ""
       },
       {
-       "label": "Paper 3 Reading",
-       "detail": "comprehension + translation to English"
+       "label": "Paper 3 Reading (comprehension + translation to English)",
+       "detail": ""
       },
       {
-       "label": "Paper 4 Writing",
-       "detail": "photo/short message, 90-word, 150-word (Higher), translation to target language"
+       "label": "Paper 4 Writing (photo/short message, 90-word, 150-word (Higher), translation to target language)",
+       "detail": ""
       }
      ]
     },
@@ -7778,16 +7778,16 @@
      "unit": "Core themes",
      "elements": [
       {
-       "label": "People and Lifestyle",
-       "detail": "identity, healthy living, education & work"
+       "label": "People and Lifestyle (identity, healthy living, education & work)",
+       "detail": ""
       },
       {
-       "label": "Popular Culture",
-       "detail": "free-time, customs/festivals, celebrity"
+       "label": "Popular Culture (free-time, customs/festivals, celebrity)",
+       "detail": ""
       },
       {
-       "label": "Communication & the World Around Us",
-       "detail": "travel/tourism, media/tech, environment & home"
+       "label": "Communication & the World Around Us (travel/tourism, media/tech, environment & home)",
+       "detail": ""
       }
      ]
     },
@@ -7876,8 +7876,8 @@
        "detail": ""
       },
       {
-       "label": "Sampling",
-       "detail": "random, systematic, stratified, quota, opportunity, judgement"
+       "label": "Sampling (random, systematic, stratified, quota, opportunity, judgement)",
+       "detail": ""
       },
       {
        "label": "Questionnaires/interviews & bias",
@@ -7943,8 +7943,8 @@
        "detail": ""
       },
       {
-       "label": "Moving averages",
-       "detail": "3/4-point"
+       "label": "Moving averages (3/4-point)",
+       "detail": ""
       },
       {
        "label": "Trend lines",

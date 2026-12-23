@@ -82,10 +82,8 @@ def element(raw, higher=False):
     if s.endswith("[H]"):
         higher, s = True, s[:-3].strip()
     s = s.replace("[H] ", "Higher: ").replace("[H]", "(Higher)")
+    # Any text in brackets stays part of the topic, so the student sees it on the list.
     label, detail = s, ""
-    m = re.match(r"^([^()]{4,}?) \((.*)\)$", s)
-    if m and balanced(m.group(2)) and not re.match(r"^(Q\d|DR P|1 of)", s):
-        label, detail = m.group(1), m.group(2)
     # Leave formulae ("y = mx + c") and names like "iOS" as written.
     if not re.match(r"^([a-z]+[A-Z]|[a-z][^a-z ]| *[a-z] )", label):
         label = label[0].upper() + label[1:]

@@ -30,7 +30,8 @@ export function ReadyListDialog({
   const [busy, setBusy] = useState(false);
 
   const list = useMemo(
-    () => (subject ? topicList(subject.name, subject.exam_board, subject.qualification_level) : null),
+    () =>
+      subject ? topicList(subject.name, subject.exam_board, subject.qualification_level) : null,
     [subject],
   );
   const existing = useMemo(
@@ -157,7 +158,14 @@ export function ReadyListDialog({
                               <Check className="size-3 text-selected-foreground" strokeWidth={3} />
                             ) : null}
                           </span>
-                          <span className="text-[13px] font-medium">{e.label}</span>
+                          <span className="text-[13px] font-medium">
+                            {e.label}
+                            {e.detail ? (
+                              <span className="block text-[12px] text-muted-foreground">
+                                {e.detail}
+                              </span>
+                            ) : null}
+                          </span>
                         </button>
                       );
                     })}
